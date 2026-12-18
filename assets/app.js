@@ -248,9 +248,24 @@
     function load() {
       loading = true;
       statusEl.textContent = 'Загрузка каталога…';
-      fetch(indexUrl)
-        .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
-        .then(function (json) { data = json; loading = false; render(); })
+      Promise.all([
+        fetch(indexUrl).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }),
+        fetch(prefix + 'data/search-extra.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
+      ])
+        .then(function (parts) {
+          data = parts[0];
+          var extra = parts[1];
+          if (extra) {
+            if (typeof extra.total === 'number') data.total = extra.total;
+            (extra.coins || []).forEach(function (coin) {
+              var existing = data.coins.find(function (item) { return item.id === coin.id; });
+              if (existing) Object.assign(existing, coin);
+              else data.coins.push(coin);
+            });
+          }
+          loading = false;
+          render();
+        })
         .catch(function (err) {
           loading = false;
           statusEl.textContent = 'Не удалось загрузить поисковый индекс. ' + err.message;
