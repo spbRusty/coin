@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Моя коллекция — Каталог российских монет</title>
+<meta name="description" content="Личная коллекция российских монет: отметить имеющиеся монеты, разновидности, комментарии и увидеть, каких монет не хватает.">
+<meta name="theme-color" content="#162a24">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link rel="stylesheet" href="../assets/style.css">
+
+</head>
+<body class="collection-page-body">
+<a class="skip-link" href="#main">К содержимому</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="../index.html" aria-label="Каталог российских монет — на главную">
+      <svg width="34" height="34" viewBox="0 0 34 34" fill="none" aria-hidden="true">
+<circle cx="17" cy="17" r="15.5" fill="#d9b25c" stroke="#f3d99a" stroke-width="1.4"/>
+<circle cx="17" cy="17" r="11.6" stroke="#7a5324" stroke-width="1.2"/>
+<path d="M14 9.8h6.2v2.1h-1.8c.8.8 1.3 1.9 1.3 3.1 0 2.4-1.7 4-4 4h-.7v2.3h3v2.1h-3v2.7h-2.3v-2.7h-2.4v-2.1h2.4v-2.2h-.8c-2.2 0-3.8-1.7-3.8-4 0-2.5 1.8-4.3 4.2-4.3h1.5V9.8zm.2 2.1c-1.2 0-2 .8-2 2.2 0 1.2.7 2 1.9 2h.8v-4.2h-.7z" fill="#4a3215"/>
+</svg>
+      <span class="brand-text"><strong>Монеты России</strong><small>нумизматический каталог</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Основная навигация"><a class="nav-link" href="../imperia/index.html">Империя</a><a class="nav-link" href="../sssr/index.html">СССР</a><a class="nav-link" href="../rf/index.html">РФ</a><a class="nav-link is-active" href="../collection/index.html">Коллекция</a><a class="nav-link" href="../search/index.html">Поиск</a></nav>
+    <form class="header-search" action="../search/index.html" method="get" role="search">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" name="q" placeholder="Монета, год, разновидность…" aria-label="Поиск по каталогу">
+    </form>
+  </div>
+</header>
+<main id="main">
+
+<div class="container collection-container" id="collection-page" data-prefix="../" data-index="../data/catalog.json">
+  <nav class="breadcrumbs" aria-label="Хлебные крошки"><ol><li><a href="../index.html">Главная</a></li><li aria-current="page">Моя коллекция</li></ol></nav>
+  <header class="page-head collection-head">
+    <span class="eyebrow">Личный раздел</span>
+    <h1>Моя коллекция</h1>
+    <p>Отмечайте монеты, которые уже есть в вашей коллекции, выбирайте свои разновидности и оставляйте комментарии. Ниже видно, каких монет из каталога не хватает в каждой категории.</p>
+    <div class="collection-actions">
+      <button type="button" class="btn-primary" id="collection-export">Экспорт JSON</button>
+      <label class="btn-secondary">Импорт JSON<input type="file" id="collection-import" accept=".json,application/json" hidden></label>
+      <button type="button" class="btn-ghost" id="collection-clear">Очистить коллекцию</button>
+    </div>
+    <p class="collection-storage-note">Коллекция хранится в этом браузере (localStorage). Для резервной копии или переноса на другое устройство используйте экспорт и импорт JSON.</p>
+  </header>
+  <div class="collection-status" id="collection-status" role="status" aria-live="polite"></div>
+  <p class="collection-loading" id="collection-loading">Загрузка каталога…</p>
+  <div id="collection-app" hidden>
+    <section class="collection-overview" id="collection-overview" aria-label="Сводка коллекции"></section>
+
+    <section class="collection-section" id="collection-categories-section">
+      <div class="section-head-row collection-section-head">
+        <div>
+          <span class="eyebrow">Прогресс по каталогу</span>
+          <h2>Категории и недостающие монеты</h2>
+        </div>
+      </div>
+      <div class="collection-filters">
+        <label>Период<select id="cat-period"></select></label>
+        <label>Тип выпуска<select id="cat-type"></select></label>
+        <label>Состав
+          <select id="cat-status">
+            <option value="all">Все категории</option>
+            <option value="with-owned">Где есть мои монеты</option>
+            <option value="incomplete">Неполные</option>
+            <option value="empty">Пустые</option>
+          </select>
+        </label>
+        <label class="filter-box collection-filter-text">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input type="search" id="cat-search" placeholder="Номинал, например 15 копеек…" aria-label="Поиск по категориям">
+        </label>
+        <span class="filter-count" id="cat-count"></span>
+      </div>
+      <div class="category-list" id="collection-categories"></div>
+    </section>
+
+    <section class="collection-section" id="collection-add-section">
+      <div class="section-head-row collection-section-head">
+        <div>
+          <span class="eyebrow">Каталог</span>
+          <h2>Добавить монеты из каталога</h2>
+        </div>
+      </div>
+      <div class="collection-filters">
+        <label>Период<select id="add-period"></select></label>
+        <label>Тип<select id="add-type"></select></label>
+        <label>Номинал<select id="add-denom"></select></label>
+        <label class="check-box"><input type="checkbox" id="add-only-missing" checked> Только не в коллекции</label>
+        <label class="filter-box collection-filter-text">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input type="search" id="add-search" placeholder="Название или год…" aria-label="Поиск по каталогу">
+        </label>
+        <span class="filter-count" id="add-count"></span>
+      </div>
+      <div class="collection-add-grid" id="collection-add-results"></div>
+      <div class="collection-more-wrap"><button type="button" class="btn-secondary" id="collection-more" hidden>Показать ещё</button></div>
+    </section>
+
+    <section class="collection-section" id="collection-mine-section">
+      <div class="section-head-row collection-section-head">
+        <div>
+          <span class="eyebrow">Мои монеты</span>
+          <h2>Разновидности и комментарии</h2>
+        </div>
+        <span class="filter-count" id="mine-count"></span>
+      </div>
+      <div class="mine-list" id="collection-mine"></div>
+    </section>
+  </div>
+</div>
+
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">Монеты России</div>
+      <p>Каталог российских монет от Российской империи до современной РФ: характеристики, цены, разновидности и нумизматические нюансы.</p>
+    </div>
+    <div class="footer-links">
+      <a href="../imperia/index.html">Российская империя</a>
+      <a href="../sssr/index.html">СССР</a>
+      <a href="../rf/index.html">Российская Федерация</a>
+      <a href="../collection/index.html">Моя коллекция</a>
+      <a href="../search/index.html">Поиск</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>Материалы каталога собраны из открытых источников и предназначены для ознакомления.</span>
+    <span>2026</span>
+  </div>
+</footer>
+<script src="../assets/app.js" defer></script>
+<script src="../assets/collection.js" defer></script>
+</body>
+</html>
