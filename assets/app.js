@@ -59,7 +59,7 @@
     if (e.key === 'Escape') closeLightbox();
   });
 
-  /* ---------- фильтр и сортировка в группе ---------- */
+  /* ---------- фильтр, тип и сортировка (группы и номиналы) ---------- */
   var grid = document.getElementById('coin-grid');
   var filterInput = document.getElementById('coin-filter');
   var sortSelect = document.getElementById('coin-sort');
@@ -68,21 +68,52 @@
     var countEl = document.getElementById('filter-count');
     var emptyEl = document.getElementById('empty-filter');
     var totalEl = document.getElementById('group-total');
+    var typeTabs = Array.prototype.slice.call(document.querySelectorAll('.type-tab'));
+    var validTypes = { all: true, regular: true, commemorative: true, investment: true, other: true };
+    var params = new URLSearchParams(location.search);
+    var typeFilter = validTypes[params.get('type')] ? params.get('type') : 'all';
     function normalize(s) { return (s || '').toLowerCase().replace(/ё/g, 'е').trim(); }
+    function syncTypeTabs() {
+      typeTabs.forEach(function (tab) {
+        var active = (tab.getAttribute('data-type-filter') || 'all') === typeFilter;
+        tab.classList.toggle('is-active', active);
+        tab.setAttribute('aria-pressed', active ? 'true' : 'false');
+      });
+    }
+    function setTypeFilter(value, updateUrl) {
+      typeFilter = validTypes[value] ? value : 'all';
+      syncTypeTabs();
+      if (updateUrl) {
+        var url = new URL(location.href);
+        if (typeFilter === 'all') url.searchParams.delete('type');
+        else url.searchParams.set('type', typeFilter);
+        history.replaceState(null, '', url.toString());
+      }
+      applyFilter();
+    }
     function applyFilter() {
       var query = normalize(filterInput.value);
       var tokens = query.split(/\s+/).filter(Boolean);
       var visible = 0;
       cards.forEach(function (card) {
         var hay = normalize(card.getAttribute('data-search'));
-        var ok = tokens.every(function (t) { return hay.indexOf(t) !== -1; });
+        var textOk = tokens.every(function (t) { return hay.indexOf(t) !== -1; });
+        var typeOk = typeFilter === 'all' || card.getAttribute('data-type') === typeFilter;
+        var ok = textOk && typeOk;
         card.hidden = !ok;
         if (ok) visible += 1;
       });
-      if (countEl) countEl.textContent = visible === cards.length ? '' : 'Показано ' + visible + ' из ' + cards.length;
+      var filtered = visible !== cards.length;
+      if (countEl) countEl.textContent = filtered ? 'Показано ' + visible + ' из ' + cards.length : '';
       if (emptyEl) emptyEl.hidden = visible !== 0;
       if (totalEl) totalEl.textContent = visible.toLocaleString('ru-RU');
     }
+    typeTabs.forEach(function (tab) {
+      tab.addEventListener('click', function (e) {
+        e.preventDefault();
+        setTypeFilter(tab.getAttribute('data-type-filter') || 'all', true);
+      });
+    });
     filterInput.addEventListener('input', applyFilter);
     if (sortSelect) {
       sortSelect.addEventListener('change', function () {
@@ -92,15 +123,18 @@
           var yb = parseInt(b.getAttribute('data-year') || '0', 10);
           var ta = a.getAttribute('data-title') || '';
           var tb = b.getAttribute('data-title') || '';
+          var va = parseInt(a.getAttribute('data-variants') || '0', 10);
+          var vb = parseInt(b.getAttribute('data-variants') || '0', 10);
           if (mode === 'year-desc') return yb - ya || ta.localeCompare(tb, 'ru');
+          if (mode === 'variants') return vb - va || ya - yb || ta.localeCompare(tb, 'ru');
           if (mode === 'title') return ta.localeCompare(tb, 'ru') || ya - yb;
           return ya - yb || ta.localeCompare(tb, 'ru');
         });
         cards.forEach(function (card) { grid.appendChild(card); });
       });
     }
-    var params = new URLSearchParams(location.search);
     if (params.get('q')) { filterInput.value = params.get('q'); }
+    syncTypeTabs();
     applyFilter();
   }
 
@@ -111,6 +145,7 @@
     var prefix = searchPage.getAttribute('data-prefix') || '../';
     var input = document.getElementById('search-input');
     var periodSel = document.getElementById('search-period');
+    var typeSel = document.getElementById('search-type');
     var resultsEl = document.getElementById('search-results');
     var statusEl = document.getElementById('search-status');
     var form = document.getElementById('search-form');
@@ -135,13 +170,26 @@
       if (q) url.searchParams.set('q', q); else url.searchParams.delete('q');
       history.replaceState(null, '', url.toString());
     }
+    function setTypeParam(value) {
+      var url = new URL(location.href);
+      if (value) url.searchParams.set('type', value); else url.searchParams.delete('type');
+      history.replaceState(null, '', url.toString());
+    }
+    var typeBadgeNames = {
+      commemorative: 'Памятная',
+      investment: 'Инвестиционная',
+      other: 'Прочая'
+    };
     function render() {
       if (!data) return;
       var q = norm(input.value).trim();
       var period = periodSel.value;
+      var type = typeSel ? typeSel.value : '';
       var tokens = q.split(/\s+/).filter(Boolean);
       var list = data.coins;
       if (period) list = list.filter(function (c) { return c.p === period; });
+      if (type) list = list.filter(function (c) { return c.ty === type; });
+      var matched = list.length;
       if (tokens.length) {
         list = list.filter(function (c) {
           var hay = c.h;
@@ -161,10 +209,10 @@
       } else {
         list = list.slice(0, 24);
       }
-      if (!tokens.length && !period) {
-        statusEl.textContent = 'В каталоге ' + data.total.toLocaleString('ru-RU') + ' ' + plural(data.total) + '. Введите запрос или выберите период.';
+      if (!tokens.length && !period && !type) {
+        statusEl.textContent = 'В каталоге ' + data.total.toLocaleString('ru-RU') + ' ' + plural(data.total) + '. Введите запрос или выберите период и тип.';
       } else {
-        statusEl.textContent = 'Найдено: ' + list.length.toLocaleString('ru-RU') + ' ' + plural(list.length) + (list.length === 600 ? ' (показаны первые 600)' : '');
+        statusEl.textContent = 'Найдено: ' + matched.toLocaleString('ru-RU') + ' ' + plural(matched) + (matched > list.length ? ' (показаны первые ' + list.length + ')' : '');
       }
       resultsEl.innerHTML = '';
       if (!list.length) {
@@ -176,7 +224,14 @@
         var card = document.createElement('article');
         card.className = 'coin-card';
         var img = c.i ? '<img src="' + prefix + c.i + '" alt="' + escHtml(c.t) + '" loading="lazy">' : '<img src="' + prefix + 'assets/placeholder.svg" alt="Нет фотографии" loading="lazy">';
-        var badge = c.v ? '<span class="badge-row"><span class="badge badge-variants">' + c.v + ' ' + (c.v === 1 ? 'разновидность' : (c.v >= 2 && c.v <= 4 ? 'разновидности' : 'разновидностей')) + '</span></span>' : '';
+        var badges = '';
+        if (c.ty && c.ty !== 'regular' && typeBadgeNames[c.ty]) {
+          badges += '<span class="badge badge-type badge-type-' + c.ty + '">' + typeBadgeNames[c.ty] + '</span>';
+        }
+        if (c.v) {
+          badges += '<span class="badge badge-variants">' + c.v + ' ' + (c.v === 1 ? 'разновидность' : (c.v >= 2 && c.v <= 4 ? 'разновидности' : 'разновидностей')) + '</span>';
+        }
+        var badge = badges ? '<span class="badge-row">' + badges + '</span>' : '';
         card.innerHTML =
           '<a class="coin-card-link" href="' + prefix + 'coin/' + c.id + '/index.html">' +
             '<div class="coin-card-media">' + img + badge + '</div>' +
@@ -203,12 +258,20 @@
     }
     var params = new URLSearchParams(location.search);
     if (params.get('q')) input.value = params.get('q');
+    if (typeSel && params.get('type')) {
+      var wantedType = params.get('type');
+      var hasType = Array.prototype.some.call(typeSel.options, function (opt) { return opt.value === wantedType; });
+      if (hasType) typeSel.value = wantedType;
+    }
     var timer = null;
     input.addEventListener('input', function () {
       if (timer) clearTimeout(timer);
       timer = setTimeout(function () { setQueryParam(input.value.trim()); render(); }, 160);
     });
     periodSel.addEventListener('change', function () { render(); });
+    if (typeSel) {
+      typeSel.addEventListener('change', function () { setTypeParam(typeSel.value); render(); });
+    }
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       setQueryParam(input.value.trim());
