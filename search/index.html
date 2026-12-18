@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Поиск по каталогу монет — Каталог российских монет</title>
+<meta name="description" content="Поиск российских монет по названию, номиналу, году, периоду и описанию.">
+<meta name="theme-color" content="#162a24">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link rel="stylesheet" href="../assets/style.css">
+
+</head>
+<body class="search-page">
+<a class="skip-link" href="#main">К содержимому</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="../index.html" aria-label="Каталог российских монет — на главную">
+      <svg width="34" height="34" viewBox="0 0 34 34" fill="none" aria-hidden="true">
+<circle cx="17" cy="17" r="15.5" fill="#d9b25c" stroke="#f3d99a" stroke-width="1.4"/>
+<circle cx="17" cy="17" r="11.6" stroke="#7a5324" stroke-width="1.2"/>
+<path d="M14 9.8h6.2v2.1h-1.8c.8.8 1.3 1.9 1.3 3.1 0 2.4-1.7 4-4 4h-.7v2.3h3v2.1h-3v2.7h-2.3v-2.7h-2.4v-2.1h2.4v-2.2h-.8c-2.2 0-3.8-1.7-3.8-4 0-2.5 1.8-4.3 4.2-4.3h1.5V9.8zm.2 2.1c-1.2 0-2 .8-2 2.2 0 1.2.7 2 1.9 2h.8v-4.2h-.7z" fill="#4a3215"/>
+</svg>
+      <span class="brand-text"><strong>Монеты России</strong><small>нумизматический каталог</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Основная навигация"><a class="nav-link" href="../imperia/index.html">Империя</a><a class="nav-link" href="../sssr/index.html">СССР</a><a class="nav-link" href="../rf/index.html">РФ</a><a class="nav-link is-active" href="../search/index.html">Поиск</a></nav>
+    <form class="header-search" action="../search/index.html" method="get" role="search">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" name="q" placeholder="Монета, год, разновидность…" aria-label="Поиск по каталогу">
+    </form>
+  </div>
+</header>
+<main id="main">
+
+<div class="container">
+  <nav class="breadcrumbs" aria-label="Хлебные крошки"><ol><li><a href="../index.html">Главная</a></li><li aria-current="page">Поиск</li></ol></nav>
+  <header class="page-head page-head-compact">
+    <span class="eyebrow">Поиск по каталогу</span>
+    <h1>Найдите нужную монету</h1>
+    <p>Поиск работает по названию, номиналу, году, эмитенту и тексту описания. Можно вводить несколько слов.</p>
+  </header>
+  <div class="search-app" id="search-page" data-index="../data/search.json" data-prefix="../">
+    <form class="search-form" id="search-form" action="index.html" method="get" role="search">
+      <input type="search" id="search-input" name="q" placeholder="Например: 1 копейка 1930, Николай II, Шпицберген…" autocomplete="off" aria-label="Поисковый запрос">
+      <button type="submit">Искать</button>
+    </form>
+    <div class="search-filters">
+      <label>Период
+        <select id="search-period">
+          <option value="">Все периоды</option>
+          <option value="imperia">Российская империя</option>
+          <option value="sssr">СССР</option>
+          <option value="rf">Российская Федерация</option>
+        </select>
+      </label>
+      <span class="filter-count" id="search-status">Загрузка каталога…</span>
+    </div>
+    <div class="search-suggestions" id="search-suggestions">
+      <span>Популярные запросы:</span>
+      <button type="button" data-q="рубль">рубль</button>
+      <button type="button" data-q="копейка">копейка</button>
+      <button type="button" data-q="Николай II">Николай II</button>
+      <button type="button" data-q="разновидность">разновидность</button>
+      <button type="button" data-q="1997">1997</button>
+      <button type="button" data-q="Шпицберген">Шпицберген</button>
+    </div>
+    <div class="coin-grid" id="search-results"></div>
+  </div>
+</div>
+
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">Монеты России</div>
+      <p>Каталог российских монет от Российской империи до современной РФ: характеристики, цены, разновидности и нумизматические нюансы.</p>
+    </div>
+    <div class="footer-links">
+      <a href="../imperia/index.html">Российская империя</a>
+      <a href="../sssr/index.html">СССР</a>
+      <a href="../rf/index.html">Российская Федерация</a>
+      <a href="../search/index.html">Поиск</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>Материалы каталога собраны из открытых источников и предназначены для ознакомления.</span>
+    <span>2026</span>
+  </div>
+</footer>
+<script src="../assets/app.js" defer></script>
+</body>
+</html>
