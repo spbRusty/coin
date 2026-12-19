@@ -3503,8 +3503,7 @@
               "image": null,
               "imageRights": "not_cleared",
               "recordType": "catalogue_reference",
-              "note": "Каталожная фиксация по описанию и фотографиям экземпляров из экспозиции музея Гознака.",
-              "thickness_mm": 1.9
+              "note": "Каталожная фиксация по описанию и фотографиям экземпляров из экспозиции музея Гознака."
             }
           ]
         },
@@ -3530,8 +3529,7 @@
               "image": null,
               "imageRights": "not_cleared",
               "recordType": "catalogue_reference",
-              "note": "Каталожная фиксация по описанию и фотографиям экземпляров из экспозиции музея Гознака.",
-              "thickness_mm": 1.9
+              "note": "Каталожная фиксация по описанию и фотографиям экземпляров из экспозиции музея Гознака."
             }
           ]
         }
@@ -4063,7 +4061,7 @@
               "metal": "железо, плакированное медно-цинковым сплавом",
               "appearance": null,
               "weight_g": 0.99,
-              "diameter_mm": 15,
+              "diameter_mm": null,
               "magnetic": null,
               "edge": "рубчатый",
               "source": {
@@ -4073,7 +4071,7 @@
               "image": null,
               "imageRights": "not_cleared",
               "recordType": "catalogue_reference",
-              "note": "Каталожная фиксация; магнитная. Диаметр 15 мм по Arhivmonet."
+              "note": "Каталожная фиксация; масса 0,99 г, Ушаков—Федорин №544 (Р-4). Arhivmonet указывает диаметр 15 мм и рубчатый гурт: https://www.arhivmonet.ru/cennik/1988/sssr2-1988-1_kopejka-probnye-Fe-F.htm"
             },
             {
               "id": "auction-mm79-lot515-uf544",
