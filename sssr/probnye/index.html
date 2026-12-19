@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Каталог пробных монет СССР: прототипы, каталожные номера, сплавы, масса и источники.">
+<meta name="theme-color" content="#162a24">
+<title>Пробные монеты СССР — Каталог российских монет</title>
+<link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<style>
+.proof-intro{margin:1.5rem 0 2rem;padding:1.25rem 1.4rem;border:1px solid var(--line,#d9d7ce);border-radius:16px;background:var(--surface,#fff)}
+.proof-toolbar{display:grid;grid-template-columns:minmax(180px,1fr) repeat(2,minmax(130px,190px));gap:12px;margin:1.5rem 0}
+.proof-toolbar input,.proof-toolbar select{width:100%;min-height:44px;padding:10px 12px;border:1px solid var(--line,#d9d7ce);border-radius:10px;background:var(--surface,#fff);color:inherit;font:inherit}
+.proof-stats{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:1rem;color:var(--muted,#68736d);font-size:.92rem}
+.proof-stats strong{color:var(--text,inherit)}
+.proof-entry{margin:1rem 0;border:1px solid var(--line,#d9d7ce);border-radius:14px;background:var(--surface,#fff);overflow:hidden}
+.proof-entry[hidden]{display:none}
+.proof-entry summary{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:17px 20px;cursor:pointer;list-style:none}
+.proof-entry summary::-webkit-details-marker{display:none}
+.proof-entry summary:after{content:"＋";font-size:1.2rem;color:var(--muted,#68736d)}
+.proof-entry[open] summary:after{content:"−"}
+.proof-title{font-size:1.08rem;font-weight:650}
+.proof-sub{display:block;margin-top:4px;color:var(--muted,#68736d);font-size:.88rem;font-weight:400}
+.proof-content{padding:0 20px 20px;border-top:1px solid var(--line,#d9d7ce)}
+.proof-note{margin:14px 0;padding:11px 13px;border-left:3px solid #c59b4b;background:var(--soft,#f5f3ed);border-radius:5px;color:var(--muted,#58635d);font-size:.92rem}
+.proof-prototype{margin-top:17px;padding-top:15px;border-top:1px solid var(--line,#d9d7ce)}
+.proof-prototype h3{margin:0 0 8px;font-size:1rem}
+.proof-design{margin:7px 0;color:var(--muted,#68736d);font-size:.93rem}
+.proof-specimens{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;margin-top:12px}
+.proof-specimen{padding:13px;border:1px solid var(--line,#d9d7ce);border-radius:10px;background:var(--surface-2,#faf9f6);min-width:0}
+.proof-specimen h4{margin:0 0 9px;font-size:.94rem}
+.proof-specimen dl{display:grid;grid-template-columns:auto 1fr;gap:5px 12px;margin:0;font-size:.88rem}
+.proof-specimen dt{color:var(--muted,#68736d)}
+.proof-specimen dd{margin:0;overflow-wrap:anywhere}
+.proof-source{display:inline-block;margin-top:11px;font-size:.88rem}
+.proof-badge{display:inline-block;margin-left:8px;padding:3px 8px;border-radius:20px;background:var(--soft,#f1efe8);color:var(--muted,#59645e);font-size:.75rem;font-weight:600;white-space:nowrap}
+.proof-badge.disputed{background:#f7e8e3;color:#914b38}
+.proof-badge.provisional{background:#f8f0dc;color:#856323}
+.proof-empty{padding:24px;text-align:center;color:var(--muted,#68736d)}
+@media(max-width:640px){.proof-toolbar{grid-template-columns:1fr}.proof-entry summary{padding:14px}.proof-content{padding:0 14px 16px}.proof-stats{gap:8px 15px}}
+</style>
+</head>
+<body class="period-page period-sssr">
+<a class="skip-link" href="#main">К содержимому</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="../../index.html" aria-label="Монеты России — главная">
+      <span class="brand-text"><strong>Монеты России</strong><small>нумизматический каталог</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Основная навигация"><a class="nav-link" href="../../imperia/index.html">Империя</a><a class="nav-link is-active" href="../index.html">СССР</a><a class="nav-link" href="../../rf/index.html">РФ</a><a class="nav-link" href="../../collection/index.html">Коллекция</a><a class="nav-link" href="../../search/index.html">Поиск</a></nav>
+  </div>
+</header>
+<main id="main"><div class="container">
+<nav class="breadcrumbs" aria-label="Хлебные крошки"><ol><li><a href="../../index.html">Главная</a></li><li><a href="../index.html">СССР</a></li><li aria-current="page">Пробные монеты</li></ol></nav>
+<header class="page-head">
+<span class="eyebrow">Отдельный каталог</span>
+<h1>Пробные монеты СССР</h1>
+<p>Экспериментальные варианты советской чеканки. Прототипы и известные физические экземпляры собраны отдельно от регулярного и памятного каталога.</p>
+<div class="stat-row" id="proof-summary"><span>Загрузка реестра…</span></div>
+</header>
+<section class="proof-intro">
+<strong>Как устроен раздел</strong>
+<p>Каталожный прототип и конкретный физический экземпляр — разные уровни описания. Масса, металл, клейма и другие параметры относятся к опубликованному экземпляру, а не автоматически ко всем вариантам. Спорные и предварительные атрибуции отмечены отдельно.</p>
+</section>
+<div class="proof-toolbar" aria-label="Фильтры пробных монет">
+<input id="proof-query" type="search" placeholder="Поиск: номинал, металл, номер…" aria-label="Поиск по пробным монетам">
+<select id="proof-year" aria-label="Год"><option value="">Все годы</option></select>
+<select id="proof-status" aria-label="Статус"><option value="">Все статусы</option><option value="documented">Документировано</option><option value="provisional">Предварительно</option><option value="disputed">Оспаривается</option></select>
+</div>
+<p id="proof-count" class="proof-stats" aria-live="polite"></p>
+<div id="proof-list"><p class="proof-empty">Загружаем данные…</p></div>
+</div></main>
+<footer class="site-footer"><div class="footer-inner"><div><div class="footer-brand">Монеты России</div><p>Каталог российских монет от Российской империи до современной РФ.</p></div><div class="footer-links"><a href="../../imperia/index.html">Российская империя</a><a href="../index.html">СССР</a><a href="../../rf/index.html">Российская Федерация</a><a href="../../search/index.html">Поиск</a></div></div><div class="footer-bottom"><span>Материалы собраны из открытых источников.</span><span>2026</span></div></footer>
+<script>
+(function(){
+'use strict';
+var list=document.getElementById('proof-list'),query=document.getElementById('proof-query'),year=document.getElementById('proof-year'),status=document.getElementById('proof-status'),count=document.getElementById('proof-count'),summary=document.getElementById('proof-summary'),entries=[];
+function esc(v){return String(v==null?'':v).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function norm(v){return String(v||'').toLowerCase().replace(/ё/g,'е');}
+function label(s){return ({documented:'Документировано',provisional:'Предварительная атрибуция',disputed:'Атрибуция оспаривается'})[s]||'Статус не указан';}
+function badge(s){return '<span class="proof-badge '+esc(s)+'">'+esc(label(s))+'</span>';}
+function specimenCard(s){
+var fields=[];
+if(s.marks&&s.marks.length)fields.push(['Клейма',s.marks.join(', ')]);
+if(s.metal)fields.push(['Металл',s.metal]);
+if(s.appearance)fields.push(['Внешний вид',s.appearance]);
+if(s.weight_g!=null)fields.push(['Масса',String(s.weight_g).replace('.',',')+' г']);
+if(s.diameter_mm!=null)fields.push(['Диаметр',String(s.diameter_mm).replace('.',',')+' мм']);
+if(s.magnetic===true)fields.push(['Магнитность','магнитный']);
+if(s.magnetic===false)fields.push(['Магнитность','немагнитный']);
+if(s.edge)fields.push(['Гурт',s.edge]);
+var dl=fields.map(function(f){return '<dt>'+esc(f[0])+'</dt><dd>'+esc(f[1])+'</dd>';}).join('');
+return '<article class="proof-specimen"><h4>Физический экземпляр</h4><dl>'+dl+'</dl>'+(s.note?'<p class="proof-note">'+esc(s.note)+'</p>':'')+(s.source&&s.source.url?'<a class="proof-source" href="'+esc(s.source.url)+'" target="_blank" rel="noopener noreferrer">'+esc(s.source.title||'Источник')+' ↗</a>':'<span class="proof-source">Источник не указан</span>')+'</article>';
+}
+function entryCard(e){
+var proto=e.prototypes||[],n=proto.reduce(function(a,p){return a+(p.specimens||[]).length;},0);
+var body=proto.map(function(p){
+var cat=p.catalogue?(p.catalogue.name+' №'+p.catalogue.number+(p.catalogue.rarity?' · '+p.catalogue.rarity:'')):'Каталожный номер не установлен';
+return '<section class="proof-prototype"><h3>'+esc(cat)+' '+badge(p.status)+'</h3>'+(p.design?'<p class="proof-design">'+esc(p.design)+'</p>':'')+(p.note?'<p class="proof-note">'+esc(p.note)+'</p>':'')+'<div class="proof-specimens">'+(p.specimens||[]).map(specimenCard).join('')+'</div></section>';
+}).join('');
+return '<details class="proof-entry" data-year="'+e.year+'" data-status="'+esc(e.status)+'" data-search="'+esc(norm([e.year,e.denomination,e.title,e.note].concat(proto.map(function(p){return [p.catalogue&&p.catalogue.number,p.design,p.note].concat((p.specimens||[]).map(function(s){return [s.marks,s.metal,s.appearance,s.weight_g,s.source&&s.source.title].join(' ');}));})).join(' ')))+'"><summary><span><span class="proof-title">'+esc(e.denomination)+' · '+e.year+'</span><span class="proof-sub">'+proto.length+' прототипов · '+n+' экземпляров</span></span>'+badge(e.status)+'</summary><div class="proof-content">'+(e.note?'<p class="proof-note">'+esc(e.note)+'</p>':'')+body+'</div></details>';
+}
+function filter(){
+var q=norm(query.value).trim(),y=year.value,st=status.value,shown=0;
+Array.prototype.forEach.call(list.querySelectorAll('.proof-entry'),function(el){
+var ok=(!q||norm(el.getAttribute('data-search')).indexOf(q)!==-1)&&(!y||el.getAttribute('data-year')===y)&&(!st||el.getAttribute('data-status')===st);
+el.hidden=!ok;if(ok)shown++;
+});
+count.textContent='Показано выпусков: '+shown+' из '+entries.length;
+if(!shown){var empty=document.getElementById('proof-no-results');if(!empty){empty=document.createElement('p');empty.id='proof-no-results';empty.className='proof-empty';empty.textContent='По заданным условиям ничего не найдено.';list.appendChild(empty);}empty.hidden=false;}else{var old=document.getElementById('proof-no-results');if(old)old.hidden=true;}
+}
+fetch('../../data/probnye.json').then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json();}).then(function(data){
+entries=data.entries||[];
+var years=Array.from(new Set(entries.map(function(e){return e.year;}))).sort(function(a,b){return b-a;});
+years.forEach(function(y){var o=document.createElement('option');o.value=String(y);o.textContent=y;year.appendChild(o);});
+var prototypes=0,specimens=0;
+entries.forEach(function(e){prototypes+=(e.prototypes||[]).length;(e.prototypes||[]).forEach(function(p){specimens+=(p.specimens||[]).length;});});
+summary.innerHTML='<span><strong>'+entries.length+'</strong> выпусков</span><span><strong>'+prototypes+'</strong> прототипа</span><span><strong>'+specimens+'</strong> экземпляров</span><span><strong>'+years.length+'</strong> года</span>';
+list.innerHTML=entries.slice().sort(function(a,b){return b.year-a.year||a.denomination.localeCompare(b.denomination,'ru');}).map(entryCard).join('');
+[query,year,status].forEach(function(el){el.addEventListener(el===query?'input':'change',filter);});
+filter();
+}).catch(function(err){list.innerHTML='<p class="proof-empty">Не удалось загрузить реестр пробных монет. '+esc(err.message)+'</p>';summary.textContent='Ошибка загрузки данных';});
+})();
+</script>
+<script src="../../assets/collection.js" defer></script>
+</body></html>
