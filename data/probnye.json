@@ -3900,6 +3900,42 @@
       ]
     },
     {
+      "id": "sssr-1986-1-kopeck-white-metal-candidate",
+      "year": 1986,
+      "denomination": "1 копейка",
+      "title": "Спорная 1 копейка 1986 года в белом металле",
+      "status": "disputed",
+      "note": "Conros отмечает вариант 1 копейки 1986 года в белом металле; Antiques Consulting называет его пробным. Однако позиция отсутствует в оглавлении каталога пробных монет Ушакова—Федорина 2009 года, а проверяемое описание конкретного экземпляра, точный состав металла и аукционная provenance не найдены. Поэтому это спорный кандидат, не подтверждённый пробный выпуск.",
+      "prototypes": [
+        {
+          "id": "white-metal-candidate",
+          "catalogue": null,
+          "design": "Обычный рисунок 1 копейки 1961–1991 годов, предположительно на заготовке из белого металла; состав и технология неизвестны.",
+          "status": "disputed",
+          "specimens": [
+            {
+              "id": "ref-1k-1986-white-metal",
+              "marks": [],
+              "metal": "белый металл, состав не установлен",
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Conros — регулярный каталог, 1 копейка, вариант «в белом металле»",
+                "url": "https://conros.ru/ebook/demo/conros-soviet-55-demo.pdf#page=4"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожное упоминание; точные параметры и статус как пробной монеты не подтверждены."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "sssr-1987-2-копейки-iron-trial",
       "year": 1987,
       "denomination": "2 копейки",
