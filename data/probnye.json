@@ -1,0 +1,1412 @@
+{
+  "schemaVersion": 1,
+  "period": "sssr",
+  "title": "Пробные монеты СССР",
+  "updated": "2026-12-19",
+  "entries": [
+    {
+      "id": "sssr-1953-1-kopeyka",
+      "year": 1953,
+      "denomination": "1 копейка",
+      "title": "Пробные 1 копейка 1953 года",
+      "status": "documented",
+      "prototypes": [
+        {
+          "id": "uf-49",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "49",
+            "rarity": "Р3"
+          },
+          "design": "Круговая надпись «Союз Советских Социалистических Республик» вокруг герба; под номиналом скрещенные серп и молот.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "sovmint-1953-1k-49",
+              "marks": [],
+              "metal": "медно-цинково-никелевый сплав",
+              "appearance": "серо-голубой",
+              "weight_g": 0.94,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "SovMint — пробная 1 копейка 1953 года",
+                "url": "https://sovmint.ru/katalog/1-kopejka/1-kopejka-1953-probnye/"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1953-2-kopeyki",
+      "year": 1953,
+      "denomination": "2 копейки",
+      "title": "Пробные 2 копейки 1953 года",
+      "status": "documented",
+      "prototypes": [
+        {
+          "id": "uf-65",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "65",
+            "rarity": "Р4"
+          },
+          "design": "Надпись «СССР» под гербом; под номиналом скрещенные серп и молот.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "sovmint-1953-2k-65",
+              "marks": [],
+              "metal": "медно-цинково-никелевый сплав",
+              "appearance": "серо-стальной",
+              "weight_g": 2.06,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "SovMint — пробные 2 копейки 1953 года",
+                "url": "https://sovmint.ru/katalog/2-kopejki/2-kopejki-1953-probnye/"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1953-3-kopeyki",
+      "year": 1953,
+      "denomination": "3 копейки",
+      "title": "Пробные 3 копейки 1953 года",
+      "status": "documented",
+      "prototypes": [
+        {
+          "id": "uf-64",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "64",
+            "rarity": "Р3"
+          },
+          "design": "Круговая надпись вокруг герба; под номиналом скрещенные серп и молот.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "sovmint-1953-3k-64",
+              "marks": [],
+              "metal": "железо-хромо-никелевый сплав",
+              "appearance": "серо-стальной",
+              "weight_g": 2.66,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "SovMint — пробные 3 копейки 1953 года",
+                "url": "https://sovmint.ru/katalog/3-kopejki/3-kopejki-1953-probnye/"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1953-5-kopeek",
+      "year": 1953,
+      "denomination": "5 копеек",
+      "title": "Пробные 5 копеек 1953 года",
+      "status": "provisional",
+      "note": "Неполное описание: не установлены рисунок сторон и каталожная атрибуция.",
+      "prototypes": [
+        {
+          "id": "unattributed-5k-1953",
+          "catalogue": null,
+          "design": null,
+          "status": "provisional",
+          "specimens": [
+            {
+              "id": "sovmint-1953-5k-unattributed",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": 5.34,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "SovMint — пробные 5 копеек 1953 года",
+                "url": "https://sovmint.ru/katalog/5-kopeek/5-kopeek-1953-probnye/"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "На странице не указаны рисунок сторон и номер Ушакова—Федорина. В аукционном архиве упоминаются №78, №79 и обозначение №78а без надёжной привязки к этому описанию."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1953-10-kopeek",
+      "year": 1953,
+      "denomination": "10 копеек",
+      "title": "Пробные 10 копеек 1953 года",
+      "status": "documented",
+      "prototypes": [
+        {
+          "id": "uf-86",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "86",
+            "rarity": "Р4"
+          },
+          "design": "Круговая надпись вокруг герба; дата в картуше; вокруг номинала венок; венок и номинал в заштрихованном ободке.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "sovmint-1953-10k-86",
+              "marks": [],
+              "metal": "алюминиево-марганцевый сплав",
+              "appearance": null,
+              "weight_g": 0.54,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "SovMint — пробные 10 копеек 1953 года, вариант №86",
+                "url": "https://sovmint.ru/katalog/10-kopeek/10-kopeek-1953-probnye/"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-94",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "94",
+            "rarity": "Р3"
+          },
+          "design": "Надпись «СССР» под гербом; дата не в картуше, вокруг номинала венок.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "sovmint-1953-10k-94",
+              "marks": [],
+              "metal": "железо-хромо-никелевый сплав",
+              "appearance": "серо-стальной",
+              "weight_g": 1.7,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "SovMint — пробные 10 копеек 1953 года, вариант №94",
+                "url": "https://sovmint.ru/katalog/10-kopeek/10-kopeek-1953-probnye/"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1953-15-kopeek",
+      "year": 1953,
+      "denomination": "15 копеек",
+      "title": "Пробные 15 копеек 1953 года",
+      "status": "documented",
+      "prototypes": [
+        {
+          "id": "uf-111",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "111",
+            "rarity": "Р2"
+          },
+          "design": "Надпись «СССР» под гербом; дата не в картуше, вокруг номинала венок.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "sovmint-1953-15k-111",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": "жёлтый",
+              "weight_g": 2.55,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "SovMint — пробные 15 копеек 1953 года",
+                "url": "https://sovmint.ru/katalog/15-kopeek/15-kopeek-1953-probnye/"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1953-20-kopeek",
+      "year": 1953,
+      "denomination": "20 копеек",
+      "title": "Пробные 20 копеек 1953 года",
+      "status": "documented",
+      "prototypes": [
+        {
+          "id": "uf-119",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "119",
+            "rarity": "Р4"
+          },
+          "design": "Круговая надпись вокруг герба; год в картуше; вокруг номинала венок; венок и номинал в заштрихованном ободке.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "sovmint-1953-20k-119",
+              "marks": [],
+              "metal": "алюминиево-марганцевый сплав",
+              "appearance": null,
+              "weight_g": 0.59,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "SovMint — пробные 20 копеек 1953 года, вариант №119",
+                "url": "https://sovmint.ru/katalog/20-kopeek/20-kopeek-1953-probnye/"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-128",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "128",
+            "rarity": "Р4"
+          },
+          "design": "Надпись «СССР» под гербом; дата не в картуше, вокруг номинала венок.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "sovmint-1953-20k-128",
+              "marks": [],
+              "metal": "медно-цинково-никелевый сплав",
+              "appearance": "светло-жёлтый",
+              "weight_g": 3.56,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "SovMint — пробные 20 копеек 1953 года, вариант №128",
+                "url": "https://sovmint.ru/katalog/20-kopeek/20-kopeek-1953-probnye/"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-129",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "129",
+            "rarity": "Р2"
+          },
+          "design": "Та же схема оформления сторон, что у №128.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "sovmint-1953-20k-129",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": "жёлтый",
+              "weight_g": 3.57,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "SovMint — пробные 20 копеек 1953 года, вариант №129",
+                "url": "https://sovmint.ru/katalog/20-kopeek/20-kopeek-1953-probnye/"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1953-50-kopeek",
+      "year": 1953,
+      "denomination": "50 копеек",
+      "title": "Пробные 50 копеек 1953 года",
+      "status": "documented",
+      "prototypes": [
+        {
+          "id": "uf-135",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "135",
+            "rarity": "Р4"
+          },
+          "design": "Круговая надпись вокруг герба; дата в картуше; вокруг номинала венок; венок и номинал в заштрихованном ободке.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "sovmint-1953-50k-135",
+              "marks": [],
+              "metal": "алюминиево-марганцевый сплав",
+              "appearance": null,
+              "weight_g": 2.76,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "SovMint — пробные 50 копеек 1953 года, вариант №135",
+                "url": "https://sovmint.ru/katalog/50-kopeek-poltinnik/50-kopeek-1953-probnye/"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-139",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "139",
+            "rarity": "Р4"
+          },
+          "design": "Круговая надпись вокруг герба.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "sovmint-1953-50k-139",
+              "marks": [],
+              "metal": "алюминиево-марганцевый сплав",
+              "appearance": "белый",
+              "weight_g": 2.69,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "гладкий",
+              "source": {
+                "title": "SovMint — пробные 50 копеек 1953 года, вариант №139",
+                "url": "https://sovmint.ru/katalog/50-kopeek-poltinnik/50-kopeek-1953-probnye/"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1956-10-kopeek",
+      "year": 1956,
+      "denomination": "10 копеек",
+      "title": "Пробные 10 копеек 1956 года",
+      "status": "documented",
+      "prototypes": [
+        {
+          "id": "uf-148",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "148",
+            "rarity": "Р2"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-10k-148",
+              "marks": [
+                "А1",
+                "2"
+              ],
+              "metal": "медь",
+              "appearance": "красная",
+              "weight_g": 1.81,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Аукцион «Империя», подборка пробных монет 1956 года",
+                "url": "https://www.auctionimperia.ru/wdate.php?i=7164&t=offline"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-149",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "149",
+            "rarity": "Р2"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-10k-149",
+              "marks": [
+                "3",
+                "А2"
+              ],
+              "metal": "никель",
+              "appearance": "белый",
+              "weight_g": 1.83,
+              "diameter_mm": null,
+              "magnetic": true,
+              "edge": null,
+              "source": {
+                "title": "Аукцион «Империя», подборка пробных монет 1956 года",
+                "url": "https://www.auctionimperia.ru/wdate.php?i=7164&t=offline"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-149а",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "149а",
+            "rarity": "R-5"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-10k-149а",
+              "marks": [
+                "2"
+              ],
+              "metal": "никелевый сплав",
+              "appearance": "светло-серый",
+              "weight_g": 1.83,
+              "diameter_mm": 17.27,
+              "magnetic": true,
+              "edge": "рубчатый",
+              "source": {
+                "title": "«Монеты и Медали», описание №149а",
+                "url": "https://www.numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=0&nominal=0&num=50&orderdirection=DESC&ordername=2&p=0&page=177&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-153",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "153",
+            "rarity": "Р2"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-10k-153",
+              "marks": [
+                "3",
+                "А6"
+              ],
+              "metal": "алюминий с примесью меди и свинца",
+              "appearance": "белый",
+              "weight_g": 0.59,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Аукционное описание пробного экземпляра",
+                "url": "https://www.auctionimperia.ru/wdate.php?i=7164&t=offline"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-154",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "154",
+            "rarity": "Р2"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-10k-154",
+              "marks": [
+                "2",
+                "А7"
+              ],
+              "metal": "хром с примесью железа",
+              "appearance": "тёмно-серо-стальной",
+              "weight_g": 1.4,
+              "diameter_mm": null,
+              "magnetic": true,
+              "edge": null,
+              "source": {
+                "title": "Аукционное описание пробного экземпляра",
+                "url": "https://www.auctionimperia.ru/wdate.php?i=7164&t=offline"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-155",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "155",
+            "rarity": "Р2"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-10k-155",
+              "marks": [
+                "А8",
+                "I"
+              ],
+              "metal": "алюминий с примесью меди и марганца",
+              "appearance": null,
+              "weight_g": 0.56,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», описание №155",
+                "url": "https://www.numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=0&nominal=0&num=50&orderdirection=DESC&ordername=2&p=0&page=177&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-156",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "156",
+            "rarity": "Р2"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-10k-156",
+              "marks": [
+                "А9"
+              ],
+              "metal": "алюминий с примесью марганца и меди",
+              "appearance": null,
+              "weight_g": 0.6,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Аукционное описание пробного экземпляра",
+                "url": "https://www.auctionimperia.ru/wdate.php?i=7164&t=offline"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-161",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "161",
+            "rarity": "Р2"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-10k-161",
+              "marks": [
+                "А14",
+                "I"
+              ],
+              "metal": "медно-цинковый сплав",
+              "appearance": "жёлтый",
+              "weight_g": 1.8,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», описание №161",
+                "url": "https://www.numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=0&nominal=0&num=50&orderdirection=DESC&ordername=2&p=0&page=177&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-172",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "172",
+            "rarity": "Р2"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-10k-172",
+              "marks": [
+                "I",
+                "А28"
+              ],
+              "metal": "железо, плакированное медно-никелевым сплавом",
+              "appearance": "жёлтый",
+              "weight_g": 1.65,
+              "diameter_mm": null,
+              "magnetic": true,
+              "edge": null,
+              "source": {
+                "title": "Аукционное описание пробного экземпляра",
+                "url": "https://www.numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=0&nominal=0&num=50&orderdirection=DESC&ordername=2&p=0&page=177&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-177",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "177",
+            "rarity": "Р2"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-10k-177",
+              "marks": [
+                "3",
+                "А35"
+              ],
+              "metal": "медно-цинко-никелевый сплав",
+              "appearance": "светлый серо-стальной",
+              "weight_g": 1.74,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Аукционное описание пробного экземпляра",
+                "url": "https://www.auctionimperia.ru/wdate.php?i=7164&t=offline"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-179",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "179",
+            "rarity": "Р2"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-10k-179",
+              "marks": [
+                "А45"
+              ],
+              "metal": "хромовый сплав",
+              "appearance": "чёрно-серый",
+              "weight_g": 1.64,
+              "diameter_mm": null,
+              "magnetic": true,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», описание №179",
+                "url": "https://www.numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=0&nominal=0&num=50&orderdirection=DESC&ordername=2&p=0&page=177&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1956-50-kopeek",
+      "year": 1956,
+      "denomination": "50 копеек",
+      "title": "Пробные 50 копеек 1956 года",
+      "status": "documented",
+      "prototypes": [
+        {
+          "id": "uf-255",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "255",
+            "rarity": "Р3"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-50k-255",
+              "marks": [
+                "А5"
+              ],
+              "metal": "олово с примесью свинца",
+              "appearance": "бело-серый",
+              "weight_g": 4.26,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "гладкий",
+              "source": {
+                "title": "Аукционное описание 50 копеек 1956 года, №255",
+                "url": "https://www.numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=45&nominal=145&num=12&orderdirection=ASC&ordername=2&p=0&page=11&per=270"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-264",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "264",
+            "rarity": "Р3"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-50k-264",
+              "marks": [
+                "А14"
+              ],
+              "metal": "медно-цинковый сплав",
+              "appearance": "жёлтый",
+              "weight_g": 4.68,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "гладкий",
+              "source": {
+                "title": "Аукционное описание 50 копеек 1956 года, №264",
+                "url": "https://www.numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=0&nominal=145&num=12&orderdirection=ASC&ordername=2&p=0&page=155&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-268",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "268",
+            "rarity": "Р3"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-50k-268",
+              "marks": [
+                "А18"
+              ],
+              "metal": "медно-цинковый сплав",
+              "appearance": "тёмно-жёлтый",
+              "weight_g": 4.73,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "гладкий",
+              "source": {
+                "title": "Аукционное описание 50 копеек 1956 года, №268",
+                "url": "https://www.numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=0&nominal=145&num=12&orderdirection=ASC&ordername=2&p=0&page=155&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-269",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "269",
+            "rarity": "Р3"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-50k-269",
+              "marks": [
+                "А19"
+              ],
+              "metal": "медно-цинковый сплав",
+              "appearance": "жёлтый",
+              "weight_g": 4.51,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "гладкий",
+              "source": {
+                "title": "Аукционное описание 50 копеек 1956 года, №269",
+                "url": "https://www.numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=0&nominal=145&num=12&orderdirection=ASC&ordername=2&p=0&page=155&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-271",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "271",
+            "rarity": "Р3"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-50k-271",
+              "marks": [
+                "А21"
+              ],
+              "metal": "медно-никелевый сплав",
+              "appearance": "серо-стальной",
+              "weight_g": 4.46,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "гладкий",
+              "source": {
+                "title": "Аукционное описание 50 копеек 1956 года, №271",
+                "url": "https://www.numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=0&nominal=145&num=12&orderdirection=ASC&ordername=2&p=0&page=155&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-274",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "274",
+            "rarity": "Р3"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-50k-274",
+              "marks": [
+                "А26"
+              ],
+              "metal": "железо-хромо-никелевый сплав",
+              "appearance": "тёмно-серый",
+              "weight_g": 4.93,
+              "diameter_mm": null,
+              "magnetic": true,
+              "edge": "гладкий",
+              "source": {
+                "title": "Аукционное описание 50 копеек 1956 года, №274",
+                "url": "https://www.numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=0&nominal=145&num=12&orderdirection=ASC&ordername=2&p=0&page=155&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-278",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "278",
+            "rarity": "Р3"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-50k-278",
+              "marks": [
+                "А33"
+              ],
+              "metal": "медно-цинково-никелевый сплав",
+              "appearance": "серо-стальной",
+              "weight_g": 4.63,
+              "diameter_mm": null,
+              "magnetic": true,
+              "edge": "гладкий",
+              "source": {
+                "title": "Аукционное описание 50 копеек 1956 года, №278",
+                "url": "https://www.numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=0&nominal=145&num=12&orderdirection=ASC&ordername=2&p=0&page=155&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-279",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "279",
+            "rarity": "Р3"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-50k-279",
+              "marks": [
+                "А34"
+              ],
+              "metal": "медно-цинково-никелевый сплав",
+              "appearance": "светло-серый",
+              "weight_g": 4.7,
+              "diameter_mm": null,
+              "magnetic": false,
+              "edge": "гладкий",
+              "source": {
+                "title": "Аукционное описание 50 копеек 1956 года, №279",
+                "url": "https://www.numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=0&nominal=145&num=12&orderdirection=ASC&ordername=2&p=0&page=155&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-291",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "291",
+            "rarity": "Р3"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-50k-291",
+              "marks": [
+                "58"
+              ],
+              "metal": "нержавеющая сталь",
+              "appearance": "белый блестящий",
+              "weight_g": 4.27,
+              "diameter_mm": null,
+              "magnetic": false,
+              "edge": "гладкий",
+              "source": {
+                "title": "Аукционное описание 50 копеек 1956 года, №291",
+                "url": "https://www.numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=0&nominal=145&num=12&orderdirection=ASC&ordername=2&p=0&page=155&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "unattributed-A7",
+          "catalogue": null,
+          "design": null,
+          "status": "provisional",
+          "specimens": [
+            {
+              "id": "auction-1956-50k-unattributed-A7",
+              "marks": [
+                "А7"
+              ],
+              "metal": "хром с примесью железа",
+              "appearance": null,
+              "weight_g": 3.43,
+              "diameter_mm": null,
+              "magnetic": true,
+              "edge": null,
+              "source": {
+                "title": "Аукционное описание 50 копеек 1956 года, клеймо А7",
+                "url": "https://www.auctionimperia.ru/wdate.php?i=7164&t=offline"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "В доступном описании не установлена надёжная привязка к номеру Ушакова—Федорина."
+            }
+          ]
+        },
+        {
+          "id": "unattributed-A29",
+          "catalogue": null,
+          "design": null,
+          "status": "provisional",
+          "specimens": [
+            {
+              "id": "auction-1956-50k-unattributed-A29",
+              "marks": [
+                "А29"
+              ],
+              "metal": "железо, плакированное медным сплавом",
+              "appearance": "красный",
+              "weight_g": 4.27,
+              "diameter_mm": null,
+              "magnetic": true,
+              "edge": null,
+              "source": {
+                "title": "Аукционное описание 50 копеек 1956 года, клеймо А29",
+                "url": "https://www.auctionimperia.ru/wdate.php?i=7164&t=offline"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "В доступном описании не установлена надёжная привязка к номеру Ушакова—Федорина."
+            }
+          ]
+        },
+        {
+          "id": "unattributed-A45",
+          "catalogue": null,
+          "design": null,
+          "status": "provisional",
+          "specimens": [
+            {
+              "id": "auction-1956-50k-unattributed-A45",
+              "marks": [
+                "А45"
+              ],
+              "metal": "хромовый сплав",
+              "appearance": "чёрно-серый",
+              "weight_g": 4.6,
+              "diameter_mm": null,
+              "magnetic": true,
+              "edge": null,
+              "source": {
+                "title": "Аукционное описание 50 копеек 1956 года, клеймо А45",
+                "url": "https://www.auctionimperia.ru/wdate.php?i=7164&t=offline"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "В доступном описании не установлена надёжная привязка к номеру Ушакова—Федорина."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1956-15-kopeek",
+      "year": 1956,
+      "denomination": "15 копеек",
+      "title": "Пробные 15 копеек 1956 года",
+      "status": "documented",
+      "prototypes": [
+        {
+          "id": "uf-191",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "191"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "sovmint-1956-15k-A10",
+              "marks": [
+                "A10"
+              ],
+              "metal": "алюминиево-медный сплав с марганцем",
+              "appearance": null,
+              "weight_g": 0.77,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "SovMint — пробные 15 копеек 1956 года, A10",
+                "url": "https://sovmint.ru/katalog/15-kopeek/15-kopeek-1956-probnye/"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-194",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "194"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "sovmint-1956-15k-A13",
+              "marks": [
+                "A13"
+              ],
+              "metal": "медно-цинковый сплав с никелем",
+              "appearance": null,
+              "weight_g": 2.58,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "SovMint — пробные 15 копеек 1956 года, A13",
+                "url": "https://sovmint.ru/katalog/15-kopeek/15-kopeek-1956-probnye/"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-196",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "196"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "sovmint-1956-15k-A15",
+              "marks": [
+                "A15"
+              ],
+              "metal": "медно-цинковый сплав",
+              "appearance": null,
+              "weight_g": 2.42,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "SovMint — пробные 15 копеек 1956 года, A15",
+                "url": "https://sovmint.ru/katalog/15-kopeek/15-kopeek-1956-probnye/"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1956-1-rubl",
+      "year": 1956,
+      "denomination": "1 рубль",
+      "title": "Пробные 1 рубль 1956 года",
+      "status": "provisional",
+      "note": "Масса A20 расходится в источниках: 8,74 г и 7,90 г. Не объединять значения и не выбирать одно без сверки экземпляра.",
+      "prototypes": [
+        {
+          "id": "uf-313-A20",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "313"
+          },
+          "design": null,
+          "status": "disputed",
+          "specimens": [
+            {
+              "id": "sovmint-1956-1r-A20",
+              "marks": [
+                "A20"
+              ],
+              "metal": "медно-цинко-никелевый сплав",
+              "appearance": "жёлто-серый",
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "SovMint — пробный 1 рубль 1956 года, A20",
+                "url": "https://sovmint.ru/katalog/1-rubl/1-rubl-1956-probnye/"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "Источник приводит массу 8,74 г."
+            },
+            {
+              "id": "moneta-russia-1956-1r-A20",
+              "marks": [
+                "A20"
+              ],
+              "metal": "медно-цинко-никелевый сплав",
+              "appearance": "жёлто-серый",
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Moneta-Russia — пробные монеты 1956 года, A20",
+                "url": "https://moneta-russia.ru/soyuz/probnye/monety-1956-goda.php"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "Источник приводит массу 7,90 г. Не установлено, относится ли расхождение к разным физическим экземплярам или к ошибке описания."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1956-2-rublya",
+      "year": 1956,
+      "denomination": "2 рубля",
+      "title": "Пробные 2 рубля 1956 года",
+      "status": "documented",
+      "prototypes": [
+        {
+          "id": "uf-339",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "339"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "sovmint-1956-2r-A6",
+              "marks": [
+                "A6"
+              ],
+              "metal": "алюминий",
+              "appearance": null,
+              "weight_g": 3.31,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "SovMint — пробные 2 рубля 1956 года, A6",
+                "url": "https://sovmint.ru/katalog/2-rublya/2-rublya-1956-probnye/"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-348",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "348"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "sovmint-1956-2r-A17",
+              "marks": [
+                "A17"
+              ],
+              "metal": "медно-цинковый сплав",
+              "appearance": null,
+              "weight_g": 10.17,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "SovMint — пробные 2 рубля 1956 года, A17",
+                "url": "https://sovmint.ru/katalog/2-rublya/2-rublya-1956-probnye/"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-355",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "355"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "sovmint-1956-2r-A30",
+              "marks": [
+                "A30"
+              ],
+              "metal": "железо, плакированное медно-никелевым сплавом",
+              "appearance": "красный",
+              "weight_g": 9.2,
+              "diameter_mm": null,
+              "magnetic": true,
+              "edge": null,
+              "source": {
+                "title": "SovMint — пробные 2 рубля 1956 года, A30",
+                "url": "https://sovmint.ru/katalog/2-rublya/2-rublya-1956-probnye/"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1956-20-kopeek",
+      "year": 1956,
+      "denomination": "20 копеек",
+      "title": "Пробные 20 копеек 1956 года",
+      "status": "disputed",
+      "note": "Атрибуция как пробной монеты оспаривается автором источника. Не считать подтверждённой.",
+      "prototypes": [
+        {
+          "id": "uf-242-A29",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "242"
+          },
+          "design": null,
+          "status": "disputed",
+          "specimens": [
+            {
+              "id": "sovmint-1956-20k-A29",
+              "marks": [
+                "A29"
+              ],
+              "metal": "железо, плакированное красным медно-никелевым сплавом",
+              "appearance": "красный",
+              "weight_g": 3.09,
+              "diameter_mm": null,
+              "magnetic": true,
+              "edge": null,
+              "source": {
+                "title": "SovMint — пробные 20 копеек 1956 года, A29",
+                "url": "https://sovmint.ru/katalog/20-kopeek/20-kopeek-1956-probnye/"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "Автор каталога сомневается, что экземпляр является пробной монетой."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
