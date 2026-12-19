@@ -2732,6 +2732,316 @@
           ]
         }
       ]
+    },
+    {
+      "id": "sssr-1967-1r",
+      "year": 1967,
+      "denomination": "1 рубль",
+      "title": "Пробные 1 рубль 1967 года «50 лет Советской власти»",
+      "status": "documented",
+      "note": "Пробные варианты юбилейной серии «50 лет Советской власти»; в обращение поступили монеты другого дизайна. Отдельные варианты разделены по самостоятельным каталожным страницам и указанной массе. Это каталожные фиксации, не описания отдельных аукционных продаж.",
+      "prototypes": [
+        {
+          "id": "rm-1967-1r-1",
+          "catalogue": null,
+          "design": "Пробный рубль юбилейной серии «50 лет Советской власти».",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-1r-1967",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": 7.5,
+              "diameter_mm": 27,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Russian-Money — пробные 1 рубль 1967 года",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/1-rublj-1967--5820"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация. Указана нормативная толщина 1.9 мм."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1967-50k",
+      "year": 1967,
+      "denomination": "50 копеек",
+      "title": "Пробные 50 копеек 1967 года «50 лет Советской власти»",
+      "status": "documented",
+      "note": "Пробные варианты юбилейной серии «50 лет Советской власти»; в обращение поступили монеты другого дизайна. Отдельные варианты разделены по самостоятельным каталожным страницам и указанной массе. Это каталожные фиксации, не описания отдельных аукционных продаж.",
+      "prototypes": [
+        {
+          "id": "rm-1967-50k-1",
+          "catalogue": null,
+          "design": "Пробный вариант юбилейной серии «50 лет Советской власти»; отдельное описание штемпельных отличий в источнике не приведено.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-50k-1967-57",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": 5.7,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Russian-Money — пробные 50 копеек 1967 года",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/50-kopeek-1967--2929"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация. Диаметр и гурт в источнике не указаны."
+            }
+          ]
+        },
+        {
+          "id": "rm-1967-50k-2",
+          "catalogue": null,
+          "design": "Пробный вариант юбилейной серии «50 лет Советской власти»; отдельное описание штемпельных отличий в источнике не приведено.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-50k-1967-56",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": 5.6,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Russian-Money — пробные 50 копеек 1967 года",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/50-kopeek-1967--2928"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация. Диаметр и гурт в источнике не указаны."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1967-20k",
+      "year": 1967,
+      "denomination": "20 копеек",
+      "title": "Пробные 20 копеек 1967 года «50 лет Советской власти»",
+      "status": "documented",
+      "note": "Пробные варианты юбилейной серии «50 лет Советской власти»; в обращение поступили монеты другого дизайна. Отдельные варианты разделены по самостоятельным каталожным страницам и указанной массе. Это каталожные фиксации, не описания отдельных аукционных продаж.",
+      "prototypes": [
+        {
+          "id": "rm-1967-20k-1",
+          "catalogue": null,
+          "design": "Пробный вариант юбилейной серии «50 лет Советской власти»; отдельное описание штемпельных отличий в источнике не приведено.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-20k-1967-334",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": 3.34,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Russian-Money — пробные 20 копеек 1967 года",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/20-kopeek-1967--2927"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация. Диаметр и гурт в источнике не указаны. Источник сообщает, что известен один экземпляр."
+            }
+          ]
+        },
+        {
+          "id": "rm-1967-20k-2",
+          "catalogue": null,
+          "design": "Пробный вариант юбилейной серии «50 лет Советской власти»; отдельное описание штемпельных отличий в источнике не приведено.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-20k-1967-338",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": 3.38,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Russian-Money — пробные 20 копеек 1967 года",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/20-kopeek-1967--2926"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация. Диаметр и гурт в источнике не указаны."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1967-15k",
+      "year": 1967,
+      "denomination": "15 копеек",
+      "title": "Пробные 15 копеек 1967 года «50 лет Советской власти»",
+      "status": "documented",
+      "note": "Пробные варианты юбилейной серии «50 лет Советской власти»; в обращение поступили монеты другого дизайна. Отдельные варианты разделены по самостоятельным каталожным страницам и указанной массе. Это каталожные фиксации, не описания отдельных аукционных продаж.",
+      "prototypes": [
+        {
+          "id": "rm-1967-15k-1",
+          "catalogue": null,
+          "design": "Аверс: герб СССР образца 1956 года, ниже надпись «ПЯТНАДЦАТЬ КОПЕЕК»; реверс: композиция с солдатами, матросом, знаменем и крейсером «Аврора», даты 1917–1967.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-15k-1967-298",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": 2.98,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Russian-Money — пробные 15 копеек 1967 года",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/15-kopeek-1967--2925"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация. Диаметр и гурт в источнике не указаны."
+            }
+          ]
+        },
+        {
+          "id": "rm-1967-15k-2",
+          "catalogue": null,
+          "design": "Пробный вариант юбилейной серии «50 лет Советской власти»; отдельное описание штемпельных отличий в источнике не приведено.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-15k-1967-243",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": 2.43,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Russian-Money — пробные 15 копеек 1967 года",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/15-kopeek-1967--2924"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация. Диаметр и гурт в источнике не указаны."
+            }
+          ]
+        },
+        {
+          "id": "rm-1967-15k-3",
+          "catalogue": null,
+          "design": "Пробный вариант юбилейной серии «50 лет Советской власти»; отдельное описание штемпельных отличий в источнике не приведено.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-15k-1967-304",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": 3.04,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Russian-Money — пробные 15 копеек 1967 года",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/15-kopeek-1967--2923"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация. Диаметр и гурт в источнике не указаны."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1967-10k",
+      "year": 1967,
+      "denomination": "10 копеек",
+      "title": "Пробные 10 копеек 1967 года «50 лет Советской власти»",
+      "status": "documented",
+      "note": "Пробные варианты юбилейной серии «50 лет Советской власти»; в обращение поступили монеты другого дизайна. Отдельные варианты разделены по самостоятельным каталожным страницам и указанной массе. Это каталожные фиксации, не описания отдельных аукционных продаж.",
+      "prototypes": [
+        {
+          "id": "rm-1967-10k-1",
+          "catalogue": null,
+          "design": "Пробный вариант юбилейной серии «50 лет Советской власти»; отдельное описание штемпельных отличий в источнике не приведено.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-10k-1967-169",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": 1.69,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Russian-Money — пробные 10 копеек 1967 года",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/10-kopeek-1967--2922"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация. Диаметр и гурт в источнике не указаны."
+            }
+          ]
+        },
+        {
+          "id": "rm-1967-10k-2",
+          "catalogue": null,
+          "design": "Пробный вариант юбилейной серии «50 лет Советской власти»; отдельное описание штемпельных отличий в источнике не приведено.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-10k-1967-205",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": 2.05,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Russian-Money — пробные 10 копеек 1967 года",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/10-kopeek-1967--2921"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация. Диаметр и гурт в источнике не указаны."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
