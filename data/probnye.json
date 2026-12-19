@@ -1931,18 +1931,18 @@
               "marks": [],
               "metal": "бронза",
               "appearance": null,
-              "weight_g": 0.96,
+              "weight_g": 1.02,
               "diameter_mm": 15,
               "magnetic": null,
               "edge": "рубчатый",
               "source": {
-                "title": "Аукцион «Монеты и Медали» №56, лот 434 — 1 копейка 1947 года, пробная, Ушаков—Федорин №33",
-                "url": "https://www.numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=0&nominal=0&num=50&orderdirection=DESC&ordername=2&p=0&page=8&per=270"
+                "title": "Аукцион «Монеты и Медали» №164, лот 477 — 1 копейка 1947 года, пробная, Ушаков—Федорин №33",
+                "url": "https://www.numismat.ru/au.shtml?au=164&b=0&descr=&f=0&lottype=0&material=0&nominal=0&num=10&orderdirection=DESC&ordername=3&p=0&page=4&per=0"
               },
               "image": null,
               "imageRights": "not_cleared",
               "recordType": "auction",
-              "note": "Аукцион №56, лот 434 (11.04.2009): бронза, 0,96 г, следы снятия крепёжных дужек, покрыта цапонлаком. В аукционе №164, лот 477 указана масса 1,02 г; до установления, один ли это экземпляр, второй specimen ID не создавался."
+              "note": "Аукцион №164, лот 477: бронза, 1,02 г, следы снятия демонстрационных креплений на лицевой стороне. Более ранний аукцион №56, лот 434, указывал 0,96 г; без доказанной раздельной провенансной истории второй specimen ID не создавался."
             }
           ]
         }
@@ -2078,12 +2078,12 @@
               "edge": "рубчатый",
               "source": {
                 "title": "Аукцион «Монеты и Медали» №164, лот 476 — 2 копейки 1947 года, пробные, Ушаков—Федорин №34",
-                "url": "https://numismat.ru/au.shtml?au=164&b=0&descr=&f=0&lottype=0&material=0&nominal=0&num=12&orderdirection=DESC&ordername=3&p=0&page=2&per=0"
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=45&nominal=0&num=12&orderdirection=DESC&ordername=3&p=0&page=3&per=270"
               },
               "image": null,
               "imageRights": "not_cleared",
               "recordType": "auction",
-              "note": "Аукцион указывает бронзу, массу 2,03 г, следы крепёжных дужек; специализированные каталоги уточняют материал как алюминиевую бронзу. Диаметр 18 мм."
+              "note": "Аукцион №164, лот 476: бронза, 2,03 г, следы крепёжных дужек. Специализированные каталоги уточняют материал как алюминиевую бронзу; диаметр 18 мм."
             }
           ]
         }
