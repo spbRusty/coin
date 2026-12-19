@@ -2766,6 +2766,32 @@
               "note": "Каталожная фиксация. Указана нормативная толщина 1.9 мм."
             }
           ]
+        },
+        {
+          "id": "auction-1967-1r-1056",
+          "catalogue": "Ушаков—Федорин № 450А",
+          "design": "Пробный рубль серии «50 лет Советской власти»: оригинальное сочетание штемпелей аверса № 451 и реверса № 450; реверс неутверждённого рисунка.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-ref-1967-1r-1056",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": 10.56,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "Гуртовая надпись: «СЛАВА ВЕЛИКОМУ ОКТЯБРЮ ★ 1917–1967 ★»",
+              "source": {
+                "title": "Монеты и Медали — аукцион № 80, лот 514",
+                "url": "https://numismat.ru/au.shtml?au=80&b=0&descr=&f=0&lottype=0&material=0&nominal=0&num=12&orderdirection=ASC&ordername=5&p=0&page=43&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction_lot",
+              "note": "Аукционный экземпляр. Не объединять с отдельным музейным вариантом 7,5 г / 27 мм из Russian-Money."
+            }
+          ]
         }
       ]
     },
@@ -2825,7 +2851,7 @@
               "image": null,
               "imageRights": "not_cleared",
               "recordType": "catalogue_reference",
-              "note": "Каталожная фиксация. Диаметр и гурт в источнике не указаны."
+              "note": "Каталожная фиксация. Диаметр и гурт в источнике не указаны. Независимая аукционная фиксация близкой массы 2,04 г: 10 копеек 1967, утверждённый рисунок шт. 2.1, гладкий гурт, Ушаков—Федорин № 530 (аукцион «Монеты и Медали» № 106, лот 574: https://www.numismat.ru/au.shtml?au=106&descr=&lottype=0&material=0&nominal=0&num=10&orderdirection=ASC&ordername=0&page=58&per=0). Разница 0,01 г не оформляется как отдельный вариант."
             }
           ]
         }
@@ -2916,6 +2942,32 @@
               "note": "Каталожная фиксация. Диаметр и гурт в источнике не указаны."
             }
           ]
+        },
+        {
+          "id": "auction-1967-15k-329",
+          "catalogue": "Ушаков—Федорин № 444а",
+          "design": "Пробные 15 копеек с утверждённым рисунком штемпелей (шт. 2.2); чеканка в специальном гладком кольце.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-ref-1967-15k-329",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": 3.29,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "Гладкий (чеканка в гладком кольце)",
+              "source": {
+                "title": "Монеты и Медали — аукцион № 106, лот 571",
+                "url": "https://www.numismat.ru/au.shtml?au=106&descr=&lottype=0&material=0&nominal=0&num=10&orderdirection=ASC&ordername=0&page=58&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction_lot",
+              "note": "Отдельный пробный вариант с утверждённым рисунком и гладким гуртом; не смешивать с тремя вариантами оригинального юбилейного рисунка."
+            }
+          ]
         }
       ]
     },
@@ -2978,6 +3030,32 @@
               "note": "Каталожная фиксация. Диаметр и гурт в источнике не указаны."
             }
           ]
+        },
+        {
+          "id": "auction-1967-20k-372",
+          "catalogue": "Ушаков—Федорин № 445, 446; аналог реверса № 442",
+          "design": "Пробные 20 копеек серии «50 лет Советской власти» с оригинальным неутверждённым рисунком; реверс с крейсером «Аврора».",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-ref-1967-20k-372",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": 3.72,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "Рубчатый",
+              "source": {
+                "title": "Монеты и Медали — аукцион № 126, лот 493",
+                "url": "https://numismat.ru/au.shtml?au=126&b=0&descr=&f=0&lottype=0&material=0&nominal=0&num=10&orderdirection=ASC&ordername=5&p=0&page=50&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction_lot",
+              "note": "Аукционный экземпляр; в каталоге аукциона отмечен как уникальный для номинала 20 копеек вариант реверса «Аврора»."
+            }
+          ]
         }
       ]
     },
@@ -3038,6 +3116,32 @@
               "imageRights": "not_cleared",
               "recordType": "catalogue_reference",
               "note": "Каталожная фиксация. Диаметр и гурт в источнике не указаны."
+            }
+          ]
+        },
+        {
+          "id": "auction-1967-50k-599",
+          "catalogue": "Ушаков—Федорин № 448 (Р-5)",
+          "design": "Пробные 50 копеек юбилейной серии; оригинальный неутверждённый рисунок аверса и реверса.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-ref-1967-50k-599",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": 5.99,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "Гуртовая надпись: «СЛАВА ВЕЛИКОМУ ОКТЯБРЮ ★ 1917–1967 ★»",
+              "source": {
+                "title": "Монеты и Медали — аукцион № 129, лот 510",
+                "url": "https://numismat.ru/au.shtml?au=129&b=0&descr=&f=0&lottype=0&material=0&nominal=0&num=10&orderdirection=ASC&ordername=5&p=0&page=51&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction_lot",
+              "note": "Аукционный экземпляр с массой 5,99 г; сохраняется отдельно от двух каталожных вариантов Russian-Money."
             }
           ]
         }
