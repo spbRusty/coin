@@ -18378,16 +18378,6 @@
       "i": "images/3a70cc35f76801ee.webp"
     },
     {
-      "id": "b8f80f2587",
-      "t": "1 рубль 1978 Олимпиада – Кремль",
-      "y": 1978,
-      "d": "1 рубль",
-      "p": "sssr",
-      "ty": "commemorative",
-      "v": [],
-      "i": "images/fef8539055f66d6d.webp"
-    },
-    {
       "id": "97f3a88f7d",
       "t": "1 рубль 1978 года",
       "y": 1978,
@@ -45710,6 +45700,6 @@
       "i": "assets/placeholder.svg"
     }
   ],
-  "total": 4154,
+  "total": 4153,
   "variantsTotal": 2379
 }
