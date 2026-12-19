@@ -3774,6 +3774,354 @@
           ]
         }
       ]
+    },
+    {
+      "id": "sssr-1982-10-rubles-alma-ata",
+      "year": 1982,
+      "denomination": "10 рублей",
+      "title": "Пробные серебряные 10 рублей 1982 года «Алма-Ата»",
+      "status": "documented",
+      "note": "Пробная монета неосуществлённого проекта «Столицы Советских республик». Известны два варианта оформления фона реверса: матовое и зеркальное поле. Аверс соответствует штемпелям олимпийских монет 10-рублёвого достоинства.",
+      "prototypes": [
+        {
+          "id": "alma-ata",
+          "catalogue": null,
+          "design": "Проект «Столицы Советских республик», город Алма-Ата. Два варианта фона реверса — матовый и зеркальный; штемпель лицевой стороны соответствует олимпийским 10 рублям.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-10r-1982-alma-ata-matte",
+              "marks": [],
+              "metal": "серебро 900-й пробы",
+              "appearance": null,
+              "weight_g": 33.33,
+              "diameter_mm": 39,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Gdenashel — 10 рублей 1982 года «Алма-Ата», матовое поле",
+                "url": "https://gdenashel.ru/coins/sssr/probnye/1961-1992/10-rubley"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация варианта с матовым фоном реверса; параметры монеты приведены общие для выпуска."
+            },
+            {
+              "id": "ref-10r-1982-alma-ata-mirror",
+              "marks": [],
+              "metal": "серебро 900-й пробы",
+              "appearance": null,
+              "weight_g": 33.33,
+              "diameter_mm": 39,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Gdenashel — 10 рублей 1982 года «Алма-Ата», зеркальное поле",
+                "url": "https://gdenashel.ru/coins/sssr/probnye/1961-1992/10-rubley"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация варианта с зеркальным фоном реверса; параметры монеты приведены общие для выпуска."
+            },
+            {
+              "id": "auction-mm33-lot445-alma-ata",
+              "marks": [],
+              "metal": "серебро 900-й пробы",
+              "appearance": null,
+              "weight_g": 33.34,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "рифлёный",
+              "source": {
+                "title": "Аукцион «Монеты и Медали» №33, лот 445 — 10 рублей 1982 года «Алма-Ата»",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=0&material=42&nominal=0&num=12&orderdirection=ASC&ordername=1&p=0&page=639&per=270"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Конкретный аукционный экземпляр ЛМД. Описание лота не уточняет, матовый или зеркальный фон реверса; экземпляр не отнесён к одному из двух вариантов."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1983-10-rubles-tashkent",
+      "year": 1983,
+      "denomination": "10 рублей",
+      "title": "Пробные серебряные 10 рублей 1983 года «Ташкент»",
+      "status": "documented",
+      "note": "Пробная монета неосуществлённого проекта «Столицы Советских республик». Серебро 900-й пробы, ЛМД, качество АЦ.",
+      "prototypes": [
+        {
+          "id": "tashkent",
+          "catalogue": null,
+          "design": "Проект «Столицы Советских республик», город Ташкент; лицевая сторона использует штемпель олимпийских монет 10-рублёвого достоинства.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-10r-1983-tashkent",
+              "marks": [],
+              "metal": "серебро 900-й пробы",
+              "appearance": null,
+              "weight_g": 33.33,
+              "diameter_mm": 39,
+              "magnetic": null,
+              "edge": "рифлёный",
+              "source": {
+                "title": "Russian-Money — 10 рублей 1983 года «Ташкент»",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/10-rublej-tashkent-1983-lmd-unc--2996"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация: ЛМД, 33,33 г, 39 мм, качество АЦ."
+            },
+            {
+              "id": "auction-mm33-lot446-tashkent",
+              "marks": [],
+              "metal": "серебро 900-й пробы",
+              "appearance": null,
+              "weight_g": 33.34,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "рифлёный",
+              "source": {
+                "title": "Аукцион «Монеты и Медали» №33, лот 446 — 10 рублей 1983 года «Ташкент»",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=0&material=42&nominal=0&num=12&orderdirection=ASC&ordername=1&p=0&page=639&per=270"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Конкретный аукционный экземпляр ЛМД; масса 33,34 г."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1987-2-копейки-iron-trial",
+      "year": 1987,
+      "denomination": "2 копейки",
+      "title": "Пробные 2 копейки 1987 года в железе, плакированном медно-цинковым сплавом",
+      "status": "documented",
+      "note": "Технологические испытания монетного ряда: железная заготовка с медно-цинковым покрытием, магнитная. Ушаков—Федорин №541 (Р4).",
+      "prototypes": [
+        {
+          "id": "uf-541",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "541",
+            "rarity": "Р4"
+          },
+          "design": "Аверс: штемпель 2; вторые от земного шара колосья с длинными остями, герб отодвинут от канта, 15 витков ленты; реверс: штемпель Ф-126.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-2копейки-1987-uf541",
+              "marks": [],
+              "metal": "железо, плакированное медно-цинковым сплавом",
+              "appearance": null,
+              "weight_g": 2.02,
+              "diameter_mm": 18,
+              "magnetic": null,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Raritetus — пробные 2 копейки 1987 года, УФ №541",
+                "url": "https://www.raritetus.ru/stoimost-monet/monety-sssr/probnye/2-kopejki-1987-probnye-15881/"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Справочные параметры каталога. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1987-3-копейки-iron-trial",
+      "year": 1987,
+      "denomination": "3 копейки",
+      "title": "Пробные 3 копейки 1987 года в железе, плакированном медно-цинковым сплавом",
+      "status": "documented",
+      "note": "Технологические испытания монетного ряда: железная заготовка с медно-цинковым покрытием, магнитная. Ушаков—Федорин №542 (Р4).",
+      "prototypes": [
+        {
+          "id": "uf-542",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "542",
+            "rarity": "Р4"
+          },
+          "design": "Аверс: штемпель 3.2; герб приспущен, 15 витков ленты; реверс: штемпель Ф-124.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-3копейки-1987-uf542",
+              "marks": [],
+              "metal": "железо, плакированное медно-цинковым сплавом",
+              "appearance": null,
+              "weight_g": 3.03,
+              "diameter_mm": 22,
+              "magnetic": null,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Raritetus — пробные 3 копейки 1987 года, УФ №542",
+                "url": "https://www.raritetus.ru/stoimost-monet/monety-sssr/probnye/3-kopejki-1987-probnye-15882/"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Справочные параметры каталога. "
+            },
+            {
+              "id": "auction-mm73-lot542-uf542",
+              "marks": [],
+              "metal": "железо, плакированное медно-цинковым сплавом",
+              "appearance": null,
+              "weight_g": 3,
+              "diameter_mm": null,
+              "magnetic": true,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Аукцион «Монеты и Медали» №73, лот 542 — пробные 3 копейки 1987 года",
+                "url": "https://numismat.ru/au.shtml?au=73&b=0&descr=&f=0&lottype=0&material=0&nominal=0&num=10&orderdirection=ASC&ordername=5&p=0&page=14&per=270"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Конкретный аукционный экземпляр Ушаков—Федорин №542 (Р-4); масса 3,00 г. Справочная масса другого каталога — 3,03 г."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1987-5-копеек-iron-trial",
+      "year": 1987,
+      "denomination": "5 копеек",
+      "title": "Пробные 5 копеек 1987 года в железе, плакированном медно-цинковым сплавом",
+      "status": "documented",
+      "note": "Технологические испытания монетного ряда: железная заготовка с медно-цинковым покрытием, магнитная. Ушаков—Федорин №543 (Р4).",
+      "prototypes": [
+        {
+          "id": "uf-543",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "543",
+            "rarity": "Р4"
+          },
+          "design": "Аверс: штемпель 3; большая звезда с широкими лучами, 15 витков ленты; реверс: штемпель Ф-102.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-5копеек-1987-uf543",
+              "marks": [],
+              "metal": "железо, плакированное медно-цинковым сплавом",
+              "appearance": null,
+              "weight_g": 5.09,
+              "diameter_mm": 25,
+              "magnetic": null,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Raritetus — пробные 5 копеек 1987 года, УФ №543",
+                "url": "https://www.raritetus.ru/stoimost-monet/monety-sssr/probnye/5-kopeek-1987-probnye-15883/"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Справочные параметры каталога. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1988-1-kopeck-iron-trials",
+      "year": 1988,
+      "denomination": "1 копейка",
+      "title": "Пробные 1 копейка 1988 года в железе с плакировкой",
+      "status": "documented",
+      "note": "Подтверждены два разных технологических исполнения: железо с медно-цинковым покрытием (Ушаков—Федорин №544, Р-4) и сталь с красномедной плакировкой, ЛМД. Не объединять в один вариант.",
+      "prototypes": [
+        {
+          "id": "uf-544-iron-brass-plating",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "544",
+            "rarity": "Р4"
+          },
+          "design": "Железная заготовка, плакированная медно-цинковым сплавом; магнитная. Штемпель аверса Ф-120, реверс А.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-1k-1988-uf544",
+              "marks": [],
+              "metal": "железо, плакированное медно-цинковым сплавом",
+              "appearance": null,
+              "weight_g": 0.99,
+              "diameter_mm": 15,
+              "magnetic": null,
+              "edge": "рубчатый",
+              "source": {
+                "title": "SovMint — пробная 1 копейка 1988 года, УФ №544",
+                "url": "https://sovmint.ru/katalog/1-kopejka/1-kopejka-1988-probnye/"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация; магнитная. Диаметр 15 мм по Arhivmonet."
+            },
+            {
+              "id": "auction-mm79-lot515-uf544",
+              "marks": [],
+              "metal": "железо, плакированное медно-цинковым сплавом",
+              "appearance": null,
+              "weight_g": 0.99,
+              "diameter_mm": null,
+              "magnetic": true,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Аукцион «Монеты и Медали» №79, лот 515 — пробная 1 копейка 1988 года",
+                "url": "https://www.numismat.ru/au.shtml?au=79&b=0&descr=&f=0&lottype=0&material=0&nominal=0&num=10&orderdirection=ASC&ordername=5&p=0&page=14&per=270"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Конкретный аукционный экземпляр; Ушаков—Федорин №544 (Р-4), масса 0,99 г."
+            }
+          ]
+        },
+        {
+          "id": "lmd-steel-red-copper-plating",
+          "catalogue": null,
+          "design": "Стальная магнитная заготовка, плакированная красной медью; ЛМД. Отличается от варианта №544 материалом покрытия.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-mm50-lot470-lmd-red-copper",
+              "marks": [],
+              "metal": "сталь, плакированная красной медью",
+              "appearance": "красная",
+              "weight_g": 1,
+              "diameter_mm": null,
+              "magnetic": true,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Аукцион «Монеты и Медали» №50, лот 470 — пробная 1 копейка 1988 года, ЛМД",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=0&material=45&nominal=0&num=44&orderdirection=ASC&ordername=4&p=0&page=53&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Конкретный аукционный экземпляр: сталь с красномедной плакировкой, магнитная, масса 1,00 г. В описании указано, что это пробный технологический экземпляр; номер Ушакова—Федорина не присвоен."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
