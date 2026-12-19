@@ -2572,6 +2572,130 @@
           ]
         }
       ]
+    },
+    {
+      "id": "sssr-1963-50-kopeek",
+      "year": 1963,
+      "denomination": "50 копеек",
+      "title": "Пробные 50 копеек 1963 года",
+      "status": "documented",
+      "note": "В каталоге выделены два пробных варианта: с видом Кремля и с обычным дизайном, но уменьшенными элементами рисунка и мелкой датой. Обычный дизайн с датой 1963 известен только в пробном варианте; регулярные 50 копеек этого года не выпускались.",
+      "prototypes": [
+        {
+          "id": "rm-1963-50k-kremlin",
+          "catalogue": null,
+          "design": "Вариант с изображением Московского Кремля.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-1963-50k-kremlin",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Russian-Money — каталог пробных монет СССР, музейные экземпляры 1963 года",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/50-kopeek-1963--9361"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация музейного экземпляра. Источник указывает медно-никелевый сплав, но не приводит массу, диаметр и гурт."
+            }
+          ]
+        },
+        {
+          "id": "rm-1963-50k-small-date",
+          "catalogue": null,
+          "design": "Обычный дизайн; дата выполнена мелкими цифрами. Аверс немного меньше, чем у монет 1961 и 1964 годов; реверс заметно меньше.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-1963-50k-small-date",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Russian-Money — каталог пробных монет СССР, музейные экземпляры 1963 года",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/50-kopeek-1963--9360"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация музейного экземпляра. В источнике указано, что 50 копеек с датой 1963 известны только в пробном варианте; масса, диаметр и гурт не приведены."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1963-1-ruble",
+      "year": 1963,
+      "denomination": "1 рубль",
+      "title": "Пробные 1 рубль 1963 года",
+      "status": "documented",
+      "note": "Два музейных варианта отличаются шириной цифры «1» в номинале: узкая и широкая. Для обоих источник описывает длинные лучи солнца и белый металл; точный состав сплава и технические параметры не указаны. Регулярный рубль 1963 года в обращение не выпускался.",
+      "prototypes": [
+        {
+          "id": "rm-1963-1r-narrow",
+          "catalogue": null,
+          "design": "Узкая цифра единицы в номинале; длинные лучи солнца.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-1963-1r-narrow",
+              "marks": [],
+              "metal": "металл белого цвета",
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Russian-Money — каталог пробных монет СССР, музейные экземпляры 1963 года",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/1-rublj-1963--10214"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация музейного экземпляра из экспозиции музея Гознака. Источник не уточняет состав сплава и не приводит массу, диаметр и гурт."
+            }
+          ]
+        },
+        {
+          "id": "rm-1963-1r-wide",
+          "catalogue": null,
+          "design": "Широкая цифра единицы в номинале; длинные лучи солнца.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-1963-1r-wide",
+              "marks": [],
+              "metal": "металл белого цвета",
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Russian-Money — каталог пробных монет СССР, музейные экземпляры 1963 года",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/1-rublj-1963--10215"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация музейного экземпляра из экспозиции музея Гознака. Источник не уточняет состав сплава и не приводит массу, диаметр и гурт."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
