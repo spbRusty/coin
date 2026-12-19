@@ -42,115 +42,6 @@
       ]
     },
     {
-      "id": "sssr-1953-2-kopeyki",
-      "year": 1953,
-      "denomination": "2 копейки",
-      "title": "Пробные 2 копейки 1953 года",
-      "status": "documented",
-      "prototypes": [
-        {
-          "id": "uf-65",
-          "catalogue": {
-            "name": "Ушаков—Федорин",
-            "number": "65",
-            "rarity": "Р4"
-          },
-          "design": "Надпись «СССР» под гербом; под номиналом скрещенные серп и молот.",
-          "status": "documented",
-          "specimens": [
-            {
-              "id": "sovmint-1953-2k-65",
-              "marks": [],
-              "metal": "медно-цинково-никелевый сплав",
-              "appearance": "серо-стальной",
-              "weight_g": 2.06,
-              "diameter_mm": null,
-              "magnetic": null,
-              "edge": null,
-              "source": {
-                "title": "SovMint — пробные 2 копейки 1953 года",
-                "url": "https://sovmint.ru/katalog/2-kopejki/2-kopejki-1953-probnye/"
-              },
-              "image": null,
-              "imageRights": "not_cleared"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sssr-1953-3-kopeyki",
-      "year": 1953,
-      "denomination": "3 копейки",
-      "title": "Пробные 3 копейки 1953 года",
-      "status": "documented",
-      "prototypes": [
-        {
-          "id": "uf-64",
-          "catalogue": {
-            "name": "Ушаков—Федорин",
-            "number": "64",
-            "rarity": "Р3"
-          },
-          "design": "Круговая надпись вокруг герба; под номиналом скрещенные серп и молот.",
-          "status": "documented",
-          "specimens": [
-            {
-              "id": "sovmint-1953-3k-64",
-              "marks": [],
-              "metal": "железо-хромо-никелевый сплав",
-              "appearance": "серо-стальной",
-              "weight_g": 2.66,
-              "diameter_mm": null,
-              "magnetic": null,
-              "edge": null,
-              "source": {
-                "title": "SovMint — пробные 3 копейки 1953 года",
-                "url": "https://sovmint.ru/katalog/3-kopejki/3-kopejki-1953-probnye/"
-              },
-              "image": null,
-              "imageRights": "not_cleared"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sssr-1953-5-kopeek",
-      "year": 1953,
-      "denomination": "5 копеек",
-      "title": "Пробные 5 копеек 1953 года",
-      "status": "provisional",
-      "note": "Неполное описание: не установлены рисунок сторон и каталожная атрибуция.",
-      "prototypes": [
-        {
-          "id": "unattributed-5k-1953",
-          "catalogue": null,
-          "design": null,
-          "status": "provisional",
-          "specimens": [
-            {
-              "id": "sovmint-1953-5k-unattributed",
-              "marks": [],
-              "metal": "медно-никелевый сплав",
-              "appearance": null,
-              "weight_g": 5.34,
-              "diameter_mm": null,
-              "magnetic": null,
-              "edge": null,
-              "source": {
-                "title": "SovMint — пробные 5 копеек 1953 года",
-                "url": "https://sovmint.ru/katalog/5-kopeek/5-kopeek-1953-probnye/"
-              },
-              "image": null,
-              "imageRights": "not_cleared",
-              "note": "На странице не указаны рисунок сторон и номер Ушакова—Федорина. В аукционном архиве упоминаются №78, №79 и обозначение №78а без надёжной привязки к этому описанию."
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "sssr-1953-10-kopeek",
       "year": 1953,
       "denomination": "10 копеек",
@@ -253,6 +144,43 @@
       ]
     },
     {
+      "id": "sssr-1953-2-kopeyki",
+      "year": 1953,
+      "denomination": "2 копейки",
+      "title": "Пробные 2 копейки 1953 года",
+      "status": "documented",
+      "prototypes": [
+        {
+          "id": "uf-65",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "65",
+            "rarity": "Р4"
+          },
+          "design": "Надпись «СССР» под гербом; под номиналом скрещенные серп и молот.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "sovmint-1953-2k-65",
+              "marks": [],
+              "metal": "медно-цинково-никелевый сплав",
+              "appearance": "серо-стальной",
+              "weight_g": 2.06,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "SovMint — пробные 2 копейки 1953 года",
+                "url": "https://sovmint.ru/katalog/2-kopejki/2-kopejki-1953-probnye/"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "sssr-1953-20-kopeek",
       "year": 1953,
       "denomination": "20 копеек",
@@ -346,6 +274,78 @@
       ]
     },
     {
+      "id": "sssr-1953-3-kopeyki",
+      "year": 1953,
+      "denomination": "3 копейки",
+      "title": "Пробные 3 копейки 1953 года",
+      "status": "documented",
+      "prototypes": [
+        {
+          "id": "uf-64",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "64",
+            "rarity": "Р3"
+          },
+          "design": "Круговая надпись вокруг герба; под номиналом скрещенные серп и молот.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "sovmint-1953-3k-64",
+              "marks": [],
+              "metal": "железо-хромо-никелевый сплав",
+              "appearance": "серо-стальной",
+              "weight_g": 2.66,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "SovMint — пробные 3 копейки 1953 года",
+                "url": "https://sovmint.ru/katalog/3-kopejki/3-kopejki-1953-probnye/"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1953-5-kopeek",
+      "year": 1953,
+      "denomination": "5 копеек",
+      "title": "Пробные 5 копеек 1953 года",
+      "status": "provisional",
+      "note": "Неполное описание: не установлены рисунок сторон и каталожная атрибуция.",
+      "prototypes": [
+        {
+          "id": "unattributed-5k-1953",
+          "catalogue": null,
+          "design": null,
+          "status": "provisional",
+          "specimens": [
+            {
+              "id": "sovmint-1953-5k-unattributed",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": 5.34,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "SovMint — пробные 5 копеек 1953 года",
+                "url": "https://sovmint.ru/katalog/5-kopeek/5-kopeek-1953-probnye/"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "На странице не указаны рисунок сторон и номер Ушакова—Федорина. В аукционном архиве упоминаются №78, №79 и обозначение №78а без надёжной привязки к этому описанию."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "sssr-1953-50-kopeek",
       "year": 1953,
       "denomination": "50 копеек",
@@ -405,6 +405,65 @@
               },
               "image": null,
               "imageRights": "not_cleared"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1956-1-rubl",
+      "year": 1956,
+      "denomination": "1 рубль",
+      "title": "Пробные 1 рубль 1956 года",
+      "status": "provisional",
+      "note": "Масса A20 расходится в источниках: 8,74 г и 7,90 г. Не объединять значения и не выбирать одно без сверки экземпляра.",
+      "prototypes": [
+        {
+          "id": "uf-313-A20",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "313"
+          },
+          "design": null,
+          "status": "disputed",
+          "specimens": [
+            {
+              "id": "sovmint-1956-1r-A20",
+              "marks": [
+                "A20"
+              ],
+              "metal": "медно-цинко-никелевый сплав",
+              "appearance": "жёлто-серый",
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "SovMint — пробный 1 рубль 1956 года, A20",
+                "url": "https://sovmint.ru/katalog/1-rubl/1-rubl-1956-probnye/"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "Источник приводит массу 8,74 г."
+            },
+            {
+              "id": "moneta-russia-1956-1r-A20",
+              "marks": [
+                "A20"
+              ],
+              "metal": "медно-цинко-никелевый сплав",
+              "appearance": "жёлто-серый",
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Moneta-Russia — пробные монеты 1956 года, A20",
+                "url": "https://moneta-russia.ru/soyuz/probnye/monety-1956-goda.php"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "Источник приводит массу 7,90 г. Не установлено, относится ли расхождение к разным физическим экземплярам или к ошибке описания."
             }
           ]
         }
@@ -752,6 +811,238 @@
               },
               "image": null,
               "imageRights": "not_cleared"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1956-15-kopeek",
+      "year": 1956,
+      "denomination": "15 копеек",
+      "title": "Пробные 15 копеек 1956 года",
+      "status": "documented",
+      "prototypes": [
+        {
+          "id": "uf-191",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "191"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "sovmint-1956-15k-A10",
+              "marks": [
+                "A10"
+              ],
+              "metal": "алюминиево-медный сплав с марганцем",
+              "appearance": null,
+              "weight_g": 0.77,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "SovMint — пробные 15 копеек 1956 года, A10",
+                "url": "https://sovmint.ru/katalog/15-kopeek/15-kopeek-1956-probnye/"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-194",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "194"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "sovmint-1956-15k-A13",
+              "marks": [
+                "A13"
+              ],
+              "metal": "медно-цинковый сплав с никелем",
+              "appearance": null,
+              "weight_g": 2.58,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "SovMint — пробные 15 копеек 1956 года, A13",
+                "url": "https://sovmint.ru/katalog/15-kopeek/15-kopeek-1956-probnye/"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-196",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "196"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "sovmint-1956-15k-A15",
+              "marks": [
+                "A15"
+              ],
+              "metal": "медно-цинковый сплав",
+              "appearance": null,
+              "weight_g": 2.42,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "SovMint — пробные 15 копеек 1956 года, A15",
+                "url": "https://sovmint.ru/katalog/15-kopeek/15-kopeek-1956-probnye/"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1956-2-rublya",
+      "year": 1956,
+      "denomination": "2 рубля",
+      "title": "Пробные 2 рубля 1956 года",
+      "status": "documented",
+      "prototypes": [
+        {
+          "id": "uf-339",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "339"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "sovmint-1956-2r-A6",
+              "marks": [
+                "A6"
+              ],
+              "metal": "алюминий",
+              "appearance": null,
+              "weight_g": 3.31,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "SovMint — пробные 2 рубля 1956 года, A6",
+                "url": "https://sovmint.ru/katalog/2-rublya/2-rublya-1956-probnye/"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-348",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "348"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "sovmint-1956-2r-A17",
+              "marks": [
+                "A17"
+              ],
+              "metal": "медно-цинковый сплав",
+              "appearance": null,
+              "weight_g": 10.17,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "SovMint — пробные 2 рубля 1956 года, A17",
+                "url": "https://sovmint.ru/katalog/2-rublya/2-rublya-1956-probnye/"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-355",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "355"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "sovmint-1956-2r-A30",
+              "marks": [
+                "A30"
+              ],
+              "metal": "железо, плакированное медно-никелевым сплавом",
+              "appearance": "красный",
+              "weight_g": 9.2,
+              "diameter_mm": null,
+              "magnetic": true,
+              "edge": null,
+              "source": {
+                "title": "SovMint — пробные 2 рубля 1956 года, A30",
+                "url": "https://sovmint.ru/katalog/2-rublya/2-rublya-1956-probnye/"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1956-20-kopeek",
+      "year": 1956,
+      "denomination": "20 копеек",
+      "title": "Пробные 20 копеек 1956 года",
+      "status": "disputed",
+      "note": "Атрибуция как пробной монеты оспаривается автором источника. Не считать подтверждённой.",
+      "prototypes": [
+        {
+          "id": "uf-242-A29",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "242"
+          },
+          "design": null,
+          "status": "disputed",
+          "specimens": [
+            {
+              "id": "sovmint-1956-20k-A29",
+              "marks": [
+                "A29"
+              ],
+              "metal": "железо, плакированное красным медно-никелевым сплавом",
+              "appearance": "красный",
+              "weight_g": 3.09,
+              "diameter_mm": null,
+              "magnetic": true,
+              "edge": null,
+              "source": {
+                "title": "SovMint — пробные 20 копеек 1956 года, A29",
+                "url": "https://sovmint.ru/katalog/20-kopeek/20-kopeek-1956-probnye/"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "Автор каталога сомневается, что экземпляр является пробной монетой."
             }
           ]
         }
@@ -1112,297 +1403,6 @@
               "image": null,
               "imageRights": "not_cleared",
               "note": "В доступном описании не установлена надёжная привязка к номеру Ушакова—Федорина."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sssr-1956-15-kopeek",
-      "year": 1956,
-      "denomination": "15 копеек",
-      "title": "Пробные 15 копеек 1956 года",
-      "status": "documented",
-      "prototypes": [
-        {
-          "id": "uf-191",
-          "catalogue": {
-            "name": "Ушаков—Федорин",
-            "number": "191"
-          },
-          "design": null,
-          "status": "documented",
-          "specimens": [
-            {
-              "id": "sovmint-1956-15k-A10",
-              "marks": [
-                "A10"
-              ],
-              "metal": "алюминиево-медный сплав с марганцем",
-              "appearance": null,
-              "weight_g": 0.77,
-              "diameter_mm": null,
-              "magnetic": null,
-              "edge": null,
-              "source": {
-                "title": "SovMint — пробные 15 копеек 1956 года, A10",
-                "url": "https://sovmint.ru/katalog/15-kopeek/15-kopeek-1956-probnye/"
-              },
-              "image": null,
-              "imageRights": "not_cleared"
-            }
-          ]
-        },
-        {
-          "id": "uf-194",
-          "catalogue": {
-            "name": "Ушаков—Федорин",
-            "number": "194"
-          },
-          "design": null,
-          "status": "documented",
-          "specimens": [
-            {
-              "id": "sovmint-1956-15k-A13",
-              "marks": [
-                "A13"
-              ],
-              "metal": "медно-цинковый сплав с никелем",
-              "appearance": null,
-              "weight_g": 2.58,
-              "diameter_mm": null,
-              "magnetic": null,
-              "edge": null,
-              "source": {
-                "title": "SovMint — пробные 15 копеек 1956 года, A13",
-                "url": "https://sovmint.ru/katalog/15-kopeek/15-kopeek-1956-probnye/"
-              },
-              "image": null,
-              "imageRights": "not_cleared"
-            }
-          ]
-        },
-        {
-          "id": "uf-196",
-          "catalogue": {
-            "name": "Ушаков—Федорин",
-            "number": "196"
-          },
-          "design": null,
-          "status": "documented",
-          "specimens": [
-            {
-              "id": "sovmint-1956-15k-A15",
-              "marks": [
-                "A15"
-              ],
-              "metal": "медно-цинковый сплав",
-              "appearance": null,
-              "weight_g": 2.42,
-              "diameter_mm": null,
-              "magnetic": null,
-              "edge": null,
-              "source": {
-                "title": "SovMint — пробные 15 копеек 1956 года, A15",
-                "url": "https://sovmint.ru/katalog/15-kopeek/15-kopeek-1956-probnye/"
-              },
-              "image": null,
-              "imageRights": "not_cleared"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sssr-1956-1-rubl",
-      "year": 1956,
-      "denomination": "1 рубль",
-      "title": "Пробные 1 рубль 1956 года",
-      "status": "provisional",
-      "note": "Масса A20 расходится в источниках: 8,74 г и 7,90 г. Не объединять значения и не выбирать одно без сверки экземпляра.",
-      "prototypes": [
-        {
-          "id": "uf-313-A20",
-          "catalogue": {
-            "name": "Ушаков—Федорин",
-            "number": "313"
-          },
-          "design": null,
-          "status": "disputed",
-          "specimens": [
-            {
-              "id": "sovmint-1956-1r-A20",
-              "marks": [
-                "A20"
-              ],
-              "metal": "медно-цинко-никелевый сплав",
-              "appearance": "жёлто-серый",
-              "weight_g": null,
-              "diameter_mm": null,
-              "magnetic": null,
-              "edge": null,
-              "source": {
-                "title": "SovMint — пробный 1 рубль 1956 года, A20",
-                "url": "https://sovmint.ru/katalog/1-rubl/1-rubl-1956-probnye/"
-              },
-              "image": null,
-              "imageRights": "not_cleared",
-              "note": "Источник приводит массу 8,74 г."
-            },
-            {
-              "id": "moneta-russia-1956-1r-A20",
-              "marks": [
-                "A20"
-              ],
-              "metal": "медно-цинко-никелевый сплав",
-              "appearance": "жёлто-серый",
-              "weight_g": null,
-              "diameter_mm": null,
-              "magnetic": null,
-              "edge": null,
-              "source": {
-                "title": "Moneta-Russia — пробные монеты 1956 года, A20",
-                "url": "https://moneta-russia.ru/soyuz/probnye/monety-1956-goda.php"
-              },
-              "image": null,
-              "imageRights": "not_cleared",
-              "note": "Источник приводит массу 7,90 г. Не установлено, относится ли расхождение к разным физическим экземплярам или к ошибке описания."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sssr-1956-2-rublya",
-      "year": 1956,
-      "denomination": "2 рубля",
-      "title": "Пробные 2 рубля 1956 года",
-      "status": "documented",
-      "prototypes": [
-        {
-          "id": "uf-339",
-          "catalogue": {
-            "name": "Ушаков—Федорин",
-            "number": "339"
-          },
-          "design": null,
-          "status": "documented",
-          "specimens": [
-            {
-              "id": "sovmint-1956-2r-A6",
-              "marks": [
-                "A6"
-              ],
-              "metal": "алюминий",
-              "appearance": null,
-              "weight_g": 3.31,
-              "diameter_mm": null,
-              "magnetic": null,
-              "edge": null,
-              "source": {
-                "title": "SovMint — пробные 2 рубля 1956 года, A6",
-                "url": "https://sovmint.ru/katalog/2-rublya/2-rublya-1956-probnye/"
-              },
-              "image": null,
-              "imageRights": "not_cleared"
-            }
-          ]
-        },
-        {
-          "id": "uf-348",
-          "catalogue": {
-            "name": "Ушаков—Федорин",
-            "number": "348"
-          },
-          "design": null,
-          "status": "documented",
-          "specimens": [
-            {
-              "id": "sovmint-1956-2r-A17",
-              "marks": [
-                "A17"
-              ],
-              "metal": "медно-цинковый сплав",
-              "appearance": null,
-              "weight_g": 10.17,
-              "diameter_mm": null,
-              "magnetic": null,
-              "edge": null,
-              "source": {
-                "title": "SovMint — пробные 2 рубля 1956 года, A17",
-                "url": "https://sovmint.ru/katalog/2-rublya/2-rublya-1956-probnye/"
-              },
-              "image": null,
-              "imageRights": "not_cleared"
-            }
-          ]
-        },
-        {
-          "id": "uf-355",
-          "catalogue": {
-            "name": "Ушаков—Федорин",
-            "number": "355"
-          },
-          "design": null,
-          "status": "documented",
-          "specimens": [
-            {
-              "id": "sovmint-1956-2r-A30",
-              "marks": [
-                "A30"
-              ],
-              "metal": "железо, плакированное медно-никелевым сплавом",
-              "appearance": "красный",
-              "weight_g": 9.2,
-              "diameter_mm": null,
-              "magnetic": true,
-              "edge": null,
-              "source": {
-                "title": "SovMint — пробные 2 рубля 1956 года, A30",
-                "url": "https://sovmint.ru/katalog/2-rublya/2-rublya-1956-probnye/"
-              },
-              "image": null,
-              "imageRights": "not_cleared"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sssr-1956-20-kopeek",
-      "year": 1956,
-      "denomination": "20 копеек",
-      "title": "Пробные 20 копеек 1956 года",
-      "status": "disputed",
-      "note": "Атрибуция как пробной монеты оспаривается автором источника. Не считать подтверждённой.",
-      "prototypes": [
-        {
-          "id": "uf-242-A29",
-          "catalogue": {
-            "name": "Ушаков—Федорин",
-            "number": "242"
-          },
-          "design": null,
-          "status": "disputed",
-          "specimens": [
-            {
-              "id": "sovmint-1956-20k-A29",
-              "marks": [
-                "A29"
-              ],
-              "metal": "железо, плакированное красным медно-никелевым сплавом",
-              "appearance": "красный",
-              "weight_g": 3.09,
-              "diameter_mm": null,
-              "magnetic": true,
-              "edge": null,
-              "source": {
-                "title": "SovMint — пробные 20 копеек 1956 года, A29",
-                "url": "https://sovmint.ru/katalog/20-kopeek/20-kopeek-1956-probnye/"
-              },
-              "image": null,
-              "imageRights": "not_cleared",
-              "note": "Автор каталога сомневается, что экземпляр является пробной монетой."
             }
           ]
         }
@@ -1845,294 +1845,6 @@
       ]
     },
     {
-      "id": "sssr-1961-20-kopeek",
-      "year": 1961,
-      "denomination": "20 копеек",
-      "title": "Пробные 20 копеек 1961 года",
-      "status": "documented",
-      "note": "Федорин описывает варианты реверса по размеру цифр даты. Упомянут вероятный третий вариант, но его изображение отсутствует; он не внесён отдельной записью.",
-      "prototypes": [
-        {
-          "id": "f-59",
-          "catalogue": {
-            "name": "Федорин",
-            "number": "Ф-59",
-            "rarity": null
-          },
-          "design": "Крупные цифры даты на реверсе.",
-          "status": "documented",
-          "specimens": [
-            {
-              "id": "fedorin-1961-20k-f59",
-              "marks": [],
-              "metal": null,
-              "appearance": null,
-              "weight_g": null,
-              "diameter_mm": null,
-              "magnetic": null,
-              "edge": null,
-              "source": {
-                "title": "А. И. Федорин — «Монеты страны Советов. 1921–1991», приложение «Пробные монеты»",
-                "url": "https://ru.djvu.online/file/RFahY5p62w9Bs"
-              },
-              "image": null,
-              "imageRights": "not_cleared",
-              "recordType": "catalogue_reference",
-              "note": "Каталожное описание, с. 329. Пробные экземпляры отмечены в медно-никелевом сплаве и латуни; источник не распределяет эти металлы по отдельным вариантам."
-            }
-          ]
-        },
-        {
-          "id": "f-60",
-          "catalogue": {
-            "name": "Федорин",
-            "number": "Ф-60",
-            "rarity": null
-          },
-          "design": "Средние цифры даты на реверсе.",
-          "status": "documented",
-          "specimens": [
-            {
-              "id": "fedorin-1961-20k-f60",
-              "marks": [],
-              "metal": null,
-              "appearance": null,
-              "weight_g": null,
-              "diameter_mm": null,
-              "magnetic": null,
-              "edge": null,
-              "source": {
-                "title": "А. И. Федорин — «Монеты страны Советов. 1921–1991», приложение «Пробные монеты»",
-                "url": "https://ru.djvu.online/file/RFahY5p62w9Bs"
-              },
-              "image": null,
-              "imageRights": "not_cleared",
-              "recordType": "catalogue_reference",
-              "note": "Каталожное описание, с. 329. Пробные экземпляры отмечены в медно-никелевом сплаве и латуни; источник не распределяет эти металлы по отдельным вариантам."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sssr-1961-15-kopeek",
-      "year": 1961,
-      "denomination": "15 копеек",
-      "title": "Пробные 15 копеек 1961 года",
-      "status": "documented",
-      "note": "Каталог выделяет два описанных размера цифр даты на реверсе; возможный мелкий вариант упомянут без изображения.",
-      "prototypes": [
-        {
-          "id": "f-79",
-          "catalogue": {
-            "name": "Федорин",
-            "number": "Ф-79",
-            "rarity": null
-          },
-          "design": "Крупные цифры даты на реверсе.",
-          "status": "documented",
-          "specimens": [
-            {
-              "id": "fedorin-1961-15k-f79",
-              "marks": [],
-              "metal": null,
-              "appearance": null,
-              "weight_g": null,
-              "diameter_mm": null,
-              "magnetic": null,
-              "edge": null,
-              "source": {
-                "title": "А. И. Федорин — «Монеты страны Советов. 1921–1991», приложение «Пробные монеты»",
-                "url": "https://ru.djvu.online/file/RFahY5p62w9Bs"
-              },
-              "image": null,
-              "imageRights": "not_cleared",
-              "recordType": "catalogue_reference",
-              "note": "Каталожное описание, с. 333. Аверс указан как тиражный штемпель 1 Ф-95."
-            }
-          ]
-        },
-        {
-          "id": "f-80",
-          "catalogue": {
-            "name": "Федорин",
-            "number": "Ф-80",
-            "rarity": null
-          },
-          "design": "Средние цифры даты на реверсе.",
-          "status": "documented",
-          "specimens": [
-            {
-              "id": "fedorin-1961-15k-f80",
-              "marks": [],
-              "metal": null,
-              "appearance": null,
-              "weight_g": null,
-              "diameter_mm": null,
-              "magnetic": null,
-              "edge": null,
-              "source": {
-                "title": "А. И. Федорин — «Монеты страны Советов. 1921–1991», приложение «Пробные монеты»",
-                "url": "https://ru.djvu.online/file/RFahY5p62w9Bs"
-              },
-              "image": null,
-              "imageRights": "not_cleared",
-              "recordType": "catalogue_reference",
-              "note": "Каталожное описание, с. 333. Аверс указан как тиражный штемпель 1 Ф-95."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sssr-1961-10-kopeek",
-      "year": 1961,
-      "denomination": "10 копеек",
-      "title": "Пробные 10 копеек 1961 года",
-      "status": "documented",
-      "note": "Каталог выделяет варианты реверса по размеру цифр даты; возможный мелкий вариант упомянут без изображения.",
-      "prototypes": [
-        {
-          "id": "f-103",
-          "catalogue": {
-            "name": "Федорин",
-            "number": "Ф-103",
-            "rarity": null
-          },
-          "design": "Крупные цифры даты на реверсе.",
-          "status": "documented",
-          "specimens": [
-            {
-              "id": "fedorin-1961-10k-f103",
-              "marks": [],
-              "metal": null,
-              "appearance": null,
-              "weight_g": null,
-              "diameter_mm": null,
-              "magnetic": null,
-              "edge": null,
-              "source": {
-                "title": "А. И. Федорин — «Монеты страны Советов. 1921–1991», приложение «Пробные монеты»",
-                "url": "https://ru.djvu.online/file/RFahY5p62w9Bs"
-              },
-              "image": null,
-              "imageRights": "not_cleared",
-              "recordType": "catalogue_reference",
-              "note": "Каталожное описание, с. 337. Аверс указан как тиражный штемпель 1 Ф-92."
-            }
-          ]
-        },
-        {
-          "id": "f-104",
-          "catalogue": {
-            "name": "Федорин",
-            "number": "Ф-104",
-            "rarity": null
-          },
-          "design": "Средние цифры даты на реверсе.",
-          "status": "documented",
-          "specimens": [
-            {
-              "id": "fedorin-1961-10k-f104",
-              "marks": [],
-              "metal": null,
-              "appearance": null,
-              "weight_g": null,
-              "diameter_mm": null,
-              "magnetic": null,
-              "edge": null,
-              "source": {
-                "title": "А. И. Федорин — «Монеты страны Советов. 1921–1991», приложение «Пробные монеты»",
-                "url": "https://ru.djvu.online/file/RFahY5p62w9Bs"
-              },
-              "image": null,
-              "imageRights": "not_cleared",
-              "recordType": "catalogue_reference",
-              "note": "Каталожное описание, с. 337. Аверс указан как тиражный штемпель 1 Ф-92."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sssr-1961-3-kopeek",
-      "year": 1961,
-      "denomination": "3 копейки",
-      "title": "Пробные 3 копейки 1961 года",
-      "status": "documented",
-      "prototypes": [
-        {
-          "id": "f-124",
-          "catalogue": {
-            "name": "Федорин",
-            "number": "Ф-124",
-            "rarity": null
-          },
-          "design": "Реверс с цифрами даты иного размера; аверс — тиражный штемпель 1 Ф-91.",
-          "status": "documented",
-          "specimens": [
-            {
-              "id": "fedorin-1961-3k-f124",
-              "marks": [],
-              "metal": null,
-              "appearance": null,
-              "weight_g": null,
-              "diameter_mm": null,
-              "magnetic": null,
-              "edge": null,
-              "source": {
-                "title": "А. И. Федорин — «Монеты страны Советов. 1921–1991», приложение «Пробные монеты»",
-                "url": "https://ru.djvu.online/file/RFahY5p62w9Bs"
-              },
-              "image": null,
-              "imageRights": "not_cleared",
-              "recordType": "catalogue_reference",
-              "note": "Каталожное описание, с. 342. Металл, диаметр, масса и гуртовка соответствуют стандартным тиражным монетам; отдельные измерения не приведены."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sssr-1961-2-kopeek",
-      "year": 1961,
-      "denomination": "2 копейки",
-      "title": "Пробные 2 копейки 1961 года",
-      "status": "documented",
-      "prototypes": [
-        {
-          "id": "f-137",
-          "catalogue": {
-            "name": "Федорин",
-            "number": "Ф-137",
-            "rarity": null
-          },
-          "design": "Реверс с цифрами даты иного размера; аверс — тиражный штемпель 1.11 Ф-90.",
-          "status": "documented",
-          "specimens": [
-            {
-              "id": "fedorin-1961-2k-f137",
-              "marks": [],
-              "metal": null,
-              "appearance": null,
-              "weight_g": null,
-              "diameter_mm": null,
-              "magnetic": null,
-              "edge": null,
-              "source": {
-                "title": "А. И. Федорин — «Монеты страны Советов. 1921–1991», приложение «Пробные монеты»",
-                "url": "https://ru.djvu.online/file/RFahY5p62w9Bs"
-              },
-              "image": null,
-              "imageRights": "not_cleared",
-              "recordType": "catalogue_reference",
-              "note": "Каталожное описание, с. 345. Металл, диаметр, масса и гуртовка соответствуют стандартным тиражным монетам; отдельные измерения не приведены."
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "sssr-1961-1-kopeyka",
       "year": 1961,
       "denomination": "1 копейка",
@@ -2242,140 +1954,288 @@
       ]
     },
     {
-      "id": "sssr-1962-50-kopeek",
-      "year": 1962,
-      "denomination": "50 копеек",
-      "title": "Пробные 50 копеек 1962 года",
+      "id": "sssr-1961-10-kopeek",
+      "year": 1961,
+      "denomination": "10 копеек",
+      "title": "Пробные 10 копеек 1961 года",
       "status": "documented",
-      "note": "Каталог Russian-Money выделяет три варианта с портретом В. И. Ленина и два варианта с видом Кремля. Это экспериментальные образцы, а не регулярный выпуск: 50-копеечные монеты в обращение с датой 1962 года не выпускались.",
+      "note": "Каталог выделяет варианты реверса по размеру цифр даты; возможный мелкий вариант упомянут без изображения.",
       "prototypes": [
         {
-          "id": "rm-1962-50k-lenin-1",
-          "catalogue": null,
-          "design": "Портрет В. И. Ленина; вариант 1.",
+          "id": "f-103",
+          "catalogue": {
+            "name": "Федорин",
+            "number": "Ф-103",
+            "rarity": null
+          },
+          "design": "Крупные цифры даты на реверсе.",
           "status": "documented",
           "specimens": [
             {
-              "id": "ref-1962-50k-lenin-1",
+              "id": "fedorin-1961-10k-f103",
               "marks": [],
-              "metal": "металл белого цвета",
+              "metal": null,
               "appearance": null,
               "weight_g": null,
               "diameter_mm": null,
               "magnetic": null,
               "edge": null,
               "source": {
-                "title": "Russian-Money — каталог пробных монет СССР, музейные экземпляры 1962 года",
-                "url": "https://www.russian-money.ru/coins/sssr/probnye/50-kopeek-1962--10208"
+                "title": "А. И. Федорин — «Монеты страны Советов. 1921–1991», приложение «Пробные монеты»",
+                "url": "https://ru.djvu.online/file/RFahY5p62w9Bs"
               },
               "image": null,
               "imageRights": "not_cleared",
               "recordType": "catalogue_reference",
-              "note": "Каталожная фиксация музейного экземпляра. Источник указывает белый металл, но не приводит точный состав сплава, массу, диаметр и гурт."
+              "note": "Каталожное описание, с. 337. Аверс указан как тиражный штемпель 1 Ф-92."
             }
           ]
         },
         {
-          "id": "rm-1962-50k-lenin-2",
-          "catalogue": null,
-          "design": "Портрет В. И. Ленина; вариант 2.",
+          "id": "f-104",
+          "catalogue": {
+            "name": "Федорин",
+            "number": "Ф-104",
+            "rarity": null
+          },
+          "design": "Средние цифры даты на реверсе.",
           "status": "documented",
           "specimens": [
             {
-              "id": "ref-1962-50k-lenin-2",
+              "id": "fedorin-1961-10k-f104",
               "marks": [],
-              "metal": "металл белого цвета",
+              "metal": null,
               "appearance": null,
               "weight_g": null,
               "diameter_mm": null,
               "magnetic": null,
               "edge": null,
               "source": {
-                "title": "Russian-Money — каталог пробных монет СССР, музейные экземпляры 1962 года",
-                "url": "https://www.russian-money.ru/coins/sssr/probnye/50-kopeek-1962--10211"
+                "title": "А. И. Федорин — «Монеты страны Советов. 1921–1991», приложение «Пробные монеты»",
+                "url": "https://ru.djvu.online/file/RFahY5p62w9Bs"
               },
               "image": null,
               "imageRights": "not_cleared",
               "recordType": "catalogue_reference",
-              "note": "Каталожная фиксация музейного экземпляра. Источник указывает белый металл, но не приводит точный состав сплава, массу, диаметр и гурт."
+              "note": "Каталожное описание, с. 337. Аверс указан как тиражный штемпель 1 Ф-92."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1961-15-kopeek",
+      "year": 1961,
+      "denomination": "15 копеек",
+      "title": "Пробные 15 копеек 1961 года",
+      "status": "documented",
+      "note": "Каталог выделяет два описанных размера цифр даты на реверсе; возможный мелкий вариант упомянут без изображения.",
+      "prototypes": [
+        {
+          "id": "f-79",
+          "catalogue": {
+            "name": "Федорин",
+            "number": "Ф-79",
+            "rarity": null
+          },
+          "design": "Крупные цифры даты на реверсе.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "fedorin-1961-15k-f79",
+              "marks": [],
+              "metal": null,
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "А. И. Федорин — «Монеты страны Советов. 1921–1991», приложение «Пробные монеты»",
+                "url": "https://ru.djvu.online/file/RFahY5p62w9Bs"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожное описание, с. 333. Аверс указан как тиражный штемпель 1 Ф-95."
             }
           ]
         },
         {
-          "id": "rm-1962-50k-lenin-3",
-          "catalogue": null,
-          "design": "Портрет В. И. Ленина; вариант 3.",
+          "id": "f-80",
+          "catalogue": {
+            "name": "Федорин",
+            "number": "Ф-80",
+            "rarity": null
+          },
+          "design": "Средние цифры даты на реверсе.",
           "status": "documented",
           "specimens": [
             {
-              "id": "ref-1962-50k-lenin-3",
+              "id": "fedorin-1961-15k-f80",
               "marks": [],
-              "metal": "металл белого цвета",
+              "metal": null,
               "appearance": null,
               "weight_g": null,
               "diameter_mm": null,
               "magnetic": null,
               "edge": null,
               "source": {
-                "title": "Russian-Money — каталог пробных монет СССР, музейные экземпляры 1962 года",
-                "url": "https://www.russian-money.ru/coins/sssr/probnye/50-kopeek-1962--10212"
+                "title": "А. И. Федорин — «Монеты страны Советов. 1921–1991», приложение «Пробные монеты»",
+                "url": "https://ru.djvu.online/file/RFahY5p62w9Bs"
               },
               "image": null,
               "imageRights": "not_cleared",
               "recordType": "catalogue_reference",
-              "note": "Каталожная фиксация музейного экземпляра. Источник указывает белый металл, но не приводит точный состав сплава, массу, диаметр и гурт."
+              "note": "Каталожное описание, с. 333. Аверс указан как тиражный штемпель 1 Ф-95."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1961-2-kopeek",
+      "year": 1961,
+      "denomination": "2 копейки",
+      "title": "Пробные 2 копейки 1961 года",
+      "status": "documented",
+      "prototypes": [
+        {
+          "id": "f-137",
+          "catalogue": {
+            "name": "Федорин",
+            "number": "Ф-137",
+            "rarity": null
+          },
+          "design": "Реверс с цифрами даты иного размера; аверс — тиражный штемпель 1.11 Ф-90.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "fedorin-1961-2k-f137",
+              "marks": [],
+              "metal": null,
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "А. И. Федорин — «Монеты страны Советов. 1921–1991», приложение «Пробные монеты»",
+                "url": "https://ru.djvu.online/file/RFahY5p62w9Bs"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожное описание, с. 345. Металл, диаметр, масса и гуртовка соответствуют стандартным тиражным монетам; отдельные измерения не приведены."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1961-20-kopeek",
+      "year": 1961,
+      "denomination": "20 копеек",
+      "title": "Пробные 20 копеек 1961 года",
+      "status": "documented",
+      "note": "Федорин описывает варианты реверса по размеру цифр даты. Упомянут вероятный третий вариант, но его изображение отсутствует; он не внесён отдельной записью.",
+      "prototypes": [
+        {
+          "id": "f-59",
+          "catalogue": {
+            "name": "Федорин",
+            "number": "Ф-59",
+            "rarity": null
+          },
+          "design": "Крупные цифры даты на реверсе.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "fedorin-1961-20k-f59",
+              "marks": [],
+              "metal": null,
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "А. И. Федорин — «Монеты страны Советов. 1921–1991», приложение «Пробные монеты»",
+                "url": "https://ru.djvu.online/file/RFahY5p62w9Bs"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожное описание, с. 329. Пробные экземпляры отмечены в медно-никелевом сплаве и латуни; источник не распределяет эти металлы по отдельным вариантам."
             }
           ]
         },
         {
-          "id": "rm-1962-50k-kremlin-no-legend",
-          "catalogue": null,
-          "design": "Вид Кремля; герб без надписи.",
+          "id": "f-60",
+          "catalogue": {
+            "name": "Федорин",
+            "number": "Ф-60",
+            "rarity": null
+          },
+          "design": "Средние цифры даты на реверсе.",
           "status": "documented",
           "specimens": [
             {
-              "id": "ref-1962-50k-kremlin-no-legend",
+              "id": "fedorin-1961-20k-f60",
               "marks": [],
-              "metal": "металл белого цвета",
+              "metal": null,
               "appearance": null,
               "weight_g": null,
               "diameter_mm": null,
               "magnetic": null,
               "edge": null,
               "source": {
-                "title": "Russian-Money — каталог пробных монет СССР, музейные экземпляры 1962 года",
-                "url": "https://www.russian-money.ru/coins/sssr/probnye/50-kopeek-1962--10213"
+                "title": "А. И. Федорин — «Монеты страны Советов. 1921–1991», приложение «Пробные монеты»",
+                "url": "https://ru.djvu.online/file/RFahY5p62w9Bs"
               },
               "image": null,
               "imageRights": "not_cleared",
               "recordType": "catalogue_reference",
-              "note": "Каталожная фиксация музейного экземпляра. Источник указывает белый металл, но не приводит точный состав сплава, массу, диаметр и гурт."
+              "note": "Каталожное описание, с. 329. Пробные экземпляры отмечены в медно-никелевом сплаве и латуни; источник не распределяет эти металлы по отдельным вариантам."
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "sssr-1961-3-kopeek",
+      "year": 1961,
+      "denomination": "3 копейки",
+      "title": "Пробные 3 копейки 1961 года",
+      "status": "documented",
+      "prototypes": [
         {
-          "id": "rm-1962-50k-kremlin-with-legend",
-          "catalogue": null,
-          "design": "Вид Кремля; герб с надписью.",
+          "id": "f-124",
+          "catalogue": {
+            "name": "Федорин",
+            "number": "Ф-124",
+            "rarity": null
+          },
+          "design": "Реверс с цифрами даты иного размера; аверс — тиражный штемпель 1 Ф-91.",
           "status": "documented",
           "specimens": [
             {
-              "id": "ref-1962-50k-kremlin-with-legend",
+              "id": "fedorin-1961-3k-f124",
               "marks": [],
-              "metal": "металл белого цвета",
+              "metal": null,
               "appearance": null,
               "weight_g": null,
               "diameter_mm": null,
               "magnetic": null,
               "edge": null,
               "source": {
-                "title": "Russian-Money — каталог пробных монет СССР, музейные экземпляры 1962 года",
-                "url": "https://www.russian-money.ru/coins/sssr/probnye/50-kopeek-1962--5823"
+                "title": "А. И. Федорин — «Монеты страны Советов. 1921–1991», приложение «Пробные монеты»",
+                "url": "https://ru.djvu.online/file/RFahY5p62w9Bs"
               },
               "image": null,
               "imageRights": "not_cleared",
               "recordType": "catalogue_reference",
-              "note": "Каталожная фиксация музейного экземпляра. Источник указывает белый металл, но не приводит точный состав сплава, массу, диаметр и гурт."
+              "note": "Каталожное описание, с. 342. Металл, диаметр, масса и гуртовка соответствуют стандартным тиражным монетам; отдельные измерения не приведены."
             }
           ]
         }
@@ -2574,62 +2434,140 @@
       ]
     },
     {
-      "id": "sssr-1963-50-kopeek",
-      "year": 1963,
+      "id": "sssr-1962-50-kopeek",
+      "year": 1962,
       "denomination": "50 копеек",
-      "title": "Пробные 50 копеек 1963 года",
+      "title": "Пробные 50 копеек 1962 года",
       "status": "documented",
-      "note": "В каталоге выделены два пробных варианта: с видом Кремля и с обычным дизайном, но уменьшенными элементами рисунка и мелкой датой. Обычный дизайн с датой 1963 известен только в пробном варианте; регулярные 50 копеек этого года не выпускались.",
+      "note": "Каталог Russian-Money выделяет три варианта с портретом В. И. Ленина и два варианта с видом Кремля. Это экспериментальные образцы, а не регулярный выпуск: 50-копеечные монеты в обращение с датой 1962 года не выпускались.",
       "prototypes": [
         {
-          "id": "rm-1963-50k-kremlin",
+          "id": "rm-1962-50k-lenin-1",
           "catalogue": null,
-          "design": "Вариант с изображением Московского Кремля.",
+          "design": "Портрет В. И. Ленина; вариант 1.",
           "status": "documented",
           "specimens": [
             {
-              "id": "ref-1963-50k-kremlin",
+              "id": "ref-1962-50k-lenin-1",
               "marks": [],
-              "metal": "медно-никелевый сплав",
+              "metal": "металл белого цвета",
               "appearance": null,
               "weight_g": null,
               "diameter_mm": null,
               "magnetic": null,
               "edge": null,
               "source": {
-                "title": "Russian-Money — каталог пробных монет СССР, музейные экземпляры 1963 года",
-                "url": "https://www.russian-money.ru/coins/sssr/probnye/50-kopeek-1963--9361"
+                "title": "Russian-Money — каталог пробных монет СССР, музейные экземпляры 1962 года",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/50-kopeek-1962--10208"
               },
               "image": null,
               "imageRights": "not_cleared",
               "recordType": "catalogue_reference",
-              "note": "Каталожная фиксация музейного экземпляра. Источник указывает медно-никелевый сплав, но не приводит массу, диаметр и гурт."
+              "note": "Каталожная фиксация музейного экземпляра. Источник указывает белый металл, но не приводит точный состав сплава, массу, диаметр и гурт."
             }
           ]
         },
         {
-          "id": "rm-1963-50k-small-date",
+          "id": "rm-1962-50k-lenin-2",
           "catalogue": null,
-          "design": "Обычный дизайн; дата выполнена мелкими цифрами. Аверс немного меньше, чем у монет 1961 и 1964 годов; реверс заметно меньше.",
+          "design": "Портрет В. И. Ленина; вариант 2.",
           "status": "documented",
           "specimens": [
             {
-              "id": "ref-1963-50k-small-date",
+              "id": "ref-1962-50k-lenin-2",
               "marks": [],
-              "metal": "медно-никелевый сплав",
+              "metal": "металл белого цвета",
               "appearance": null,
               "weight_g": null,
               "diameter_mm": null,
               "magnetic": null,
               "edge": null,
               "source": {
-                "title": "Russian-Money — каталог пробных монет СССР, музейные экземпляры 1963 года",
-                "url": "https://www.russian-money.ru/coins/sssr/probnye/50-kopeek-1963--9360"
+                "title": "Russian-Money — каталог пробных монет СССР, музейные экземпляры 1962 года",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/50-kopeek-1962--10211"
               },
               "image": null,
               "imageRights": "not_cleared",
               "recordType": "catalogue_reference",
-              "note": "Каталожная фиксация музейного экземпляра. В источнике указано, что 50 копеек с датой 1963 известны только в пробном варианте; масса, диаметр и гурт не приведены."
+              "note": "Каталожная фиксация музейного экземпляра. Источник указывает белый металл, но не приводит точный состав сплава, массу, диаметр и гурт."
+            }
+          ]
+        },
+        {
+          "id": "rm-1962-50k-lenin-3",
+          "catalogue": null,
+          "design": "Портрет В. И. Ленина; вариант 3.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-1962-50k-lenin-3",
+              "marks": [],
+              "metal": "металл белого цвета",
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Russian-Money — каталог пробных монет СССР, музейные экземпляры 1962 года",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/50-kopeek-1962--10212"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация музейного экземпляра. Источник указывает белый металл, но не приводит точный состав сплава, массу, диаметр и гурт."
+            }
+          ]
+        },
+        {
+          "id": "rm-1962-50k-kremlin-no-legend",
+          "catalogue": null,
+          "design": "Вид Кремля; герб без надписи.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-1962-50k-kremlin-no-legend",
+              "marks": [],
+              "metal": "металл белого цвета",
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Russian-Money — каталог пробных монет СССР, музейные экземпляры 1962 года",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/50-kopeek-1962--10213"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация музейного экземпляра. Источник указывает белый металл, но не приводит точный состав сплава, массу, диаметр и гурт."
+            }
+          ]
+        },
+        {
+          "id": "rm-1962-50k-kremlin-with-legend",
+          "catalogue": null,
+          "design": "Вид Кремля; герб с надписью.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-1962-50k-kremlin-with-legend",
+              "marks": [],
+              "metal": "металл белого цвета",
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Russian-Money — каталог пробных монет СССР, музейные экземпляры 1962 года",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/50-kopeek-1962--5823"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация музейного экземпляра. Источник указывает белый металл, но не приводит точный состав сплава, массу, диаметр и гурт."
             }
           ]
         }
@@ -2692,6 +2630,68 @@
               "imageRights": "not_cleared",
               "recordType": "catalogue_reference",
               "note": "Каталожная фиксация музейного экземпляра из экспозиции музея Гознака. Источник не уточняет состав сплава и не приводит массу, диаметр и гурт."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1963-50-kopeek",
+      "year": 1963,
+      "denomination": "50 копеек",
+      "title": "Пробные 50 копеек 1963 года",
+      "status": "documented",
+      "note": "В каталоге выделены два пробных варианта: с видом Кремля и с обычным дизайном, но уменьшенными элементами рисунка и мелкой датой. Обычный дизайн с датой 1963 известен только в пробном варианте; регулярные 50 копеек этого года не выпускались.",
+      "prototypes": [
+        {
+          "id": "rm-1963-50k-kremlin",
+          "catalogue": null,
+          "design": "Вариант с изображением Московского Кремля.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-1963-50k-kremlin",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Russian-Money — каталог пробных монет СССР, музейные экземпляры 1963 года",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/50-kopeek-1963--9361"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация музейного экземпляра. Источник указывает медно-никелевый сплав, но не приводит массу, диаметр и гурт."
+            }
+          ]
+        },
+        {
+          "id": "rm-1963-50k-small-date",
+          "catalogue": null,
+          "design": "Обычный дизайн; дата выполнена мелкими цифрами. Аверс немного меньше, чем у монет 1961 и 1964 годов; реверс заметно меньше.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-1963-50k-small-date",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Russian-Money — каталог пробных монет СССР, музейные экземпляры 1963 года",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/50-kopeek-1963--9360"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация музейного экземпляра. В источнике указано, что 50 копеек с датой 1963 известны только в пробном варианте; масса, диаметр и гурт не приведены."
             }
           ]
         }
@@ -2770,31 +2770,31 @@
       ]
     },
     {
-      "id": "sssr-1967-50k",
+      "id": "sssr-1967-10k",
       "year": 1967,
-      "denomination": "50 копеек",
-      "title": "Пробные 50 копеек 1967 года «50 лет Советской власти»",
+      "denomination": "10 копеек",
+      "title": "Пробные 10 копеек 1967 года «50 лет Советской власти»",
       "status": "documented",
       "note": "Пробные варианты юбилейной серии «50 лет Советской власти»; в обращение поступили монеты другого дизайна. Отдельные варианты разделены по самостоятельным каталожным страницам и указанной массе. Это каталожные фиксации, не описания отдельных аукционных продаж.",
       "prototypes": [
         {
-          "id": "rm-1967-50k-1",
+          "id": "rm-1967-10k-1",
           "catalogue": null,
           "design": "Пробный вариант юбилейной серии «50 лет Советской власти»; отдельное описание штемпельных отличий в источнике не приведено.",
           "status": "documented",
           "specimens": [
             {
-              "id": "ref-50k-1967-57",
+              "id": "ref-10k-1967-169",
               "marks": [],
               "metal": "медно-никелевый сплав",
               "appearance": null,
-              "weight_g": 5.7,
+              "weight_g": 1.69,
               "diameter_mm": null,
               "magnetic": null,
               "edge": null,
               "source": {
-                "title": "Russian-Money — пробные 50 копеек 1967 года",
-                "url": "https://www.russian-money.ru/coins/sssr/probnye/50-kopeek-1967--2929"
+                "title": "Russian-Money — пробные 10 копеек 1967 года",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/10-kopeek-1967--2922"
               },
               "image": null,
               "imageRights": "not_cleared",
@@ -2804,85 +2804,23 @@
           ]
         },
         {
-          "id": "rm-1967-50k-2",
+          "id": "rm-1967-10k-2",
           "catalogue": null,
           "design": "Пробный вариант юбилейной серии «50 лет Советской власти»; отдельное описание штемпельных отличий в источнике не приведено.",
           "status": "documented",
           "specimens": [
             {
-              "id": "ref-50k-1967-56",
+              "id": "ref-10k-1967-205",
               "marks": [],
               "metal": "медно-никелевый сплав",
               "appearance": null,
-              "weight_g": 5.6,
+              "weight_g": 2.05,
               "diameter_mm": null,
               "magnetic": null,
               "edge": null,
               "source": {
-                "title": "Russian-Money — пробные 50 копеек 1967 года",
-                "url": "https://www.russian-money.ru/coins/sssr/probnye/50-kopeek-1967--2928"
-              },
-              "image": null,
-              "imageRights": "not_cleared",
-              "recordType": "catalogue_reference",
-              "note": "Каталожная фиксация. Диаметр и гурт в источнике не указаны."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sssr-1967-20k",
-      "year": 1967,
-      "denomination": "20 копеек",
-      "title": "Пробные 20 копеек 1967 года «50 лет Советской власти»",
-      "status": "documented",
-      "note": "Пробные варианты юбилейной серии «50 лет Советской власти»; в обращение поступили монеты другого дизайна. Отдельные варианты разделены по самостоятельным каталожным страницам и указанной массе. Это каталожные фиксации, не описания отдельных аукционных продаж.",
-      "prototypes": [
-        {
-          "id": "rm-1967-20k-1",
-          "catalogue": null,
-          "design": "Пробный вариант юбилейной серии «50 лет Советской власти»; отдельное описание штемпельных отличий в источнике не приведено.",
-          "status": "documented",
-          "specimens": [
-            {
-              "id": "ref-20k-1967-334",
-              "marks": [],
-              "metal": "медно-никелевый сплав",
-              "appearance": null,
-              "weight_g": 3.34,
-              "diameter_mm": null,
-              "magnetic": null,
-              "edge": null,
-              "source": {
-                "title": "Russian-Money — пробные 20 копеек 1967 года",
-                "url": "https://www.russian-money.ru/coins/sssr/probnye/20-kopeek-1967--2927"
-              },
-              "image": null,
-              "imageRights": "not_cleared",
-              "recordType": "catalogue_reference",
-              "note": "Каталожная фиксация. Диаметр и гурт в источнике не указаны. Источник сообщает, что известен один экземпляр."
-            }
-          ]
-        },
-        {
-          "id": "rm-1967-20k-2",
-          "catalogue": null,
-          "design": "Пробный вариант юбилейной серии «50 лет Советской власти»; отдельное описание штемпельных отличий в источнике не приведено.",
-          "status": "documented",
-          "specimens": [
-            {
-              "id": "ref-20k-1967-338",
-              "marks": [],
-              "metal": "медно-никелевый сплав",
-              "appearance": null,
-              "weight_g": 3.38,
-              "diameter_mm": null,
-              "magnetic": null,
-              "edge": null,
-              "source": {
-                "title": "Russian-Money — пробные 20 копеек 1967 года",
-                "url": "https://www.russian-money.ru/coins/sssr/probnye/20-kopeek-1967--2926"
+                "title": "Russian-Money — пробные 10 копеек 1967 года",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/10-kopeek-1967--2921"
               },
               "image": null,
               "imageRights": "not_cleared",
@@ -2982,31 +2920,93 @@
       ]
     },
     {
-      "id": "sssr-1967-10k",
+      "id": "sssr-1967-20k",
       "year": 1967,
-      "denomination": "10 копеек",
-      "title": "Пробные 10 копеек 1967 года «50 лет Советской власти»",
+      "denomination": "20 копеек",
+      "title": "Пробные 20 копеек 1967 года «50 лет Советской власти»",
       "status": "documented",
       "note": "Пробные варианты юбилейной серии «50 лет Советской власти»; в обращение поступили монеты другого дизайна. Отдельные варианты разделены по самостоятельным каталожным страницам и указанной массе. Это каталожные фиксации, не описания отдельных аукционных продаж.",
       "prototypes": [
         {
-          "id": "rm-1967-10k-1",
+          "id": "rm-1967-20k-1",
           "catalogue": null,
           "design": "Пробный вариант юбилейной серии «50 лет Советской власти»; отдельное описание штемпельных отличий в источнике не приведено.",
           "status": "documented",
           "specimens": [
             {
-              "id": "ref-10k-1967-169",
+              "id": "ref-20k-1967-334",
               "marks": [],
               "metal": "медно-никелевый сплав",
               "appearance": null,
-              "weight_g": 1.69,
+              "weight_g": 3.34,
               "diameter_mm": null,
               "magnetic": null,
               "edge": null,
               "source": {
-                "title": "Russian-Money — пробные 10 копеек 1967 года",
-                "url": "https://www.russian-money.ru/coins/sssr/probnye/10-kopeek-1967--2922"
+                "title": "Russian-Money — пробные 20 копеек 1967 года",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/20-kopeek-1967--2927"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация. Диаметр и гурт в источнике не указаны. Источник сообщает, что известен один экземпляр."
+            }
+          ]
+        },
+        {
+          "id": "rm-1967-20k-2",
+          "catalogue": null,
+          "design": "Пробный вариант юбилейной серии «50 лет Советской власти»; отдельное описание штемпельных отличий в источнике не приведено.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-20k-1967-338",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": 3.38,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Russian-Money — пробные 20 копеек 1967 года",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/20-kopeek-1967--2926"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация. Диаметр и гурт в источнике не указаны."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1967-50k",
+      "year": 1967,
+      "denomination": "50 копеек",
+      "title": "Пробные 50 копеек 1967 года «50 лет Советской власти»",
+      "status": "documented",
+      "note": "Пробные варианты юбилейной серии «50 лет Советской власти»; в обращение поступили монеты другого дизайна. Отдельные варианты разделены по самостоятельным каталожным страницам и указанной массе. Это каталожные фиксации, не описания отдельных аукционных продаж.",
+      "prototypes": [
+        {
+          "id": "rm-1967-50k-1",
+          "catalogue": null,
+          "design": "Пробный вариант юбилейной серии «50 лет Советской власти»; отдельное описание штемпельных отличий в источнике не приведено.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-50k-1967-57",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": 5.7,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Russian-Money — пробные 50 копеек 1967 года",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/50-kopeek-1967--2929"
               },
               "image": null,
               "imageRights": "not_cleared",
@@ -3016,28 +3016,102 @@
           ]
         },
         {
-          "id": "rm-1967-10k-2",
+          "id": "rm-1967-50k-2",
           "catalogue": null,
           "design": "Пробный вариант юбилейной серии «50 лет Советской власти»; отдельное описание штемпельных отличий в источнике не приведено.",
           "status": "documented",
           "specimens": [
             {
-              "id": "ref-10k-1967-205",
+              "id": "ref-50k-1967-56",
               "marks": [],
               "metal": "медно-никелевый сплав",
               "appearance": null,
-              "weight_g": 2.05,
+              "weight_g": 5.6,
               "diameter_mm": null,
               "magnetic": null,
               "edge": null,
               "source": {
-                "title": "Russian-Money — пробные 10 копеек 1967 года",
-                "url": "https://www.russian-money.ru/coins/sssr/probnye/10-kopeek-1967--2921"
+                "title": "Russian-Money — пробные 50 копеек 1967 года",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/50-kopeek-1967--2928"
               },
               "image": null,
               "imageRights": "not_cleared",
               "recordType": "catalogue_reference",
               "note": "Каталожная фиксация. Диаметр и гурт в источнике не указаны."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1970-1-ruble-lenin-trial",
+      "year": 1970,
+      "denomination": "1 рубль",
+      "title": "Пробный 1 рубль 1970 года «100 лет со дня рождения В. И. Ленина»",
+      "status": "documented",
+      "note": "Неутверждённый вариант юбилейного рубля: портрет Ленина на гладком зеркальном поле без точечного ободка. Каталожная атрибуция Ушаков—Федорин №452 (Р-5). Масса в опубликованных описаниях различается; нормативное значение из каталожной страницы и измерения аукционных экземпляров сохранены отдельно. Не усреднять.",
+      "prototypes": [
+        {
+          "id": "uf-452",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "452",
+            "rarity": "Р5"
+          },
+          "design": "Юбилейный рубль к 100-летию В. И. Ленина. Отличие от утверждённого варианта — портрет Ленина на гладком зеркальном поле без точечного ободка; вторая сторона соответствует утверждённому рисунку тиражной монеты. В описаниях аукционов есть расхождение в обозначении сторон, поэтому здесь стороны не фиксируются.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-1r-1970-uf452",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": 12.54,
+              "diameter_mm": 31,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Gdenashel — пробный 1 рубль 1970 года, гладкое поле без точек",
+                "url": "https://gdenashel.ru/coins/sssr/probnye/1961-1992/1-rubl/1-rubl-1970-15238"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожные характеристики страницы Gdenashel: 12,54 г и 31 мм. Это справочные данные, не измерение конкретного аукционного экземпляра."
+            },
+            {
+              "id": "auction-mm65-lot413",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": 12.78,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "чередующиеся пятиконечные звёзды и точки",
+              "source": {
+                "title": "Аукцион «Монеты и Медали» №65, лот 413",
+                "url": "https://numismat.ru/au.shtml?au=65&b=0&descr=&f=0&lottype=0&material=0&nominal=0&num=12&orderdirection=ASC&ordername=1&p=0&page=19&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "Аукционное описание конкретного экземпляра: 12,78 г; Ушаков—Федорин №452 (Р-5)."
+            },
+            {
+              "id": "auction-rarecoins43-lot1053",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": 13.04,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №43, лот 1053",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n43.html?list_page=35"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "Аукционное описание конкретного экземпляра: 13,04 г; Ушаков—Федорин №452 (Р-5)."
             }
           ]
         }
