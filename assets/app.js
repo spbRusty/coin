@@ -186,7 +186,7 @@
       var period = periodSel.value;
       var type = typeSel ? typeSel.value : '';
       var tokens = q.split(/\s+/).filter(Boolean);
-      var list = data.coins.filter(function (c) { return c.ty !== 'redirect'; });
+      var retiredIds = { '69c981c96b': true, 'e483af45f8': true, '4a704edccb': true, '1fd96fd82f': true, 'b7a7867f58': true, '558fd81a15': true, '268d68e4e1': true, '8b071f28ac': true, 'd90f282794': true, '9609c9455c': true, 'cd70137030': true };\n      var list = data.coins.filter(function (c) { return c.ty !== 'redirect' && !retiredIds[c.id]; });
       if (period) list = list.filter(function (c) { return c.p === period; });
       if (type) list = list.filter(function (c) { return c.ty === type; });
       var matched = list.length;
