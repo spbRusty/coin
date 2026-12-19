@@ -17836,16 +17836,6 @@
       "i": "images/01196d5d17464fbb.webp"
     },
     {
-      "id": "6fa49cc6eb",
-      "t": "1 рубль 1975 года, 30-летие Победы",
-      "y": 1975,
-      "d": "1 рубль",
-      "p": "sssr",
-      "ty": "commemorative",
-      "v": [],
-      "i": "images/dd8f367a514569dc.webp"
-    },
-    {
       "id": "636ff7a2da",
       "t": "10 копеек 1975 года",
       "y": 1975,
@@ -45680,6 +45670,6 @@
       "i": "assets/placeholder.svg"
     }
   ],
-  "total": 4151,
+  "total": 4150,
   "variantsTotal": 2379
 }
