@@ -1679,6 +1679,162 @@
           ]
         }
       ]
+    },
+    {
+      "id": "sssr-1959-10-kopeek",
+      "year": 1959,
+      "denomination": "10 копеек",
+      "title": "Пробные 10 копеек 1959 года",
+      "status": "documented",
+      "note": "В каталоге описан пробный экземпляр на основе аверса 10 копеек 1958 года.",
+      "prototypes": [
+        {
+          "id": "f-92-f-102",
+          "catalogue": {
+            "name": "Федорин",
+            "number": "1.1 Ф-92 / Ф-102",
+            "rarity": "Р-5"
+          },
+          "design": "Аверс — штемпель 1.1 Ф-92 10 копеек 1958 года; реверс — Ф-102.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "fedorin-1959-10k-reference",
+              "marks": [],
+              "metal": null,
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "А. И. Федорин — «Монеты страны Советов. 1921–1991», приложение «Пробные монеты»",
+                "url": "https://ru.djvu.online/file/RFahY5p62w9Bs"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "Каталожное описание, с. 337. Указано, что диаметр, масса и гуртовка без изменений относительно соответствующего выпуска 1958 года; значения конкретного экземпляра не приводятся."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1959-15-kopeek",
+      "year": 1959,
+      "denomination": "15 копеек",
+      "title": "Пробные 15 копеек 1959 года",
+      "status": "documented",
+      "note": "В каталоге описан единичный пробный экземпляр с использованием штемпелей выпуска 1958 года.",
+      "prototypes": [
+        {
+          "id": "f-95-f-78",
+          "catalogue": {
+            "name": "Федорин",
+            "number": "1 Ф-95 / Ф-78",
+            "rarity": "Р-5"
+          },
+          "design": "Аверс — штемпель 1 Ф-95 15 копеек 1958 года; реверс — Ф-78.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "fedorin-1959-15k-reference",
+              "marks": [],
+              "metal": null,
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "А. И. Федорин — «Монеты страны Советов. 1921–1991», приложение «Пробные монеты»",
+                "url": "https://ru.djvu.online/file/RFahY5p62w9Bs"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "Каталожное описание, с. 333. Диаметр, масса и гуртовка указаны как неизменные относительно выпуска 1958 года; конкретные измерения не приведены."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1959-20-kopeek",
+      "year": 1959,
+      "denomination": "20 копеек",
+      "title": "Пробные 20 копеек 1959 года",
+      "status": "documented",
+      "note": "В каталоге описан пробный экземпляр с использованием аверса 20 копеек 1958 года.",
+      "prototypes": [
+        {
+          "id": "f-76-f-58",
+          "catalogue": {
+            "name": "Федорин",
+            "number": "1 Ф-76 / Ф-58",
+            "rarity": "Р-5"
+          },
+          "design": "Аверс — штемпель 1 Ф-76 20 копеек 1958 года; реверс — Ф-58.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "fedorin-1959-20k-reference",
+              "marks": [],
+              "metal": null,
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "А. И. Федорин — «Монеты страны Советов. 1921–1991», приложение «Пробные монеты»",
+                "url": "https://ru.djvu.online/file/RFahY5p62w9Bs"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "Каталожное описание, с. 329. Диаметр, масса и гуртовка без изменений относительно выпуска 1958 года; значения конкретного экземпляра не приводятся."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1959-50-kopeek",
+      "year": 1959,
+      "denomination": "50 копеек",
+      "title": "Пробные 50 копеек 1959 года",
+      "status": "documented",
+      "note": "В каталоге описан пробный экземпляр с использованием аверса 50 копеек 1958 года.",
+      "prototypes": [
+        {
+          "id": "f-18-f-35",
+          "catalogue": {
+            "name": "Федорин",
+            "number": "1 Ф-18 / Ф-35",
+            "rarity": "Р-5"
+          },
+          "design": "Аверс — штемпель 1 Ф-18 50 копеек 1958 года; реверс — Ф-35.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "fedorin-1959-50k-reference",
+              "marks": [],
+              "metal": null,
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "А. И. Федорин — «Монеты страны Советов. 1921–1991», приложение «Пробные монеты»",
+                "url": "https://ru.djvu.online/file/RFahY5p62w9Bs"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "Каталожное описание, с. 325. Металл, диаметр, масса и гуртовка указаны как неизменные относительно выпуска 1958 года; конкретные измерения не приведены."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
