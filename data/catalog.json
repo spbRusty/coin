@@ -20405,16 +20405,6 @@
       "i": "images/25bb5a725b13d521.webp"
     },
     {
-      "id": "324dc7701a",
-      "t": "1 рубль 1988 Толстой",
-      "y": 1988,
-      "d": "1 рубль",
-      "p": "sssr",
-      "ty": "commemorative",
-      "v": [],
-      "i": "images/560e9860ead4a54c.webp"
-    },
-    {
       "id": "385d1cb7ad",
       "t": "1 рубль 1988 года",
       "y": 1988,
@@ -20921,16 +20911,6 @@
       "ty": "commemorative",
       "v": [],
       "i": "images/5c13726a1d956915.webp"
-    },
-    {
-      "id": "fc359307eb",
-      "t": "5 рублей 1989 Собор Покрова на рву",
-      "y": 1989,
-      "d": "5 рублей",
-      "p": "sssr",
-      "ty": "commemorative",
-      "v": [],
-      "i": "images/e19ef6603d196da1.webp"
     },
     {
       "id": "0ba4eb51f1",
@@ -45810,6 +45790,6 @@
       "i": "assets/placeholder.svg"
     }
   ],
-  "total": 4164,
+  "total": 4162,
   "variantsTotal": 2379
 }
