@@ -3665,6 +3665,115 @@
           ]
         }
       ]
+    },
+    {
+      "id": "sssr-1981-200-rubles-far-north",
+      "year": 1981,
+      "denomination": "200 рублей",
+      "title": "Пробные 200 рублей 1981 года «Крайний Север СССР»",
+      "status": "documented",
+      "note": "Пробные варианты одной монеты в трёх металлах: серебро, золото и платина. Российский каталог приводит нормативные параметры для каждого варианта; для золотого варианта найден отдельный аукционный экземпляр с массой 17,24 г, отличающейся от справочного значения 17,18 г. Значения не усреднялись.",
+      "prototypes": [
+        {
+          "id": "far-north-silver",
+          "catalogue": null,
+          "design": "Пробный вариант 200 рублей «Крайний Север СССР» в серебре.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-200r-1981-silver",
+              "marks": [],
+              "metal": "серебро",
+              "appearance": null,
+              "weight_g": 10.3,
+              "diameter_mm": 30,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Russian-Money — 200 рублей 1981 года «Крайний Север», серебро",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/200-rublej-krajnij-sever-1981--3017"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация; нормативные параметры 10,3 г и 30 мм. Отдельный аукционный экземпляр в проверенных источниках не найден."
+            }
+          ]
+        },
+        {
+          "id": "uf-459-gold",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "459",
+            "rarity": "Р5"
+          },
+          "design": "Пробный вариант 200 рублей «Крайний Север СССР» в золоте, Ленинградский монетный двор.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-200r-1981-gold",
+              "marks": [],
+              "metal": "золото",
+              "appearance": null,
+              "weight_g": 17.18,
+              "diameter_mm": 30,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Russian-Money — 200 рублей 1981 года «Крайний Север», золото",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/200-rublej-krajnij-sever-1981-lmd--2997"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация: ЛМД, 17,18 г, 30 мм."
+            },
+            {
+              "id": "auction-mm106-lot681-uf459",
+              "marks": [],
+              "metal": "золото",
+              "appearance": null,
+              "weight_g": 17.24,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "рифлёный",
+              "source": {
+                "title": "Аукцион «Монеты и Медали» №106, лот 681 — 200 рублей 1981 года",
+                "url": "https://numismat.ru/au.shtml?au=106&b=0&descr=&f=0&lottype=30&material=0&nominal=0&num=12&orderdirection=ASC&ordername=3&page=54&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "Конкретный аукционный экземпляр; Ушаков—Федорин №459 (Р-5), ЛМД. Масса в описании лота — 17,24 г."
+            }
+          ]
+        },
+        {
+          "id": "far-north-platinum",
+          "catalogue": null,
+          "design": "Пробный вариант 200 рублей «Крайний Север СССР» в платине, Ленинградский монетный двор; качество исполнения АЦ.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-200r-1981-platinum",
+              "marks": [],
+              "metal": "платина",
+              "appearance": null,
+              "weight_g": 21.43,
+              "diameter_mm": 30,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Russian-Money — 200 рублей 1981 года «Крайний Север», платина",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/200-rublej-krajnij-sever-1981-lmd-unc--2998"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация: ЛМД, 21,43 г, 30 мм, качество АЦ. Отдельный аукционный экземпляр в проверенных источниках не найден."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
