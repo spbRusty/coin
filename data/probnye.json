@@ -3472,6 +3472,199 @@
           ]
         }
       ]
+    },
+    {
+      "id": "sssr-1980-1-ruble-olympics-trial",
+      "year": 1980,
+      "denomination": "1 рубль",
+      "title": "Пробные рубли 1980 года «Олимпиада-80»",
+      "status": "documented",
+      "note": "Подтверждены два самостоятельных пробных дизайна. Оба отличаются от рубля, поступившего в обращение; справочные параметры 7,5 г, 27 мм, толщина 1,9 мм.",
+      "prototypes": [
+        {
+          "id": "olympics-emblem",
+          "catalogue": null,
+          "design": "Пробный олимпийский рубль «Эмблема». Реверсный рисунок позднее использован для серебряной монеты.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-1r-1980-olympics-emblem",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": 7.5,
+              "diameter_mm": 27,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Russian-Money — 1 рубль 1980 года «Олимпиада-80. Эмблема»",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/1-rublj-1980-emblema--10121"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация по описанию и фотографиям экземпляров из экспозиции музея Гознака.",
+              "thickness_mm": 1.9
+            }
+          ]
+        },
+        {
+          "id": "olympics-torch-relay",
+          "catalogue": null,
+          "design": "Пробный олимпийский рубль «Эстафета Олимпийского огня». В обращение поступили монеты другого дизайна.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-1r-1980-olympics-torch",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": 7.5,
+              "diameter_mm": 27,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Russian-Money — 1 рубль 1980 года «Олимпиада-80. Эстафета Олимпийского огня»",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/1-rublj-1980-estafeta-olimpijskogo-ognya--10120"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация по описанию и фотографиям экземпляров из экспозиции музея Гознака.",
+              "thickness_mm": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1980-10-rubles-silver-olympics-trial",
+      "year": 1980,
+      "denomination": "10 рублей",
+      "title": "Пробные серебряные 10 рублей 1980 года к Олимпиаде",
+      "status": "documented",
+      "note": "Пробная монета, разработанная к Олимпиаде 1980 года художником Л. Н. Пешковой. Известны два варианта гурта: с надписью и без неё; оба варианта хранятся в коллекции спецфонда Гознака.",
+      "prototypes": [
+        {
+          "id": "olympics-silver-10r",
+          "catalogue": null,
+          "design": "Пробный дизайн серебряной олимпийской монеты; на лицевой стороне имеются незначительные отличия от обычных серебряных 10 рублей этой серии.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-10r-1980-edge-inscription",
+              "marks": [],
+              "metal": "серебро 900-й пробы",
+              "appearance": null,
+              "weight_g": 33.01,
+              "diameter_mm": 39,
+              "magnetic": null,
+              "edge": "гуртовая надпись; точный текст в источнике не приведён",
+              "source": {
+                "title": "Russian-Money — 10 рублей 1980 года, вариант с гуртовой надписью",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/10-rublej-1980--3015"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Один из двух вариантов, хранящихся в коллекции спецфонда Гознака."
+            },
+            {
+              "id": "ref-10r-1980-no-edge-inscription",
+              "marks": [],
+              "metal": "серебро 900-й пробы",
+              "appearance": null,
+              "weight_g": 33.01,
+              "diameter_mm": 39,
+              "magnetic": null,
+              "edge": "без гуртовой надписи",
+              "source": {
+                "title": "Russian-Money — 10 рублей 1980 года, вариант без гуртовой надписи",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/10-rublej-1980--3015"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Один из двух вариантов, хранящихся в коллекции спецфонда Гознака."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1980-100-rubles-gold-olympics-trial",
+      "year": 1980,
+      "denomination": "100 рублей",
+      "title": "Пробные золотые 100 рублей 1980 года к Олимпиаде",
+      "status": "documented",
+      "note": "Пробный вариант олимпийской золотой монеты с незначительными отличиями лицевой стороны от обычного выпуска. По источнику известен один экземпляр, хранящийся в коллекции спецфонда Гознака.",
+      "prototypes": [
+        {
+          "id": "olympics-gold-100r",
+          "catalogue": null,
+          "design": "Пробный дизайн золотых 100 рублей к Олимпиаде-80; лицевая сторона отличается от обычных золотых 100 рублей этой серии.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-100r-1980-gold-olympics",
+              "marks": [],
+              "metal": "золото",
+              "appearance": null,
+              "weight_g": 34.2,
+              "diameter_mm": 33,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Russian-Money — 100 рублей 1980 года, пробный экземпляр",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/100-rublej-1980--3016"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация единственного известного экземпляра из коллекции спецфонда Гознака."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1980-3-kopecks-smooth-edge",
+      "year": 1980,
+      "denomination": "3 копейки",
+      "title": "Пробные 3 копейки 1980 года с гладким гуртом",
+      "status": "documented",
+      "note": "Технологическая проба — чеканка стандартной заготовки в специальном гладком кольце. Ушаков—Федорин №538 (Р-4). Не путать с браком чеканки вне гуртильного кольца.",
+      "prototypes": [
+        {
+          "id": "uf-538",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "538",
+            "rarity": "Р4"
+          },
+          "design": "Аверс: штемпель 3.2; реверс: штемпель Ф-116. Медно-цинковый сплав, гладкий гурт.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-rarecoins4-lot644-uf538",
+              "marks": [],
+              "metal": "медно-цинковый сплав",
+              "appearance": null,
+              "weight_g": 2.82,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "гладкий",
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №4, лот 644 — 3 копейки 1980, УФ №538",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n4.html?list_page=22"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "Конкретный аукционный экземпляр MS64; масса 2,82 г."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
