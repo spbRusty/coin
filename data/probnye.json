@@ -2240,6 +2240,338 @@
           ]
         }
       ]
+    },
+    {
+      "id": "sssr-1962-50-kopeek",
+      "year": 1962,
+      "denomination": "50 копеек",
+      "title": "Пробные 50 копеек 1962 года",
+      "status": "documented",
+      "note": "Каталог Russian-Money выделяет три варианта с портретом В. И. Ленина и два варианта с видом Кремля. Это экспериментальные образцы, а не регулярный выпуск: 50-копеечные монеты в обращение с датой 1962 года не выпускались.",
+      "prototypes": [
+        {
+          "id": "rm-1962-50k-lenin-1",
+          "catalogue": null,
+          "design": "Портрет В. И. Ленина; вариант 1.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-1962-50k-lenin-1",
+              "marks": [],
+              "metal": "металл белого цвета",
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Russian-Money — каталог пробных монет СССР, музейные экземпляры 1962 года",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/50-kopeek-1962--10208"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация музейного экземпляра. Источник указывает белый металл, но не приводит точный состав сплава, массу, диаметр и гурт."
+            }
+          ]
+        },
+        {
+          "id": "rm-1962-50k-lenin-2",
+          "catalogue": null,
+          "design": "Портрет В. И. Ленина; вариант 2.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-1962-50k-lenin-2",
+              "marks": [],
+              "metal": "металл белого цвета",
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Russian-Money — каталог пробных монет СССР, музейные экземпляры 1962 года",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/50-kopeek-1962--10211"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация музейного экземпляра. Источник указывает белый металл, но не приводит точный состав сплава, массу, диаметр и гурт."
+            }
+          ]
+        },
+        {
+          "id": "rm-1962-50k-lenin-3",
+          "catalogue": null,
+          "design": "Портрет В. И. Ленина; вариант 3.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-1962-50k-lenin-3",
+              "marks": [],
+              "metal": "металл белого цвета",
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Russian-Money — каталог пробных монет СССР, музейные экземпляры 1962 года",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/50-kopeek-1962--10212"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация музейного экземпляра. Источник указывает белый металл, но не приводит точный состав сплава, массу, диаметр и гурт."
+            }
+          ]
+        },
+        {
+          "id": "rm-1962-50k-kremlin-no-legend",
+          "catalogue": null,
+          "design": "Вид Кремля; герб без надписи.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-1962-50k-kremlin-no-legend",
+              "marks": [],
+              "metal": "металл белого цвета",
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Russian-Money — каталог пробных монет СССР, музейные экземпляры 1962 года",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/50-kopeek-1962--10213"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация музейного экземпляра. Источник указывает белый металл, но не приводит точный состав сплава, массу, диаметр и гурт."
+            }
+          ]
+        },
+        {
+          "id": "rm-1962-50k-kremlin-with-legend",
+          "catalogue": null,
+          "design": "Вид Кремля; герб с надписью.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-1962-50k-kremlin-with-legend",
+              "marks": [],
+              "metal": "металл белого цвета",
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Russian-Money — каталог пробных монет СССР, музейные экземпляры 1962 года",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/50-kopeek-1962--5823"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация музейного экземпляра. Источник указывает белый металл, но не приводит точный состав сплава, массу, диаметр и гурт."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1962-1-ruble",
+      "year": 1962,
+      "denomination": "1 рубль",
+      "title": "Пробные 1 рубль 1962 года",
+      "status": "documented",
+      "note": "Каталог Russian-Money показывает варианты с малым, средним и большим гербом, а также вариант с Кремлём. Для малого герба отдельно описаны три типа реверса. Регулярный рубль с датой 1962 года в обращение не выпускался.",
+      "prototypes": [
+        {
+          "id": "rm-1962-1r-small-arms-lenin-left",
+          "catalogue": null,
+          "design": "Малый герб; портрет Ленина влево. Реверсный вариант 1.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-1962-1r-small-arms-lenin-left",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Russian-Money — каталог пробных монет СССР, музейные экземпляры 1962 года",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/1-rublj-1962--9363"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация музейного экземпляра. Источник не приводит массу, диаметр и гурт."
+            }
+          ]
+        },
+        {
+          "id": "rm-1962-1r-small-arms-lenin-right",
+          "catalogue": null,
+          "design": "Малый герб; портрет Ленина вправо. Реверсный вариант 2.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-1962-1r-small-arms-lenin-right",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Russian-Money — каталог пробных монет СССР, музейные экземпляры 1962 года",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/1-rublj-1962--9363"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация музейного экземпляра. Источник не приводит массу, диаметр и гурт."
+            }
+          ]
+        },
+        {
+          "id": "rm-1962-1r-small-arms-lenin-ring",
+          "catalogue": null,
+          "design": "Малый герб; портрет Ленина влево, круговая надпись «ВЛАДИМИР ИЛЬИЧ ЛЕНИН» и годы жизни.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-1962-1r-small-arms-lenin-ring",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Russian-Money — каталог пробных монет СССР, музейные экземпляры 1962 года",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/1-rublj-1962--9363"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация музейного экземпляра. Источник не приводит массу, диаметр и гурт."
+            }
+          ]
+        },
+        {
+          "id": "rm-1962-1r-medium-arms-lenin",
+          "catalogue": null,
+          "design": "Средний герб; портрет Ленина.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-1962-1r-medium-arms-lenin",
+              "marks": [],
+              "metal": "металл белого цвета",
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Russian-Money — каталог пробных монет СССР, музейные экземпляры 1962 года",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/1-rublj-1962--10210"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация музейного экземпляра. Источник не приводит массу, диаметр и гурт."
+            }
+          ]
+        },
+        {
+          "id": "rm-1962-1r-large-arms-lenin-1",
+          "catalogue": null,
+          "design": "Большой герб; портрет Ленина, вариант 1.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-1962-1r-large-arms-lenin-1",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Russian-Money — каталог пробных монет СССР, музейные экземпляры 1962 года",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/1-rublj-1962--10205"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация музейного экземпляра. Источник не приводит массу, диаметр и гурт."
+            }
+          ]
+        },
+        {
+          "id": "rm-1962-1r-large-arms-lenin-2",
+          "catalogue": null,
+          "design": "Большой герб; портрет Ленина, вариант 2.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-1962-1r-large-arms-lenin-2",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Russian-Money — каталог пробных монет СССР, музейные экземпляры 1962 года",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/1-rublj-1962--10206"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация музейного экземпляра. Источник не приводит массу, диаметр и гурт."
+            }
+          ]
+        },
+        {
+          "id": "rm-1962-1r-kremlin",
+          "catalogue": null,
+          "design": "Вид Кремля.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-1962-1r-kremlin",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Russian-Money — каталог пробных монет СССР, музейные экземпляры 1962 года",
+                "url": "https://www.russian-money.ru/coins/sssr/probnye/1-rublj-1962--10207"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация музейного экземпляра. Источник не приводит массу, диаметр и гурт."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
