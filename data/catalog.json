@@ -20880,16 +20880,6 @@
       "i": "images/27041351841db81f.webp"
     },
     {
-      "id": "ba7ec97a1f",
-      "t": "3 рубля 1989 года, Армения",
-      "y": 1989,
-      "d": "3 рубля",
-      "p": "sssr",
-      "ty": "commemorative",
-      "v": [],
-      "i": "images/d0519e68a823423c.webp"
-    },
-    {
       "id": "48f7b220fb",
       "t": "5 копеек 1989 года",
       "y": 1989,
@@ -45790,6 +45780,6 @@
       "i": "assets/placeholder.svg"
     }
   ],
-  "total": 4162,
+  "total": 4161,
   "variantsTotal": 2379
 }
