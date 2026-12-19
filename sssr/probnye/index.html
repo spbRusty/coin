@@ -116,7 +116,7 @@ var years=Array.from(new Set(entries.map(function(e){return e.year;}))).sort(fun
 years.forEach(function(y){var o=document.createElement('option');o.value=String(y);o.textContent=y;year.appendChild(o);});
 var prototypes=0,specimens=0;
 entries.forEach(function(e){prototypes+=(e.prototypes||[]).length;(e.prototypes||[]).forEach(function(p){specimens+=(p.specimens||[]).length;});});
-summary.innerHTML='<span><strong>'+entries.length+'</strong> выпусков</span><span><strong>'+prototypes+'</strong> прототипа</span><span><strong>'+specimens+'</strong> записей</span><span><strong>'+years.length+'</strong> года</span>';
+summary.innerHTML='<span><strong>'+entries.length+'</strong> выпусков</span><span><strong>'+prototypes+'</strong> прототипов</span><span><strong>'+specimens+'</strong> записей</span><span><strong>'+years.length+'</strong> года</span>';
 list.innerHTML=entries.slice().sort(function(a,b){return b.year-a.year||a.denomination.localeCompare(b.denomination,'ru');}).map(entryCard).join('');
 [query,year,status].forEach(function(el){el.addEventListener(el===query?'input':'change',filter);});
 filter();
