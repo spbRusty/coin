@@ -1407,6 +1407,278 @@
           ]
         }
       ]
+    },
+    {
+      "id": "sssr-1958-10-kopeek",
+      "year": 1958,
+      "denomination": "10 копеек",
+      "title": "Пробные 10 копеек 1958 года",
+      "status": "documented",
+      "note": "Пробный вариант отличается плоской звездой в гербе и отсутствием острова Мадагаскар. Не следует смешивать его с обычными невыпущенными монетами 1958 года.",
+      "prototypes": [
+        {
+          "id": "f-101-f-93",
+          "catalogue": {
+            "name": "Федорин",
+            "number": "Ф-101 / Ф-93",
+            "rarity": null
+          },
+          "design": "Плоская звезда в гербе; на земном шаре нет острова Мадагаскар.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "fedorin-1958-10k-reference",
+              "marks": [],
+              "metal": null,
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "А. И. Федорин — «Монеты страны Советов. 1921–1991», раздел пробных монет",
+                "url": "https://ru.djvu.online/file/RFahY5p62w9Bs"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "Каталожное описание подтверждает прототип. Параметры отдельного физического экземпляра в доступном фрагменте источника не приведены."
+            }
+          ]
+        },
+        {
+          "id": "uf-403-r",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "403",
+            "rarity": "Р"
+          },
+          "design": "Аверс: левый конец ленты не доходит до земного шара.",
+          "status": "provisional",
+          "specimens": [
+            {
+              "id": "rarecoins-1958-10k-lot385",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №9, лот 385",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n9/sssr.html?list_page=13"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "Аукцион обозначает экземпляр как пробный, но не уточняет форму звезды. Не отождествлять автоматически с прототипом Ф-101 / Ф-93."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1958-15-kopeek",
+      "year": 1958,
+      "denomination": "15 копеек",
+      "title": "Пробные 15 копеек 1958 года",
+      "status": "documented",
+      "note": "В источниках расходится атрибуция варианта с плоской звездой и островом Мадагаскар; он сохранён отдельно со спорным статусом.",
+      "prototypes": [
+        {
+          "id": "f-76-f-96",
+          "catalogue": {
+            "name": "Федорин; Ушаков—Федорин",
+            "number": "Ф-76 / Ф-96; №404",
+            "rarity": "Р4"
+          },
+          "design": "Плоская звезда в гербе; острова Мадагаскар на земном шаре нет. Правая гребёнка остей имеет уступ.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "numismat-1958-15k-lot919",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": "белый",
+              "weight_g": 2.52,
+              "diameter_mm": 19.56,
+              "magnetic": null,
+              "edge": "рубчатый",
+              "source": {
+                "title": "«Монеты и Медали», аукцион И-5, лот 919",
+                "url": "https://www.numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=45&nominal=0&num=12&orderdirection=DESC&ordername=3&p=0&page=8&per=270"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "f-75-f-96",
+          "catalogue": {
+            "name": "Федорин",
+            "number": "Ф-75 / Ф-96",
+            "rarity": null
+          },
+          "design": "Плоская звезда в гербе; на земном шаре присутствует остров Мадагаскар.",
+          "status": "disputed",
+          "specimens": [
+            {
+              "id": "fedorin-1958-15k-f75-reference",
+              "marks": [],
+              "metal": null,
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "А. И. Федорин — «Монеты страны Советов. 1921–1991», раздел пробных монет",
+                "url": "https://ru.djvu.online/file/RFahY5p62w9Bs"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "Федорин относит вариант к пробным. Страница Russian-Money описывает вариант с Мадагаскаром как тиражный. До дополнительной сверки атрибуция спорная."
+            }
+          ]
+        },
+        {
+          "id": "f-77-f-96",
+          "catalogue": {
+            "name": "Федорин",
+            "number": "Ф-77 / Ф-96",
+            "rarity": null
+          },
+          "design": "Широкая гранёная звезда; во внешней гребёнке остей справа от звезды нет уступа.",
+          "status": "disputed",
+          "specimens": [
+            {
+              "id": "fedorin-1958-15k-f77-reference",
+              "marks": [],
+              "metal": null,
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "А. И. Федорин — «Монеты страны Советов. 1921–1991», раздел пробных монет",
+                "url": "https://ru.djvu.online/file/RFahY5p62w9Bs"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "Вариант присутствует в классификации Федорина, но не совпадает с упрощённым критерием пробного выпуска по плоской звезде, приведённым в статье Федорина и Ушакова. Нужна дополнительная сверка."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1958-20-kopeek",
+      "year": 1958,
+      "denomination": "20 копеек",
+      "title": "Пробные 20 копеек 1958 года",
+      "status": "documented",
+      "note": "Пробный вариант имеет плоскую звезду в гербе; параметры металла и гурта в каталоге указаны как соответствующие выпуску 1958 года.",
+      "prototypes": [
+        {
+          "id": "f-55-f-77",
+          "catalogue": {
+            "name": "Федорин",
+            "number": "Ф-55 / Ф-77",
+            "rarity": null
+          },
+          "design": "Плоская звезда в гербе.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "fedorin-1958-20k-reference",
+              "marks": [],
+              "metal": null,
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "А. И. Федорин — «Монеты страны Советов. 1921–1991», раздел пробных монет",
+                "url": "https://ru.djvu.online/file/RFahY5p62w9Bs"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "Каталожный прототип подтверждён. Федорин указывает, что металл, диаметр, масса и гуртовка соответствуют выпуску 1958 года; параметры конкретного экземпляра здесь не подменяются нормативными."
+            }
+          ]
+        },
+        {
+          "id": "uf-408-scratch-11",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "408",
+            "rarity": "Р2"
+          },
+          "design": "Аверс: справа от герба на поле нацарапана цифра «11». Форма звезды в аукционном описании не уточнена.",
+          "status": "provisional",
+          "specimens": [
+            {
+              "id": "rarecoins-1958-20k-lot384",
+              "marks": [
+                "11"
+              ],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": 3.45,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №9, лот 384",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n9/sssr.html?list_page=13"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "Аукцион называет монету пробной. Плоская звезда в описании не подтверждена, поэтому экземпляр не объединён с прототипом Ф-55 / Ф-77."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1958-50-kopeek",
+      "year": 1958,
+      "denomination": "50 копеек",
+      "title": "Пробные 50 копеек 1958 года",
+      "status": "documented",
+      "note": "Пробный вариант отличается плоской звездой в гербе. Не смешивать с невыпущенными в обращение монетами 1958 года с обычной звездой.",
+      "prototypes": [
+        {
+          "id": "f-34-f-19",
+          "catalogue": {
+            "name": "Федорин; Ушаков—Федорин",
+            "number": "Ф-34 / Ф-19; №409",
+            "rarity": "R5"
+          },
+          "design": "Плоская звезда в гербе; остальные параметры по каталогу соответствуют монете 1958 года.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "numismat-1958-50k-lot918",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": "белый",
+              "weight_g": 4.46,
+              "diameter_mm": 24,
+              "magnetic": null,
+              "edge": "гладкий",
+              "source": {
+                "title": "«Монеты и Медали», аукцион И-5, лот 918",
+                "url": "https://www.numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=45&nominal=0&num=12&orderdirection=DESC&ordername=3&p=0&page=8&per=270"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
