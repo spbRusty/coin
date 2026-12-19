@@ -91,7 +91,7 @@ if(s.magnetic===true)fields.push(['Магнитность','магнитный']
 if(s.magnetic===false)fields.push(['Магнитность','немагнитный']);
 if(s.edge)fields.push(['Гурт',s.edge]);
 var dl=fields.map(function(f){return '<dt>'+esc(f[0])+'</dt><dd>'+esc(f[1])+'</dd>';}).join('');
-return '<article class="proof-specimen"><h4>Физический экземпляр</h4><dl>'+dl+'</dl>'+(s.note?'<p class="proof-note">'+esc(s.note)+'</p>':'')+(s.source&&s.source.url?'<a class="proof-source" href="'+esc(s.source.url)+'" target="_blank" rel="noopener noreferrer">'+esc(s.source.title||'Источник')+' ↗</a>':'<span class="proof-source">Источник не указан</span>')+'</article>';
+return '<article class="proof-specimen"><h4>'+(s.recordType==='catalogue_reference'?'Каталожная фиксация':'Физический экземпляр')+'</h4><dl>'+dl+'</dl>'+(s.note?'<p class="proof-note">'+esc(s.note)+'</p>':'')+(s.source&&s.source.url?'<a class="proof-source" href="'+esc(s.source.url)+'" target="_blank" rel="noopener noreferrer">'+esc(s.source.title||'Источник')+' ↗</a>':'<span class="proof-source">Источник не указан</span>')+'</article>';
 }
 function entryCard(e){
 var proto=e.prototypes||[],n=proto.reduce(function(a,p){return a+(p.specimens||[]).length;},0);
@@ -99,7 +99,7 @@ var body=proto.map(function(p){
 var cat=p.catalogue?(p.catalogue.name+' №'+p.catalogue.number+(p.catalogue.rarity?' · '+p.catalogue.rarity:'')):'Каталожный номер не установлен';
 return '<section class="proof-prototype"><h3>'+esc(cat)+' '+badge(p.status)+'</h3>'+(p.design?'<p class="proof-design">'+esc(p.design)+'</p>':'')+(p.note?'<p class="proof-note">'+esc(p.note)+'</p>':'')+'<div class="proof-specimens">'+(p.specimens||[]).map(specimenCard).join('')+'</div></section>';
 }).join('');
-return '<details class="proof-entry" data-year="'+e.year+'" data-status="'+esc(e.status)+'" data-statuses="'+esc([e.status].concat(proto.map(function(p){return p.status;})).join(","))+'" data-search="'+esc(norm([e.year,e.denomination,e.title,e.note].concat(proto.map(function(p){return [p.catalogue&&p.catalogue.number,p.design,p.note].concat((p.specimens||[]).map(function(s){return [s.marks,s.metal,s.appearance,s.weight_g,s.source&&s.source.title].join(' ');}));})).join(' ')))+'"><summary><span><span class="proof-title">'+esc(e.denomination)+' · '+e.year+'</span><span class="proof-sub">'+proto.length+' прототипов · '+n+' экземпляров</span></span>'+badge(e.status)+'</summary><div class="proof-content">'+(e.note?'<p class="proof-note">'+esc(e.note)+'</p>':'')+body+'</div></details>';
+return '<details class="proof-entry" data-year="'+e.year+'" data-status="'+esc(e.status)+'" data-statuses="'+esc([e.status].concat(proto.map(function(p){return p.status;})).join(","))+'" data-search="'+esc(norm([e.year,e.denomination,e.title,e.note].concat(proto.map(function(p){return [p.catalogue&&p.catalogue.number,p.design,p.note].concat((p.specimens||[]).map(function(s){return [s.marks,s.metal,s.appearance,s.weight_g,s.source&&s.source.title].join(' ');}));})).join(' ')))+'"><summary><span><span class="proof-title">'+esc(e.denomination)+' · '+e.year+'</span><span class="proof-sub">'+proto.length+' прототипов · '+n+' записей</span></span>'+badge(e.status)+'</summary><div class="proof-content">'+(e.note?'<p class="proof-note">'+esc(e.note)+'</p>':'')+body+'</div></details>';
 }
 function filter(){
 var q=norm(query.value).trim(),y=year.value,st=status.value,shown=0;
@@ -116,7 +116,7 @@ var years=Array.from(new Set(entries.map(function(e){return e.year;}))).sort(fun
 years.forEach(function(y){var o=document.createElement('option');o.value=String(y);o.textContent=y;year.appendChild(o);});
 var prototypes=0,specimens=0;
 entries.forEach(function(e){prototypes+=(e.prototypes||[]).length;(e.prototypes||[]).forEach(function(p){specimens+=(p.specimens||[]).length;});});
-summary.innerHTML='<span><strong>'+entries.length+'</strong> выпусков</span><span><strong>'+prototypes+'</strong> прототипа</span><span><strong>'+specimens+'</strong> экземпляров</span><span><strong>'+years.length+'</strong> года</span>';
+summary.innerHTML='<span><strong>'+entries.length+'</strong> выпусков</span><span><strong>'+prototypes+'</strong> прототипа</span><span><strong>'+specimens+'</strong> записей</span><span><strong>'+years.length+'</strong> года</span>';
 list.innerHTML=entries.slice().sort(function(a,b){return b.year-a.year||a.denomination.localeCompare(b.denomination,'ru');}).map(entryCard).join('');
 [query,year,status].forEach(function(el){el.addEventListener(el===query?'input':'change',filter);});
 filter();
