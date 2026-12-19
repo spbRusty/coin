@@ -3328,6 +3328,42 @@
           ]
         }
       ]
+    },
+    {
+      "id": "sssr-1977-1-ruble-all-power-soviets",
+      "year": 1977,
+      "denomination": "1 рубль",
+      "title": "Предположительно пробный 1 рубль 1977 года «Вся власть Советам»",
+      "status": "provisional",
+      "note": "Предварительная каталожная фиксация по Gdenashel. В проверенных независимых каталогах и аукционных описаниях подтверждение отдельного физического экземпляра с таким рисунком пока не найдено. Не считать доказанным выпуском до дополнительной атрибуции.",
+      "prototypes": [
+        {
+          "id": "gdenashel-1977-all-power-soviets",
+          "catalogue": null,
+          "design": "Предполагаемый неутверждённый вариант реверса с надписью «Вся власть Советам». Подробное описание композиции и штемпельных отличий в доступном источнике отсутствует.",
+          "status": "provisional",
+          "specimens": [
+            {
+              "id": "ref-1r-1977-all-power-soviets",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": 12.54,
+              "diameter_mm": 31,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Gdenashel — пробный 1 рубль 1977 года, «Вся власть Советам»",
+                "url": "https://gdenashel.ru/coins/sssr/probnye/1961-1992/1-rubl/1-rubl-1977-15258"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Справочные параметры страницы Gdenashel. Это не измерение и не описание конкретного аукционного экземпляра."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
