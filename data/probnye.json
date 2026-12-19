@@ -1843,6 +1843,403 @@
           ]
         }
       ]
+    },
+    {
+      "id": "sssr-1961-20-kopeek",
+      "year": 1961,
+      "denomination": "20 копеек",
+      "title": "Пробные 20 копеек 1961 года",
+      "status": "documented",
+      "note": "Федорин описывает варианты реверса по размеру цифр даты. Упомянут вероятный третий вариант, но его изображение отсутствует; он не внесён отдельной записью.",
+      "prototypes": [
+        {
+          "id": "f-59",
+          "catalogue": {
+            "name": "Федорин",
+            "number": "Ф-59",
+            "rarity": null
+          },
+          "design": "Крупные цифры даты на реверсе.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "fedorin-1961-20k-f59",
+              "marks": [],
+              "metal": null,
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "А. И. Федорин — «Монеты страны Советов. 1921–1991», приложение «Пробные монеты»",
+                "url": "https://ru.djvu.online/file/RFahY5p62w9Bs"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожное описание, с. 329. Пробные экземпляры отмечены в медно-никелевом сплаве и латуни; источник не распределяет эти металлы по отдельным вариантам."
+            }
+          ]
+        },
+        {
+          "id": "f-60",
+          "catalogue": {
+            "name": "Федорин",
+            "number": "Ф-60",
+            "rarity": null
+          },
+          "design": "Средние цифры даты на реверсе.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "fedorin-1961-20k-f60",
+              "marks": [],
+              "metal": null,
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "А. И. Федорин — «Монеты страны Советов. 1921–1991», приложение «Пробные монеты»",
+                "url": "https://ru.djvu.online/file/RFahY5p62w9Bs"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожное описание, с. 329. Пробные экземпляры отмечены в медно-никелевом сплаве и латуни; источник не распределяет эти металлы по отдельным вариантам."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1961-15-kopeek",
+      "year": 1961,
+      "denomination": "15 копеек",
+      "title": "Пробные 15 копеек 1961 года",
+      "status": "documented",
+      "note": "Каталог выделяет два описанных размера цифр даты на реверсе; возможный мелкий вариант упомянут без изображения.",
+      "prototypes": [
+        {
+          "id": "f-79",
+          "catalogue": {
+            "name": "Федорин",
+            "number": "Ф-79",
+            "rarity": null
+          },
+          "design": "Крупные цифры даты на реверсе.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "fedorin-1961-15k-f79",
+              "marks": [],
+              "metal": null,
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "А. И. Федорин — «Монеты страны Советов. 1921–1991», приложение «Пробные монеты»",
+                "url": "https://ru.djvu.online/file/RFahY5p62w9Bs"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожное описание, с. 333. Аверс указан как тиражный штемпель 1 Ф-95."
+            }
+          ]
+        },
+        {
+          "id": "f-80",
+          "catalogue": {
+            "name": "Федорин",
+            "number": "Ф-80",
+            "rarity": null
+          },
+          "design": "Средние цифры даты на реверсе.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "fedorin-1961-15k-f80",
+              "marks": [],
+              "metal": null,
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "А. И. Федорин — «Монеты страны Советов. 1921–1991», приложение «Пробные монеты»",
+                "url": "https://ru.djvu.online/file/RFahY5p62w9Bs"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожное описание, с. 333. Аверс указан как тиражный штемпель 1 Ф-95."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1961-10-kopeek",
+      "year": 1961,
+      "denomination": "10 копеек",
+      "title": "Пробные 10 копеек 1961 года",
+      "status": "documented",
+      "note": "Каталог выделяет варианты реверса по размеру цифр даты; возможный мелкий вариант упомянут без изображения.",
+      "prototypes": [
+        {
+          "id": "f-103",
+          "catalogue": {
+            "name": "Федорин",
+            "number": "Ф-103",
+            "rarity": null
+          },
+          "design": "Крупные цифры даты на реверсе.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "fedorin-1961-10k-f103",
+              "marks": [],
+              "metal": null,
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "А. И. Федорин — «Монеты страны Советов. 1921–1991», приложение «Пробные монеты»",
+                "url": "https://ru.djvu.online/file/RFahY5p62w9Bs"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожное описание, с. 337. Аверс указан как тиражный штемпель 1 Ф-92."
+            }
+          ]
+        },
+        {
+          "id": "f-104",
+          "catalogue": {
+            "name": "Федорин",
+            "number": "Ф-104",
+            "rarity": null
+          },
+          "design": "Средние цифры даты на реверсе.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "fedorin-1961-10k-f104",
+              "marks": [],
+              "metal": null,
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "А. И. Федорин — «Монеты страны Советов. 1921–1991», приложение «Пробные монеты»",
+                "url": "https://ru.djvu.online/file/RFahY5p62w9Bs"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожное описание, с. 337. Аверс указан как тиражный штемпель 1 Ф-92."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1961-3-kopeek",
+      "year": 1961,
+      "denomination": "3 копейки",
+      "title": "Пробные 3 копейки 1961 года",
+      "status": "documented",
+      "prototypes": [
+        {
+          "id": "f-124",
+          "catalogue": {
+            "name": "Федорин",
+            "number": "Ф-124",
+            "rarity": null
+          },
+          "design": "Реверс с цифрами даты иного размера; аверс — тиражный штемпель 1 Ф-91.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "fedorin-1961-3k-f124",
+              "marks": [],
+              "metal": null,
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "А. И. Федорин — «Монеты страны Советов. 1921–1991», приложение «Пробные монеты»",
+                "url": "https://ru.djvu.online/file/RFahY5p62w9Bs"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожное описание, с. 342. Металл, диаметр, масса и гуртовка соответствуют стандартным тиражным монетам; отдельные измерения не приведены."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1961-2-kopeek",
+      "year": 1961,
+      "denomination": "2 копейки",
+      "title": "Пробные 2 копейки 1961 года",
+      "status": "documented",
+      "prototypes": [
+        {
+          "id": "f-137",
+          "catalogue": {
+            "name": "Федорин",
+            "number": "Ф-137",
+            "rarity": null
+          },
+          "design": "Реверс с цифрами даты иного размера; аверс — тиражный штемпель 1.11 Ф-90.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "fedorin-1961-2k-f137",
+              "marks": [],
+              "metal": null,
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "А. И. Федорин — «Монеты страны Советов. 1921–1991», приложение «Пробные монеты»",
+                "url": "https://ru.djvu.online/file/RFahY5p62w9Bs"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожное описание, с. 345. Металл, диаметр, масса и гуртовка соответствуют стандартным тиражным монетам; отдельные измерения не приведены."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1961-1-kopeyka",
+      "year": 1961,
+      "denomination": "1 копейка",
+      "title": "Пробные 1 копейка 1961 года",
+      "status": "documented",
+      "prototypes": [
+        {
+          "id": "f-144",
+          "catalogue": {
+            "name": "Федорин",
+            "number": "Ф-144",
+            "rarity": null
+          },
+          "design": "Реверс с цифрами даты иного размера; аверс и технические параметры указаны как стандартные для тиражной монеты.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "fedorin-1961-1k-f144",
+              "marks": [],
+              "metal": null,
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "А. И. Федорин — «Монеты страны Советов. 1921–1991», приложение «Пробные монеты»",
+                "url": "https://ru.djvu.online/file/RFahY5p62w9Bs"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожное описание, с. 346. Отдельные измерения физического экземпляра не приведены."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1961-half-kopeyka",
+      "year": 1961,
+      "denomination": "1/2 копейки",
+      "title": "Пробные 1/2 копейки 1961 года",
+      "status": "documented",
+      "note": "Известны два варианта с разными штемпелями и диаметрами; оба описаны как медно-цинковый сплав жёлтого цвета с гладким гуртом.",
+      "prototypes": [
+        {
+          "id": "f-145-f-146",
+          "catalogue": {
+            "name": "Федорин",
+            "number": "Ф-145 / Ф-146",
+            "rarity": null
+          },
+          "design": "Первый вариант: аверс Ф-145, реверс А Ф-146.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "fedorin-1961-halfk-f145-f146",
+              "marks": [],
+              "metal": "медно-цинковый сплав",
+              "appearance": "жёлтый",
+              "weight_g": 0.89,
+              "diameter_mm": 14,
+              "magnetic": null,
+              "edge": "гладкий",
+              "source": {
+                "title": "А. И. Федорин — «Монеты страны Советов. 1921–1991», приложение «Пробные монеты»",
+                "url": "https://ru.djvu.online/file/RFahY5p62w9Bs"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожное описание, с. 347."
+            }
+          ]
+        },
+        {
+          "id": "f-147-f-148",
+          "catalogue": {
+            "name": "Федорин",
+            "number": "Ф-147 / Ф-148",
+            "rarity": null
+          },
+          "design": "Второй вариант: аверс Ф-147, реверс Б Ф-148.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "fedorin-1961-halfk-f147-f148",
+              "marks": [],
+              "metal": "медно-цинковый сплав",
+              "appearance": "жёлтый",
+              "weight_g": 0.63,
+              "diameter_mm": 12.1,
+              "magnetic": null,
+              "edge": "гладкий",
+              "source": {
+                "title": "А. И. Федорин — «Монеты страны Советов. 1921–1991», приложение «Пробные монеты»",
+                "url": "https://ru.djvu.online/file/RFahY5p62w9Bs"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожное описание, с. 347."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
