@@ -4120,6 +4120,472 @@
           ]
         }
       ]
+    },
+    {
+      "id": "sssr-1990-15-kopecks-double-sided-imprints",
+      "year": 1990,
+      "denomination": "15 копеек",
+      "title": "Пробные двухсторонние оттиски 15 копеек 1990 года",
+      "status": "documented",
+      "note": "Экспериментальные двухсторонние оттиски некондиционного оборотного штемпеля 15 копеек 1990 года ММД: отсутствует слово «КОПЕЕК». Известны два положения сторон — с разворотом на 180° и без разворота. Сталь, плакированная латунью, магнитная, гладкий гурт. Ушаков—Федорин №13 (Р-4).",
+      "prototypes": [
+        {
+          "id": "uf-13-rotated-180",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "13",
+            "rarity": "Р4"
+          },
+          "design": "Двухсторонний оттиск одного и того же некондиционного оборотного штемпеля; слово «КОПЕЕК» отсутствует. Стороны развернуты относительно друг друга на 180°.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-mm83-lot652-uf13-rotated",
+              "marks": [],
+              "metal": "сталь, плакированная латунью",
+              "appearance": null,
+              "weight_g": 3.27,
+              "diameter_mm": null,
+              "magnetic": true,
+              "edge": "гладкий",
+              "source": {
+                "title": "Аукцион «Монеты и Медали» №83, лот 652 — 15 копеек 1990 года, разворот 180°",
+                "url": "https://numismat.ru/au.shtml?au=83&b=0&descr=&f=0&lottype=0&material=0&nominal=0&num=10&orderdirection=ASC&ordername=5&p=0&page=66&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Конкретный аукционный экземпляр; масса 3,27 г, магнитная стальная заготовка с латунной плакировкой."
+            }
+          ]
+        },
+        {
+          "id": "uf-13-no-rotation",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "13",
+            "rarity": "Р4"
+          },
+          "design": "Двухсторонний оттиск одного и того же некондиционного оборотного штемпеля; слово «КОПЕЕК» отсутствует. Стороны расположены без разворота.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-mm100-lot744-uf13-no-rotation",
+              "marks": [],
+              "metal": "сталь, плакированная латунью",
+              "appearance": null,
+              "weight_g": 3.27,
+              "diameter_mm": null,
+              "magnetic": true,
+              "edge": "гладкий",
+              "source": {
+                "title": "Аукцион «Монеты и Медали» №100, лот 744 — 15 копеек 1990 года, без разворота",
+                "url": "https://numismat.ru/au.shtml?au=100&b=0&descr=&f=0&lottype=0&material=0&nominal=0&num=44&orderdirection=ASC&ordername=5&p=0&page=17&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Конкретный аукционный экземпляр; масса 3,27 г. В описании указано, что оттиск выполнен без разворота сторон."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1990-5-kopecks-bimetal-trial",
+      "year": 1990,
+      "denomination": "5 копеек",
+      "title": "Пробные 5 копеек 1990 года на биметаллической заготовке",
+      "status": "documented",
+      "note": "Экспериментальный чекан на составной биметаллической заготовке: латунное кольцо и центральная вставка из медно-никелевого сплава. Это не обычный пятак и не монета регулярного выпуска. Источники расходятся в количестве известных экземпляров: Russian-Money говорит об одном, Numismatics-ks — о двух.",
+      "prototypes": [
+        {
+          "id": "bimetal-100r-planchet",
+          "catalogue": null,
+          "design": "Обычный рисунок 5 копеек 1990 года на биметаллической заготовке: наружное кольцо из латуни, центральная вставка диаметром 17 мм из медно-никелевого сплава.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-5k-1990-bimetal",
+              "marks": [],
+              "metal": "биметалл: латунное кольцо и медно-никелевая вставка",
+              "appearance": null,
+              "weight_g": 4.78,
+              "diameter_mm": null,
+              "magnetic": false,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Russian-Money — 5 копеек 1990 года, пробный биметаллический чекан",
+                "url": "https://www.russian-money.ru/coins/sssr/1-2-3-5-kop-1961-1991/5-kopeek-1990--4058"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная масса 4,78 г; центральная вставка 17 мм. Источник указывает один известный экземпляр."
+            },
+            {
+              "id": "auction-mm118-lot473-5k-1990-bimetal",
+              "marks": [],
+              "metal": "биметалл: латунное кольцо и медно-никелевая вставка",
+              "appearance": null,
+              "weight_g": 4.77,
+              "diameter_mm": null,
+              "magnetic": false,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Аукцион «Монеты и Медали» №118, лот 473 — пробные 5 копеек 1990 года",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=0&material=0&nominal=129&num=20&orderdirection=DESC&ordername=2&p=0&page=1&per=270"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Конкретный аукционный экземпляр ЛМД, масса 4,77 г. В описании указано, что это опытный экспериментальный образец."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1991-1-kopeck-magnetic-mmd",
+      "year": 1991,
+      "denomination": "1 копейка",
+      "title": "Пробная 1 копейка 1991 года ММД в железе с плакировкой",
+      "status": "documented",
+      "note": "Пробный магнитный экземпляр ММД на железосодержащей заготовке с медно-цинковым покрытием. Ушаков—Федорин №546 (Р-1). В раннем издании Федорина встречается описание плакировки красной медью; более поздний каталог и аукционные описания относят №546 к медно-цинковой плакировке. Пока это расхождение источников, а не доказанный отдельный вариант.",
+      "prototypes": [
+        {
+          "id": "uf-546",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "546",
+            "rarity": "Р1"
+          },
+          "design": "Аверс и реверс тиражного рисунка; железосодержащая магнитная заготовка, плакированная медно-цинковым сплавом; ММД.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-1k-1991-m-uf546",
+              "marks": [],
+              "metal": "железо, плакированное медно-цинковым сплавом",
+              "appearance": null,
+              "weight_g": 1.36,
+              "diameter_mm": 15,
+              "magnetic": true,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Raritetus — пробная 1 копейка 1991 года М, УФ №546",
+                "url": "https://www.raritetus.ru/stoimost-monet/monety-sssr/probnye/1-kopejka-1991-m-probnaya-15922/"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Справочные параметры: 1,36 г, 15 мм; магнитная."
+            },
+            {
+              "id": "auction-imperia-lot430-1k-1991-m",
+              "marks": [],
+              "metal": "железо, плакированное медно-цинковым сплавом",
+              "appearance": null,
+              "weight_g": 1.36,
+              "diameter_mm": null,
+              "magnetic": true,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Аукционный дом «Империя», лот 430 — 1 копейка 1991 года М, пробная",
+                "url": "https://www.auctionimperia.ru/wdate.php?i=109417&t=offline"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Конкретный аукционный экземпляр; Ушаков—Федорин №546 (Р-1), масса 1,36 г."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1991-20-kopecks-copper-trial-candidate",
+      "year": 1991,
+      "denomination": "20 копеек",
+      "title": "Предположительно пробные 20 копеек 1991 года на медной заготовке",
+      "status": "provisional",
+      "note": "Один известный аукционный экземпляр ЛМД из меди, 2,6 г, диаметр 22,2 мм. Gdenashel относит его к пробным; другие публикации называют его предположительным пробным оттиском. До появления более полной атрибуции сохраняется предварительный статус.",
+      "prototypes": [
+        {
+          "id": "copper-planchet-imprint",
+          "catalogue": null,
+          "design": "Рисунок 20 копеек 1991 года на медной заготовке; ЛМД.",
+          "status": "provisional",
+          "specimens": [
+            {
+              "id": "auction-mm82-lot580-20k-1991-copper",
+              "marks": [],
+              "metal": "медь",
+              "appearance": null,
+              "weight_g": 2.6,
+              "diameter_mm": 22.2,
+              "magnetic": false,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Аукцион «Монеты и Медали» №82, лот 580 — 20 копеек 1991 года на медной заготовке",
+                "url": "https://gdenashel.ru/coins/sssr/probnye/1961-1992/20-kopeek/20-kopeek-1991-15397"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Единственный зафиксированный аукционный экземпляр. Gdenashel приводит 2,6 г и 22,2 мм; атрибуция как пробного оттиска предварительная."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1991-3-kopecks-trial",
+      "year": 1991,
+      "denomination": "3 копейки",
+      "title": "Пробные 3 копейки 1991 года",
+      "status": "documented",
+      "note": "Подтверждены два разных экспериментальных исполнения: №547 — железная заготовка с медно-цинковой плакировкой; №13а — двухсторонний оттиск реверса на стали с бронзовой плакировкой. Второй вариант имеет оговорку: аукционные описания называют его технологическим/возможно пробным оттиском.",
+      "prototypes": [
+        {
+          "id": "uf-547",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "547",
+            "rarity": "Ед."
+          },
+          "design": "Аверс штемпеля 3.3 ЛМД, реверс тиражного рисунка; железосодержащая магнитная заготовка, плакированная медно-цинковым сплавом.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-3k-1991-uf547",
+              "marks": [],
+              "metal": "железо, плакированное медно-цинковым сплавом",
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": 22,
+              "magnetic": true,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Numismatics-ks — пробные 3 копейки 1991 года, УФ №547",
+                "url": "https://numismatics-ks.com/coins/3-kopejki-1991-goda-czena/"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация; источник не приводит массу отдельного пробного экземпляра."
+            }
+          ]
+        },
+        {
+          "id": "uf-13a-reverse-reverse",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "13а",
+            "rarity": "Р5"
+          },
+          "design": "Двухсторонний оттиск одинаковыми штемпелями оборотной стороны. Сталь, плакированная бронзой; экспериментальная магнитная заготовка, предположительно предназначенная для последующей чеканки 5 рублей 1992 года.",
+          "status": "provisional",
+          "specimens": [
+            {
+              "id": "auction-mm100-lot742-3k-1991-uf13a",
+              "marks": [],
+              "metal": "сталь, плакированная бронзой",
+              "appearance": null,
+              "weight_g": 3.92,
+              "diameter_mm": null,
+              "magnetic": true,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Аукцион «Монеты и Медали» №100, лот 742 — 3 копейки 1991 года, реверс/реверс",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=45&nominal=0&num=20&orderdirection=DESC&ordername=2&p=0&page=1&per=270"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Конкретный аукционный экземпляр; в описании отмечено, что оттиск технологический (возможно пробный), масса 3,92 г."
+            },
+            {
+              "id": "auction-mm62-lot405-3k-1991-uf13a",
+              "marks": [],
+              "metal": "сталь, плакированная бронзой",
+              "appearance": null,
+              "weight_g": 3.96,
+              "diameter_mm": null,
+              "magnetic": true,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Аукцион «Монеты и Медали» №62, лот 405 — 3 копейки 1991 года, реверс/реверс",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=45&nominal=0&num=20&orderdirection=DESC&ordername=3&p=0&page=41&per=270"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Другой аукционный лот того же технологического оттиска; масса 3,96 г. Намеренный пробный статус остаётся предварительным."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1992-1-kopeck-lmd",
+      "year": 1992,
+      "denomination": "1 копейка",
+      "title": "Пробные 1 копейка 1992 года ЛМД «Государственный банк СССР»",
+      "status": "documented",
+      "note": "Пробный ряд Ленинградского монетного двора с датой 1992 года. Сталь, плакированная латунью, магнитная, гладкий гурт. Проект предположительно разрабатывался в конце 1991 — начале 1992 года.",
+      "prototypes": [
+        {
+          "id": "uf-800",
+          "catalogue": {
+            "name": "Ушаков—Федорин, дополнительное приложение",
+            "number": "800",
+            "rarity": "Р5"
+          },
+          "design": "Аверс: курсивная аббревиатура «СССР» в центре, круговая надпись «Государственный банк» и звезда-разделитель. Реверс — номинал и растительный орнамент; ЛМД.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-1копейка-1992-lmd-800",
+              "marks": [],
+              "metal": "сталь, плакированная латунью",
+              "appearance": null,
+              "weight_g": 1.34,
+              "diameter_mm": 14.7,
+              "magnetic": true,
+              "edge": "гладкий",
+              "source": {
+                "title": "Raritetus — пробные 1 копейка 1992 года ЛМД, УФ №800",
+                "url": "https://www.raritetus.ru/stoimost-monet/monety-sssr/probnye/1-kopejka-1992-l-probnaya-15804/"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Справочные параметры: 1.34 г, диаметр 14.7 мм; магнитная."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1992-10-kopecks-lmd",
+      "year": 1992,
+      "denomination": "10 копеек",
+      "title": "Пробные 10 копеек 1992 года ЛМД «Государственный банк СССР»",
+      "status": "documented",
+      "note": "Пробный ряд Ленинградского монетного двора с датой 1992 года. Сталь, плакированная латунью, магнитная, гладкий гурт. Проект предположительно разрабатывался в конце 1991 — начале 1992 года.",
+      "prototypes": [
+        {
+          "id": "uf-802",
+          "catalogue": {
+            "name": "Ушаков—Федорин, дополнительное приложение",
+            "number": "802",
+            "rarity": "Р5"
+          },
+          "design": "Аверс: курсивная аббревиатура «СССР» в центре, круговая надпись «Государственный банк» и звезда-разделитель. Реверс — номинал и растительный орнамент; ЛМД.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-10копеек-1992-lmd-802",
+              "marks": [],
+              "metal": "сталь, плакированная латунью",
+              "appearance": null,
+              "weight_g": 3.17,
+              "diameter_mm": 19.2,
+              "magnetic": true,
+              "edge": "гладкий",
+              "source": {
+                "title": "Raritetus — пробные 10 копеек 1992 года ЛМД, УФ №802",
+                "url": "https://www.raritetus.ru/stoimost-monet/monety-sssr/probnye/10-kopeek-1992-l-probnye-15806/"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Справочные параметры: 3.17 г, диаметр 19.2 мм; магнитная."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1992-20-kopecks-lmd",
+      "year": 1992,
+      "denomination": "20 копеек",
+      "title": "Пробные 20 копеек 1992 года ЛМД «Государственный банк СССР»",
+      "status": "documented",
+      "note": "Пробный ряд Ленинградского монетного двора с датой 1992 года. Сталь, плакированная латунью, магнитная, гладкий гурт. Проект предположительно разрабатывался в конце 1991 — начале 1992 года.",
+      "prototypes": [
+        {
+          "id": "uf-803",
+          "catalogue": {
+            "name": "Ушаков—Федорин, дополнительное приложение",
+            "number": "803",
+            "rarity": "Р5"
+          },
+          "design": "Аверс: курсивная аббревиатура «СССР» в центре, круговая надпись «Государственный банк» и звезда-разделитель. Реверс — номинал и растительный орнамент; ЛМД.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-20копеек-1992-lmd-803",
+              "marks": [],
+              "metal": "сталь, плакированная латунью",
+              "appearance": null,
+              "weight_g": 4.04,
+              "diameter_mm": 21.8,
+              "magnetic": true,
+              "edge": "гладкий",
+              "source": {
+                "title": "Raritetus — пробные 20 копеек 1992 года ЛМД, УФ №803",
+                "url": "https://www.raritetus.ru/stoimost-monet/monety-sssr/probnye/20-kopeek-1992-l-probnye-15807/"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Справочные параметры: 4.04 г, диаметр 21.8 мм; магнитная."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1992-5-kopecks-lmd",
+      "year": 1992,
+      "denomination": "5 копеек",
+      "title": "Пробные 5 копеек 1992 года ЛМД «Государственный банк СССР»",
+      "status": "documented",
+      "note": "Пробный ряд Ленинградского монетного двора с датой 1992 года. Сталь, плакированная латунью, магнитная, гладкий гурт. Проект предположительно разрабатывался в конце 1991 — начале 1992 года.",
+      "prototypes": [
+        {
+          "id": "uf-801",
+          "catalogue": {
+            "name": "Ушаков—Федорин, дополнительное приложение",
+            "number": "801",
+            "rarity": "Р5"
+          },
+          "design": "Аверс: курсивная аббревиатура «СССР» в центре, круговая надпись «Государственный банк» и звезда-разделитель. Реверс — номинал и растительный орнамент; ЛМД.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-5копеек-1992-lmd-801",
+              "marks": [],
+              "metal": "сталь, плакированная латунью",
+              "appearance": null,
+              "weight_g": 1.95,
+              "diameter_mm": 17.1,
+              "magnetic": true,
+              "edge": "гладкий",
+              "source": {
+                "title": "Raritetus — пробные 5 копеек 1992 года ЛМД, УФ №801",
+                "url": "https://www.raritetus.ru/stoimost-monet/monety-sssr/probnye/5-kopeek-1992-l-probnye-15805/"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Справочные параметры: 1.95 г, диаметр 17.1 мм; магнитная."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
