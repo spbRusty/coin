@@ -186,7 +186,7 @@
       var period = periodSel.value;
       var type = typeSel ? typeSel.value : '';
       var tokens = q.split(/\s+/).filter(Boolean);
-      var list = data.coins;
+      var list = data.coins.filter(function (c) { return c.ty !== 'redirect'; });
       if (period) list = list.filter(function (c) { return c.p === period; });
       if (type) list = list.filter(function (c) { return c.ty === type; });
       var matched = list.length;
