@@ -3116,6 +3116,150 @@
           ]
         }
       ]
+    },
+    {
+      "id": "sssr-1970-10-rubles-lenin-gold-trial",
+      "year": 1970,
+      "denomination": "10 рублей",
+      "title": "Пробная золотая 10 рублей 1970 года «100 лет со дня рождения В. И. Ленина»",
+      "status": "documented",
+      "note": "Пробный памятный выпуск из золотой серии к 100-летию В. И. Ленина. По данным Гознака, комплект номиналов 10, 25, 50 и 100 рублей был отчеканен в 1969 году, но не утверждён к массовому выпуску; на монетах указан 1970 год.",
+      "prototypes": [
+        {
+          "id": "gznak-1969-10-рублей",
+          "catalogue": null,
+          "design": "Золотая пробная памятная монета номиналом 10 рублей из серии к 100-летию В. И. Ленина; дата на монете — 1970.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-10r-1970-gold-trial",
+              "marks": [],
+              "metal": "золото",
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "SovMint — пробные золотые монеты 1970 года, 10 рублей",
+                "url": "https://sovmint.ru/probnye-monety-1970-goda-k-stoletiyu-so-dnya-rozhdeniya-v-i-lenina/"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация музейного комплекта. Не описание аукционной продажи отдельного экземпляра."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1970-100-rubles-lenin-gold-trial",
+      "year": 1970,
+      "denomination": "100 рублей",
+      "title": "Пробная золотая 100 рублей 1970 года «100 лет со дня рождения В. И. Ленина»",
+      "status": "documented",
+      "note": "Пробный памятный выпуск из золотой серии к 100-летию В. И. Ленина. По данным Гознака, комплект номиналов 10, 25, 50 и 100 рублей был отчеканен в 1969 году, но не утверждён к массовому выпуску; на монетах указан 1970 год.",
+      "prototypes": [
+        {
+          "id": "gznak-1969-100-рублей",
+          "catalogue": null,
+          "design": "Золотая пробная памятная монета номиналом 100 рублей из серии к 100-летию В. И. Ленина; дата на монете — 1970.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-100r-1970-gold-trial",
+              "marks": [],
+              "metal": "золото 900-й пробы",
+              "appearance": null,
+              "weight_g": 103.19,
+              "diameter_mm": 50,
+              "magnetic": null,
+              "edge": "рифлёный гурт",
+              "source": {
+                "title": "Гознак — коллекция, пробная золотая монета 100 рублей 1970 года",
+                "url": "https://museum.goznak.ru/about/collection/"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация музейного комплекта. Не описание аукционной продажи отдельного экземпляра."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1970-25-rubles-lenin-gold-trial",
+      "year": 1970,
+      "denomination": "25 рублей",
+      "title": "Пробная золотая 25 рублей 1970 года «100 лет со дня рождения В. И. Ленина»",
+      "status": "documented",
+      "note": "Пробный памятный выпуск из золотой серии к 100-летию В. И. Ленина. По данным Гознака, комплект номиналов 10, 25, 50 и 100 рублей был отчеканен в 1969 году, но не утверждён к массовому выпуску; на монетах указан 1970 год.",
+      "prototypes": [
+        {
+          "id": "gznak-1969-25-рублей",
+          "catalogue": null,
+          "design": "Золотая пробная памятная монета номиналом 25 рублей из серии к 100-летию В. И. Ленина; дата на монете — 1970.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-25r-1970-gold-trial",
+              "marks": [],
+              "metal": "золото",
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "SovMint — пробные золотые монеты 1970 года, 25 рублей",
+                "url": "https://sovmint.ru/probnye-monety-1970-goda-k-stoletiyu-so-dnya-rozhdeniya-v-i-lenina/"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация музейного комплекта. Не описание аукционной продажи отдельного экземпляра."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1970-50-rubles-lenin-gold-trial",
+      "year": 1970,
+      "denomination": "50 рублей",
+      "title": "Пробная золотая 50 рублей 1970 года «100 лет со дня рождения В. И. Ленина»",
+      "status": "documented",
+      "note": "Пробный памятный выпуск из золотой серии к 100-летию В. И. Ленина. По данным Гознака, комплект номиналов 10, 25, 50 и 100 рублей был отчеканен в 1969 году, но не утверждён к массовому выпуску; на монетах указан 1970 год.",
+      "prototypes": [
+        {
+          "id": "gznak-1969-50-рублей",
+          "catalogue": null,
+          "design": "Золотая пробная памятная монета номиналом 50 рублей из серии к 100-летию В. И. Ленина; дата на монете — 1970.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-50r-1970-gold-trial",
+              "marks": [],
+              "metal": "золото",
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "SovMint — пробные золотые монеты 1970 года, 50 рублей",
+                "url": "https://sovmint.ru/probnye-monety-1970-goda-k-stoletiyu-so-dnya-rozhdeniya-v-i-lenina/"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация музейного комплекта. Не описание аукционной продажи отдельного экземпляра."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
