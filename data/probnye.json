@@ -3347,6 +3347,96 @@
               "note": "Источник приводит массу 7,90 г. Не установлено, относится ли расхождение к разным физическим экземплярам или к ошибке описания."
             }
           ]
+        },
+        {
+          "id": "uf-299-A6",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "299",
+            "rarity": "R-3"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "spec-uf-299-A6",
+              "marks": [
+                "А6"
+              ],
+              "metal": "алюминий с примесью меди и свинца",
+              "appearance": "белый",
+              "weight_g": 2.88,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "гладкий",
+              "source": {
+                "title": "«Редкие монеты», аукцион №40, лот 989",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n40.html?list_page=33"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-303-A10",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "303",
+            "rarity": "R-3"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "spec-uf-303-A10",
+              "marks": [
+                "А10"
+              ],
+              "metal": "алюминиево-медный сплав с примесью марганца",
+              "appearance": "белый",
+              "weight_g": 2.65,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "гладкий",
+              "source": {
+                "title": "«Редкие монеты», аукцион №40, лот 990",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n40.html?list_page=33"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-307-A14",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "307",
+            "rarity": "R-3"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "spec-uf-307-A14",
+              "marks": [
+                "А14"
+              ],
+              "metal": "медно-цинковый сплав",
+              "appearance": "жёлтый",
+              "weight_g": 8.92,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "гладкий",
+              "source": {
+                "title": "«Редкие монеты», аукцион №40, лот 991",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n40.html?list_page=33"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
         }
       ]
     },
@@ -3438,6 +3528,36 @@
               "source": {
                 "title": "SovMint — пробные 2 рубля 1956 года, A30",
                 "url": "https://sovmint.ru/katalog/2-rublya/2-rublya-1956-probnye/"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-354-A26",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "354",
+            "rarity": "R-4"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "spec-uf-354-A26",
+              "marks": [
+                "А26"
+              ],
+              "metal": "железо-хромо-никелевый сплав",
+              "appearance": "тёмно-серый",
+              "weight_g": 9.64,
+              "diameter_mm": null,
+              "magnetic": true,
+              "edge": "гладкий",
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №23",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n23/sssr.html"
               },
               "image": null,
               "imageRights": "not_cleared"
@@ -3790,6 +3910,97 @@
               "imageRights": "not_cleared"
             }
           ]
+        },
+        {
+          "id": "uf-150-A3",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "150",
+            "rarity": "R-2"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "spec-uf-150-A3",
+              "marks": [
+                "А3"
+              ],
+              "metal": "цинк",
+              "appearance": "тёмно-серый",
+              "weight_g": 1.4,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Аукцион «Редкие монеты», аукцион №9, лот 366",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n9/sssr.html?list_page=13"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-151-A4",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "151",
+            "rarity": "R-2"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "spec-uf-151-A4",
+              "marks": [
+                "А4",
+                "1"
+              ],
+              "metal": "свинец",
+              "appearance": "чёрно-серый",
+              "weight_g": 2.44,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Аукцион «Редкие монеты», аукцион №14, лот 773",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n14/sssr/773_10_kopeek.html"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-164-A17",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "164",
+            "rarity": "R-2"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "spec-uf-164-A17",
+              "marks": [
+                "А17"
+              ],
+              "metal": "медно-цинковый сплав",
+              "appearance": "тускло-жёлтый",
+              "weight_g": 1.8,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №5",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n5/sssr.html"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
         }
       ]
     },
@@ -3886,6 +4097,96 @@
               "imageRights": "not_cleared"
             }
           ]
+        },
+        {
+          "id": "uf-189-A8",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "189",
+            "rarity": "R-2"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "spec-uf-189-A8",
+              "marks": [
+                "А8"
+              ],
+              "metal": "алюминий с примесью марганца и меди",
+              "appearance": "белый",
+              "weight_g": 0.86,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "рубчатый",
+              "source": {
+                "title": "«Редкие монеты», аукцион №40, лот 993",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n40.html?list_page=34"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-198-A17",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "198",
+            "rarity": "R-2"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "spec-uf-198-A17",
+              "marks": [
+                "А17"
+              ],
+              "metal": "медно-цинковый сплав",
+              "appearance": "тускло-жёлтый",
+              "weight_g": 2.73,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №5",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n5/sssr.html"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-204-A23",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "204",
+            "rarity": "R-2"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "spec-uf-204-A23",
+              "marks": [
+                "А23"
+              ],
+              "metal": "медно-марганцевый сплав с примесью никеля",
+              "appearance": "стальной",
+              "weight_g": 2.35,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Аукцион «Редкие монеты», аукцион №6, лот 757",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n6/sssr.html?list_page=2"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
         }
       ]
     },
@@ -3924,6 +4225,158 @@
               "image": null,
               "imageRights": "not_cleared",
               "note": "Автор каталога сомневается, что экземпляр является пробной монетой."
+            }
+          ]
+        },
+        {
+          "id": "uf-217-A1",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "217",
+            "rarity": "R-2"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "spec-uf-217-A1",
+              "marks": [
+                "А1",
+                "1"
+              ],
+              "metal": "медь",
+              "appearance": "красная",
+              "weight_g": 3.49,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Аукцион «Редкие монеты», аукцион №6, лот 754",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n6/sssr.html?list_page=2"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-219-A3",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "219",
+            "rarity": "R-2"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "spec-uf-219-A3",
+              "marks": [
+                "А3",
+                "I"
+              ],
+              "metal": "цинк",
+              "appearance": "тёмно-серый",
+              "weight_g": 3.04,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Аукцион «Редкие монеты», аукцион №6, лот 755",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n6/sssr.html?list_page=2"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-221-A5",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "221",
+            "rarity": "R-2"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "spec-uf-221-A5",
+              "marks": [
+                "А5"
+              ],
+              "metal": "олово с примесью свинца",
+              "appearance": "бело-серый",
+              "weight_g": 3.08,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Аукцион «Редкие монеты», аукцион №6, лот 756",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n6/sssr.html?list_page=2"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-224-A8",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "224",
+            "rarity": "R-2"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "spec-uf-224-A8",
+              "marks": [
+                "А8"
+              ],
+              "metal": "алюминий с примесью марганца и меди",
+              "appearance": "белый",
+              "weight_g": 1.12,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "рубчатый",
+              "source": {
+                "title": "«Редкие монеты», аукцион №40, лот 992",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n40.html?list_page=34"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-233-A17",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "233",
+            "rarity": "R-2"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "spec-uf-233-A17",
+              "marks": [
+                "А17"
+              ],
+              "metal": "медно-цинковый сплав",
+              "appearance": "тускло-жёлтый",
+              "weight_g": 3.49,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №5",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n5/sssr.html"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
             }
           ]
         }
@@ -4207,10 +4660,14 @@
           ]
         },
         {
-          "id": "unattributed-A7",
-          "catalogue": null,
+          "id": "uf-257-A7",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "257",
+            "rarity": "R-3"
+          },
           "design": null,
-          "status": "provisional",
+          "status": "documented",
           "specimens": [
             {
               "id": "auction-1956-50k-unattributed-A7",
@@ -4229,15 +4686,19 @@
               },
               "image": null,
               "imageRights": "not_cleared",
-              "note": "В доступном описании не установлена надёжная привязка к номеру Ушакова—Федорина."
+              "note": "Аукционные описания относят к №257; встречаются массы 3,43 и 3,45 г. Сохранено исходное измерение, расхождение отмечено."
             }
           ]
         },
         {
-          "id": "unattributed-A29",
-          "catalogue": null,
+          "id": "uf-276-A29",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "276",
+            "rarity": "R-3"
+          },
           "design": null,
-          "status": "provisional",
+          "status": "documented",
           "specimens": [
             {
               "id": "auction-1956-50k-unattributed-A29",
@@ -4256,15 +4717,19 @@
               },
               "image": null,
               "imageRights": "not_cleared",
-              "note": "В доступном описании не установлена надёжная привязка к номеру Ушакова—Федорина."
+              "note": "Аукцион «Редкие монеты», №40, лот 991: 4,27 г, железо с медной плакировкой, магнитная, гладкий гурт."
             }
           ]
         },
         {
-          "id": "unattributed-A45",
-          "catalogue": null,
+          "id": "uf-282-A45",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "282",
+            "rarity": "R-3"
+          },
           "design": null,
-          "status": "provisional",
+          "status": "documented",
           "specimens": [
             {
               "id": "auction-1956-50k-unattributed-A45",
@@ -4283,7 +4748,68 @@
               },
               "image": null,
               "imageRights": "not_cleared",
-              "note": "В доступном описании не установлена надёжная привязка к номеру Ушакова—Федорина."
+              "note": "Аукцион «Монеты и Медали», №89, лот 604: 4,60 г, хромовый сплав, магнитная."
+            }
+          ]
+        },
+        {
+          "id": "uf-251-A1",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "251",
+            "rarity": "R-3"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "spec-uf-251-A1",
+              "marks": [
+                "А1",
+                "1"
+              ],
+              "metal": "медь",
+              "appearance": "красная",
+              "weight_g": 5.03,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "гладкий",
+              "source": {
+                "title": "Аукцион «Редкие монеты», №6, лот 750",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n6/sssr.html?list_page=2"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-267-A17",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "267",
+            "rarity": "R-3"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "spec-uf-267-A17",
+              "marks": [
+                "А17"
+              ],
+              "metal": "медно-цинковый сплав",
+              "appearance": "тускло-жёлтый",
+              "weight_g": 4.79,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "гладкий",
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», №5",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n5/sssr.html"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
             }
           ]
         }
@@ -7737,6 +8263,175 @@
               "imageRights": "not_cleared",
               "recordType": "catalogue_reference",
               "note": "Справочные параметры: 4.04 г, диаметр 21.8 мм; магнитная."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1956-3-rublya",
+      "year": 1956,
+      "denomination": "3 рубля",
+      "title": "Пробные 3 рубля 1956 года",
+      "status": "documented",
+      "prototypes": [
+        {
+          "id": "uf-378-A2",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "378",
+            "rarity": "R-5"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "spec-uf-378-A2",
+              "marks": [
+                "2"
+              ],
+              "metal": "никелевый сплав",
+              "appearance": "светло-серый",
+              "weight_g": 14.68,
+              "diameter_mm": 31.6,
+              "magnetic": true,
+              "edge": "гладкий",
+              "source": {
+                "title": "«Монеты и Медали», аукцион №164, лот 480",
+                "url": "https://www.numismat.ru/au.shtml?au=164&b=0&descr=&f=0&lottype=0&material=0&nominal=0&num=12&orderdirection=DESC&ordername=3&p=0&page=7&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-366a-A8",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "доп. 366а",
+            "rarity": "R-5"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "spec-uf-366a-A8",
+              "marks": [
+                "А8"
+              ],
+              "metal": "алюминий с примесью меди и марганца",
+              "appearance": null,
+              "weight_g": 4.64,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "гладкий",
+              "source": {
+                "title": "«Монеты и Медали», аукцион №68, лот 320",
+                "url": "https://www.numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=0&nominal=0&num=12&orderdirection=DESC&ordername=3&p=0&page=14&per=270"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "Дополнительный номер; аукцион называет вариант неопубликованным в нумизматической литературе на момент описания."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1956-5-rubley",
+      "year": 1956,
+      "denomination": "5 рублей",
+      "title": "Пробные 5 рублей 1956 года",
+      "status": "documented",
+      "prototypes": [
+        {
+          "id": "uf-379-unmarked",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "379",
+            "rarity": "R-5"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "spec-uf-379-unmarked",
+              "marks": [],
+              "metal": "медно-цинковый сплав",
+              "appearance": null,
+              "weight_g": 16.85,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "гладкий",
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №17, лот 840",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n17/sssr/840_5_ryblei.html"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "В других описаниях набора приводится 18,16 г; значения не объединены без идентификации экземпляров."
+            }
+          ]
+        },
+        {
+          "id": "uf-379a-A1",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "доп. 379а",
+            "rarity": "R-5"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "spec-uf-379a-A1",
+              "marks": [
+                "А1"
+              ],
+              "metal": "медь",
+              "appearance": "красная",
+              "weight_g": 17.75,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "гладкий",
+              "source": {
+                "title": "«Монеты и Медали», аукцион №68, лот 319",
+                "url": "https://www.numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=0&nominal=156&num=12&orderdirection=ASC&ordername=2&p=0&page=285&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "Дополнительный номер; вариант с таким клеймом указан как не описанный ранее в литературе."
+            }
+          ]
+        },
+        {
+          "id": "uf-386-A12",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "386",
+            "rarity": "R-5"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "spec-uf-386-A12",
+              "marks": [
+                "А12"
+              ],
+              "metal": "медно-цинковый сплав",
+              "appearance": null,
+              "weight_g": 17.42,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "гладкий",
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №6, лот 701",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n5/sssr.html"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
             }
           ]
         }
