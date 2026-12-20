@@ -186,6 +186,20 @@
       var period = periodSel.value;
       var type = typeSel ? typeSel.value : '';
       var tokens = q.split(/\s+/).filter(Boolean);
+      var titleMeta = function (coin) { return norm([coin.t, coin.d, coin.y].join(' ')); };
+      var hasDenomination = /копей|рубл/.test(q);
+      function matchesToken(coin, token) {
+        var title = titleMeta(coin);
+        var hay = norm([coin.t, coin.d, coin.y, coin.s, coin.h].join(' '));
+        if (/^\\d{4}$/.test(token)) return String(coin.y || '') === token;
+        if (/^\\d+$/.test(token) && hasDenomination) {
+          return new RegExp('(^|[^0-9])' + token + '([^0-9]|$)').test(title);
+        }
+        if (/^\\d+$/.test(token)) {
+          return new RegExp('(^|[^0-9])' + token + '([^0-9]|$)').test(hay);
+        }
+        return hay.indexOf(token) !== -1;
+      }
       var corrections = {
         '8786d3b26b': {v: 10, s: 'Серебро 500-й пробы, 1,80 г, 17,3 мм. Восемь обычных сочетаний Федорина № 6–13, редкая разновидность № 13а и специальный чекан № 8П.', h: '10 копеек 1927 года серебро 500 пробы обычные разновидности федорин 6–13 редкая 13а специальный чекан 8п'},
         'a5a6b84e8e': {v: 6, s: 'Серебро 500-й пробы, 2,70 г, 19,56 мм. Пять обычных сочетаний Федорина № 35–39 и специальный чекан № 39П.', h: '15 копеек 1927 года серебро 500 пробы обычные разновидности федорин 35–39 специальный чекан 39п'},
@@ -253,12 +267,13 @@
       var list = data.coins.filter(function (c) { return c.ty !== 'redirect' && !retiredIds[c.id]; });
       if (period) list = list.filter(function (c) { return c.p === period; });
       if (type) list = list.filter(function (c) { return c.ty === type; });
-      var matched = list.length;
       if (tokens.length) {
         list = list.filter(function (c) {
-          var hay = c.h;
-          return tokens.every(function (t) { return hay.indexOf(t) !== -1; });
+          return tokens.every(function (t) { return matchesToken(c, t); });
         });
+      }
+      var matched = list.length;
+      if (tokens.length) {
         list = list.slice(0, 600);
         list.sort(function (a, b) {
           var at = norm(a.t), bt = norm(b.t);
