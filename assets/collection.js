@@ -70,7 +70,25 @@
     try {
       var raw = window.localStorage.getItem(STORAGE_KEY);
       if (!raw) return emptyState();
-      return normalizeState(JSON.parse(raw));
+      var state = normalizeState(JSON.parse(raw));
+      // Миграция старого дубля полтинника 1927 года в основную карточку.
+      var oldId = '7ef07c5b46';
+      var newId = 'e41f55b45f';
+      if (state.items && state.items[oldId]) {
+        var oldEntry = state.items[oldId];
+        var currentEntry = state.items[newId];
+        if (!currentEntry) state.items[newId] = oldEntry;
+        else {
+          currentEntry.comment = currentEntry.comment || oldEntry.comment || '';
+          currentEntry.variants = currentEntry.variants || {};
+          Object.keys(oldEntry.variants || {}).forEach(function (key) {
+            if (!currentEntry.variants[key]) currentEntry.variants[key] = oldEntry.variants[key];
+          });
+        }
+        delete state.items[oldId];
+        try { window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+      }
+      return state;
     } catch (e) {
       return emptyState();
     }
