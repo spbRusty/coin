@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "period": "sssr",
   "title": "Пробные монеты СССР",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "entries": [
     {
       "id": "sssr-1922-20-kopeek",
@@ -2234,6 +2234,276 @@
               "imageRights": "not_cleared",
               "recordType": "auction",
               "note": "Масса 4,81 г; следы снятия демонстрационных дужек на оборотной стороне. Ранее экземпляр проходил на аукционе «Монеты и Медали» №106, лот 392."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1951-3-kopecks-trial",
+      "year": 1951,
+      "denomination": "3 копейки",
+      "title": "Пробные 3 копейки 1951 года",
+      "status": "documented",
+      "note": "Технологические пробы в разных сплавах. В источниках встречаются несовпадающие составы и массы; они сохранены как отдельные описания, а не сведены к одному усреднённому экземпляру.",
+      "prototypes": [
+        {
+          "id": "1951-3k-brass",
+          "catalogue": {
+            "name": "Каталоги пробных монет 1951–1952 годов",
+            "number": "без номера",
+            "rarity": null
+          },
+          "design": "Технологическая проба с тиражным рисунком в латунном (медно-цинковом) сплаве.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-1951-3k-brass",
+              "marks": [],
+              "metal": "латунь (медно-цинковый сплав)",
+              "appearance": null,
+              "weight_g": 3.03,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Монеты России и СССР — пробные монеты 1951–1952 гг.",
+                "url": "https://moneta-russia.ru/soyuz/probnye/monety-1951-1952.php"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожное описание; масса 3,03 г, гурт рубчатый."
+            }
+          ]
+        },
+        {
+          "id": "1951-3k-cu-zn-ni",
+          "catalogue": {
+            "name": "Каталоги пробных монет 1951–1952 годов",
+            "number": "без номера",
+            "rarity": null
+          },
+          "design": "Технологическая проба в медно-цинково-никелевом сплаве; в справочном описании указаны добавки кобальта, железа и марганца.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-1951-3k-cu-zn-ni",
+              "marks": [],
+              "metal": "медно-цинково-никелевый сплав с добавками кобальта, железа и марганца",
+              "appearance": null,
+              "weight_g": 3.23,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Монеты России и СССР — пробные монеты 1951–1952 гг.",
+                "url": "https://moneta-russia.ru/soyuz/probnye/monety-1951-1952.php"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожное описание; масса 3,23 г."
+            }
+          ]
+        },
+        {
+          "id": "1951-3k-cu-ni",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "номер в аукционном описании не указан",
+            "rarity": null
+          },
+          "design": "Пробная 3-копеечная монета в медно-никелевом сплаве.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-mm13-lot181-1951-3k",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": 3.16,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "рубчатый",
+              "source": {
+                "title": "«Монеты и Медали», аукцион №13, лот 181",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=0&nominal=0&num=44&orderdirection=DESC&ordername=2&p=171&per=270"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аукционное описание прямо атрибутирует монету как пробную; масса 3,16 г."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1951-5-kopecks-trial",
+      "year": 1951,
+      "denomination": "5 копеек",
+      "title": "Пробные 5 копеек 1951 года",
+      "status": "documented",
+      "note": "Подтверждены экспериментальные заготовки из железо-хромо-никелевых сплавов с добавками. В аукционных описаниях массы и составы различаются; не объединять их в один вариант.",
+      "prototypes": [
+        {
+          "id": "uf-512",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "512",
+            "rarity": "Р-3"
+          },
+          "design": "Тиражные штемпели и размеры; железо-хромо-никелевый сплав с примесью титана, молибдена и олова (немагнитная нержавеющая сталь).",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-mm65-lot393-1951-5k-512",
+              "marks": [],
+              "metal": "железо-хромо-никелевый сплав с титаном, молибденом и оловом",
+              "appearance": null,
+              "weight_g": 4.79,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "гурт тиражного образца",
+              "source": {
+                "title": "«Монеты и Медали», аукцион №65, лот 393",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=45&nominal=0&num=50&orderdirection=DESC&ordername=2&p=0&page=204&per=270"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аукционный экземпляр №512; в каталоге Raritetus встречается масса 4,47 г для того же номера — расхождение источников сохранено."
+            }
+          ]
+        },
+        {
+          "id": "uf-513",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "513",
+            "rarity": "Р-3"
+          },
+          "design": "Тиражные штемпели и размеры; железо-хромо-никелевый сплав с примесью титана и молибдена.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-mm126-lot470-1951-5k-513",
+              "marks": [],
+              "metal": "железо-хромо-никелевый сплав с титаном и молибденом",
+              "appearance": null,
+              "weight_g": 4.72,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "гурт тиражного образца",
+              "source": {
+                "title": "«Монеты и Медали», аукцион №126, лот 470",
+                "url": "https://numismat.ru/au.shtml?au=126&b=0&descr=&f=0&lottype=0&material=0&nominal=0&num=10&orderdirection=ASC&ordername=5&p=0&page=47&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аукционный экземпляр №513; штемпели, размеры и гурт соответствуют тиражному образцу."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1951-20-kopecks-trial",
+      "year": 1951,
+      "denomination": "20 копеек",
+      "title": "Пробные 20 копеек 1951 года",
+      "status": "documented",
+      "note": "Технологические пробы для испытаний сплавов. Каталожные номера 514–516 относятся к разным составам; массы из отдельных источников расходятся и не должны автоматически считаться новыми прототипами.",
+      "prototypes": [
+        {
+          "id": "uf-514",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "514",
+            "rarity": "Р-2"
+          },
+          "design": "Технологическая проба в медно-цинково-никелевом сплаве.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-mm44-lot729-1951-20k-514",
+              "marks": [],
+              "metal": "медно-цинково-никелевый сплав",
+              "appearance": null,
+              "weight_g": 3.5,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "рубчатый",
+              "source": {
+                "title": "«Монеты и Медали», интернет-аукцион № И-44, лот 729",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=0&nominal=0&num=44&orderdirection=DESC&ordername=2&p=0&page=171&per=270"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аукционный экземпляр №514; масса 3,50 г."
+            }
+          ]
+        },
+        {
+          "id": "uf-515",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "515",
+            "rarity": "Р-2"
+          },
+          "design": "Технологическая проба в нейзильбере (медь 65%, цинк 20%, никель 15%).",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-1951-20k-515",
+              "marks": [],
+              "metal": "нейзильбер (медь 65%, цинк 20%, никель 15%)",
+              "appearance": null,
+              "weight_g": 3.52,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Монеты России и СССР — пробные монеты 1951–1952 гг.",
+                "url": "https://moneta-russia.ru/soyuz/probnye/monety-1951-1952.php"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожное описание; масса 3,52 г, гурт рубчатый."
+            }
+          ]
+        },
+        {
+          "id": "uf-516",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "516",
+            "rarity": "Р-2"
+          },
+          "design": "Технологическая проба в медно-никелевом сплаве с добавками кобальта, железа и марганца.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-mm88-lot565-1951-20k-516",
+              "marks": [],
+              "metal": "мельхиор с примесью кобальта, железа и марганца",
+              "appearance": null,
+              "weight_g": 3.54,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "рубчатый",
+              "source": {
+                "title": "«Монеты и Медали», аукцион №88, лот 565",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=0&material=45&nominal=0&num=20&orderdirection=DESC&ordername=2&p=0&page=306&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аукционный экземпляр №516; масса 3,54 г. Справочный источник для серии приводит 3,69 г; это расхождение параметров экземпляров/описаний, не самостоятельный тип."
             }
           ]
         }
