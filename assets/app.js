@@ -186,8 +186,8 @@
       var period = periodSel.value;
       var type = typeSel ? typeSel.value : '';
       var tokens = q.split(/\s+/).filter(Boolean);
-      var titleMeta = function (coin) { return norm([coin.t, coin.d, coin.y].join(' ')); };
-      var hasDenomination = /копей|рубл/.test(q);
+      var titleMeta = function (coin) { return norm([coin.t, coin.y].join(' ')); };
+      var hasDenomination = /копе|рубл/.test(q);
       function matchesToken(coin, token) {
         var title = titleMeta(coin);
         var hay = norm([coin.t, coin.d, coin.y, coin.s, coin.h].join(' '));
