@@ -987,6 +987,46 @@
       ]
     },
     {
+      "id": "ussr-1933-5-kopeek",
+      "year": 1933,
+      "denomination": "5 копеек",
+      "title": "Предположительный пробный вариант 5 копеек 1933 года с аверсом типа 1935 года",
+      "status": "provisional",
+      "note": "В коллекции С. М. Вигилева находился пробный пятак 1933 года. Е. Фролов предположил, что он был отчеканен при испытании нового аверса 1935 года. Федорин 2004 года также приводит пробный экземпляр 5 копеек 1933 года с оригинальным реверсом, но изображение и технологические параметры отсутствуют. В каталоге регулярных разновидностей позднее отмечен вариант Федорин №20; пробный статус остаётся предметом атрибуции.",
+      "prototypes": [
+        {
+          "id": "fedorin-1933-5k-new-obverse",
+          "catalogue": {
+            "name": "А. И. Федорин / Е. Фролов",
+            "number": "Федорин VI №20 (вариант)",
+            "rarity": "R-5"
+          },
+          "design": "Предположительно пробный пятак с аверсом типа 5 копеек 1935 года без круговой надписи и реверсом оригинального типа 5 копеек 1933 года. В статье Фролова связь с испытанием новых штемпелей 1935 года обозначена как вероятная.",
+          "status": "provisional",
+          "specimens": [
+            {
+              "id": "vigilev-collection-1933-5k",
+              "marks": [],
+              "metal": "не установлен по опубликованному описанию",
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Е. Фролов, «Пробники 1933 года», журнал «Антиквариат», №24, январь–февраль 2005, с.131",
+                "url": "https://antiqueland.ru/articles/1267/"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "published_collection",
+              "note": "Фролов указывает, что в коллекции С. М. Вигилева находился пробный пятак 1933 года; точные индивидуальные параметры и отдельная история владения этого экземпляра в статье не приведены. Статус provisional сохранён."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "ussr-1933-10-kopeek",
       "year": 1933,
       "denomination": "10 копеек",
@@ -1101,46 +1141,6 @@
               "imageRights": "not_cleared",
               "recordType": "published_collection",
               "note": "Состав покрытия по анализу: Cu 79,62%, Cr 14,86%, Fe 4,09%. Масса 3,29 г против 3,6 г у стандартной монеты. Приобретена Д. И. Мошнягиным в 1960-х; до 1987 года принадлежала Д. Я. Рувинову, с 1988 года — Е. Фролову."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ussr-1933-5-kopeek",
-      "year": 1933,
-      "denomination": "5 копеек",
-      "title": "Предположительный пробный вариант 5 копеек 1933 года с аверсом типа 1935 года",
-      "status": "provisional",
-      "note": "В коллекции С. М. Вигилева находился пробный пятак 1933 года. Е. Фролов предположил, что он был отчеканен при испытании нового аверса 1935 года. Федорин 2004 года также приводит пробный экземпляр 5 копеек 1933 года с оригинальным реверсом, но изображение и технологические параметры отсутствуют. В каталоге регулярных разновидностей позднее отмечен вариант Федорин №20; пробный статус остаётся предметом атрибуции.",
-      "prototypes": [
-        {
-          "id": "fedorin-1933-5k-new-obverse",
-          "catalogue": {
-            "name": "А. И. Федорин / Е. Фролов",
-            "number": "Федорин VI №20 (вариант)",
-            "rarity": "R-5"
-          },
-          "design": "Предположительно пробный пятак с аверсом типа 5 копеек 1935 года без круговой надписи и реверсом оригинального типа 5 копеек 1933 года. В статье Фролова связь с испытанием новых штемпелей 1935 года обозначена как вероятная.",
-          "status": "provisional",
-          "specimens": [
-            {
-              "id": "vigilev-collection-1933-5k",
-              "marks": [],
-              "metal": "не установлен по опубликованному описанию",
-              "appearance": null,
-              "weight_g": null,
-              "diameter_mm": null,
-              "magnetic": null,
-              "edge": null,
-              "source": {
-                "title": "Е. Фролов, «Пробники 1933 года», журнал «Антиквариат», №24, январь–февраль 2005, с.131",
-                "url": "https://antiqueland.ru/articles/1267/"
-              },
-              "image": null,
-              "imageRights": "not_cleared",
-              "recordType": "published_collection",
-              "note": "Фролов указывает, что в коллекции С. М. Вигилева находился пробный пятак 1933 года; точные индивидуальные параметры и отдельная история владения этого экземпляра в статье не приведены. Статус provisional сохранён."
             }
           ]
         }
@@ -1406,46 +1406,6 @@
       ]
     },
     {
-      "id": "ussr-1937-20-kopeek",
-      "year": 1937,
-      "denomination": "20 копеек",
-      "title": "Пробные 20 копеек 1937 года в алюминии",
-      "status": "documented",
-      "note": "Пробный алюминиевый экземпляр с тиражными штемпелями 20 копеек 1937 года. Аукционных продаж с достоверной индивидуальной историей не найдено; запись основана на каталоге Федорина и независимом упоминании алюминиевого экземпляра в обзоре ANUMIS.",
-      "prototypes": [
-        {
-          "id": "fedorin-1937-20k-aluminium",
-          "catalogue": {
-            "name": "А. И. Федорин",
-            "number": "без номера",
-            "rarity": "R-5"
-          },
-          "design": "Пробные 20 копеек в алюминии. Аверс Ф-25, реверс Ф-26 — тиражные штемпели 1937 года. Гурт гладкий.",
-          "status": "documented",
-          "specimens": [
-            {
-              "id": "fedorin-catalogue-1937-20k-aluminium",
-              "marks": [],
-              "metal": "алюминий",
-              "appearance": null,
-              "weight_g": 1.73,
-              "diameter_mm": 21.8,
-              "magnetic": null,
-              "edge": "гладкий",
-              "source": {
-                "title": "А. И. Федорин, «Монеты страны Советов. 1921–1991», 2004; независимое подтверждение наличия алюминиевых 20 копеек 1937 года в обзоре ANUMIS",
-                "url": "https://ru.djvu.online/file/RFahY5p62w9Bs"
-              },
-              "image": null,
-              "imageRights": "not_cleared",
-              "recordType": "catalogue",
-              "note": "Каталог Федорина указывает алюминий, гладкий гурт, штемпели Ф-25/Ф-26; масса 1,73 г и диаметр 21,8 мм приводятся в сводных описаниях. ANUMIS отдельно подтверждает существование алюминиевого 20-копеечника 1937 года."
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "ussr-1937-5-kopeek",
       "year": 1937,
       "denomination": "5 копеек",
@@ -1480,6 +1440,46 @@
               "imageRights": "not_cleared",
               "recordType": "published_find",
               "note": "В 1993 году монета из алюминия с датой 1937 года была найдена в Москве. Параметры 0,45 г, 15 мм и штемпельные характеристики приведены в каталоге Федорина 2004 года."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ussr-1937-20-kopeek",
+      "year": 1937,
+      "denomination": "20 копеек",
+      "title": "Пробные 20 копеек 1937 года в алюминии",
+      "status": "documented",
+      "note": "Пробный алюминиевый экземпляр с тиражными штемпелями 20 копеек 1937 года. Аукционных продаж с достоверной индивидуальной историей не найдено; запись основана на каталоге Федорина и независимом упоминании алюминиевого экземпляра в обзоре ANUMIS.",
+      "prototypes": [
+        {
+          "id": "fedorin-1937-20k-aluminium",
+          "catalogue": {
+            "name": "А. И. Федорин",
+            "number": "без номера",
+            "rarity": "R-5"
+          },
+          "design": "Пробные 20 копеек в алюминии. Аверс Ф-25, реверс Ф-26 — тиражные штемпели 1937 года. Гурт гладкий.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "fedorin-catalogue-1937-20k-aluminium",
+              "marks": [],
+              "metal": "алюминий",
+              "appearance": null,
+              "weight_g": 1.73,
+              "diameter_mm": 21.8,
+              "magnetic": null,
+              "edge": "гладкий",
+              "source": {
+                "title": "А. И. Федорин, «Монеты страны Советов. 1921–1991», 2004; независимое подтверждение наличия алюминиевых 20 копеек 1937 года в обзоре ANUMIS",
+                "url": "https://ru.djvu.online/file/RFahY5p62w9Bs"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue",
+              "note": "Каталог Федорина указывает алюминий, гладкий гурт, штемпели Ф-25/Ф-26; масса 1,73 г и диаметр 21,8 мм приводятся в сводных описаниях. ANUMIS отдельно подтверждает существование алюминиевого 20-копеечника 1937 года."
             }
           ]
         }
@@ -1970,86 +1970,6 @@
       ]
     },
     {
-      "id": "ussr-1947-10-kopeek",
-      "year": 1947,
-      "denomination": "10 копеек",
-      "title": "Пробные 10 копеек 1947 года — 16 витков ленты",
-      "status": "documented",
-      "note": "Демонстрационный мельхиоровый экземпляр с 16 витками ленты и следами крепёжных дужек на лицевой стороне.",
-      "prototypes": [
-        {
-          "id": "uf-38-cupronickel-16-ribbons",
-          "catalogue": {
-            "name": "Ушаков—Федорин",
-            "number": "38",
-            "rarity": "R-5"
-          },
-          "design": "Аверс Ф-87, реверс Ф-88; герб СССР с 16 витками ленты. Мельхиор, диаметр 17,27 мм, гурт рубчатый. На лицевой стороне следы снятия крепёжных элементов.",
-          "status": "documented",
-          "specimens": [
-            {
-              "id": "auction-mm164-1947-10k-uf38",
-              "marks": [],
-              "metal": "мельхиор",
-              "appearance": null,
-              "weight_g": 1.73,
-              "diameter_mm": 17.27,
-              "magnetic": null,
-              "edge": "рубчатый",
-              "source": {
-                "title": "Аукцион «Монеты и Медали» №164, лот 473 — 10 копеек 1947 года, пробные, Ушаков—Федорин №38",
-                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=45&nominal=0&num=20&orderdirection=DESC&ordername=3&p=0&page=2&per=0"
-              },
-              "image": null,
-              "imageRights": "not_cleared",
-              "recordType": "auction",
-              "note": "Аукцион №164 указывает 1,73 г. В более раннем описании аукциона №106, лот 391, указана масса 1,44 г; без доказанной раздельной провенансной истории это расхождение не оформлено как второй экземпляр."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ussr-1947-15-kopeek",
-      "year": 1947,
-      "denomination": "15 копеек",
-      "title": "Пробные 15 копеек 1947 года — 16 витков ленты",
-      "status": "documented",
-      "note": "Демонстрационный мельхиоровый экземпляр с 16 витками ленты и следами снятия крепёжных дужек на лицевой стороне.",
-      "prototypes": [
-        {
-          "id": "uf-39-cupronickel-16-ribbons",
-          "catalogue": {
-            "name": "Ушаков—Федорин",
-            "number": "39",
-            "rarity": "R-5"
-          },
-          "design": "Аверс Ф-61, реверс Ф-62; герб СССР с 16 витками ленты. Мельхиор, диаметр 19,56 мм, гурт рубчатый. На лицевой стороне следы снятия крепёжных элементов.",
-          "status": "documented",
-          "specimens": [
-            {
-              "id": "auction-mm164-1947-15k-uf39",
-              "marks": [],
-              "metal": "мельхиор",
-              "appearance": null,
-              "weight_g": 2.65,
-              "diameter_mm": 19.56,
-              "magnetic": null,
-              "edge": "рубчатый",
-              "source": {
-                "title": "Аукцион «Монеты и Медали» №164, лот 472 — 15 копеек 1947 года, пробные, Ушаков—Федорин №39",
-                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=45&nominal=0&num=12&orderdirection=DESC&ordername=3&p=0&page=3&per=270"
-              },
-              "image": null,
-              "imageRights": "not_cleared",
-              "recordType": "auction",
-              "note": "Аукцион №164 указывает 2,65 г; справочные каталоги округляют до 2,7 г. На лицевой стороне следы снятия крепёжных дужек."
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "ussr-1947-2-kopeek",
       "year": 1947,
       "denomination": "2 копейки",
@@ -2084,46 +2004,6 @@
               "imageRights": "not_cleared",
               "recordType": "auction",
               "note": "Аукцион №164, лот 476: бронза, 2,03 г, следы крепёжных дужек. Специализированные каталоги уточняют материал как алюминиевую бронзу; диаметр 18 мм."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ussr-1947-20-kopeek",
-      "year": 1947,
-      "denomination": "20 копеек",
-      "title": "Пробные 20 копеек 1947 года — 16 витков ленты",
-      "status": "documented",
-      "note": "Демонстрационный мельхиоровый экземпляр с 16 витками ленты и следами снятия крепёжных дужек на лицевой стороне.",
-      "prototypes": [
-        {
-          "id": "uf-40-cupronickel-16-ribbons",
-          "catalogue": {
-            "name": "Ушаков—Федорин",
-            "number": "40",
-            "rarity": "R-5"
-          },
-          "design": "Аверс Ф-41, реверс Ф-42; герб СССР с 16 витками ленты. Мельхиор, диаметр 21,8 мм, гурт рубчатый. На лицевой стороне следы снятия крепёжных элементов.",
-          "status": "documented",
-          "specimens": [
-            {
-              "id": "auction-mm164-1947-20k-uf40",
-              "marks": [],
-              "metal": "мельхиор",
-              "appearance": null,
-              "weight_g": 3.29,
-              "diameter_mm": 21.8,
-              "magnetic": null,
-              "edge": "рубчатый",
-              "source": {
-                "title": "Аукцион «Монеты и Медали» №164, лот 471 — 20 копеек 1947 года, пробные, Ушаков—Федорин №40",
-                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=45&nominal=0&num=12&orderdirection=DESC&ordername=3&p=0&page=3&per=270"
-              },
-              "image": null,
-              "imageRights": "not_cleared",
-              "recordType": "auction",
-              "note": "Аукцион №164 указывает 3,29 г; справочные каталоги дают нормативные 3,6 г. На лицевой стороне следы снятия крепёжных дужек."
             }
           ]
         }
@@ -2234,6 +2114,126 @@
               "imageRights": "not_cleared",
               "recordType": "auction",
               "note": "Масса 4,81 г; следы снятия демонстрационных дужек на оборотной стороне. Ранее экземпляр проходил на аукционе «Монеты и Медали» №106, лот 392."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ussr-1947-10-kopeek",
+      "year": 1947,
+      "denomination": "10 копеек",
+      "title": "Пробные 10 копеек 1947 года — 16 витков ленты",
+      "status": "documented",
+      "note": "Демонстрационный мельхиоровый экземпляр с 16 витками ленты и следами крепёжных дужек на лицевой стороне.",
+      "prototypes": [
+        {
+          "id": "uf-38-cupronickel-16-ribbons",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "38",
+            "rarity": "R-5"
+          },
+          "design": "Аверс Ф-87, реверс Ф-88; герб СССР с 16 витками ленты. Мельхиор, диаметр 17,27 мм, гурт рубчатый. На лицевой стороне следы снятия крепёжных элементов.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-mm164-1947-10k-uf38",
+              "marks": [],
+              "metal": "мельхиор",
+              "appearance": null,
+              "weight_g": 1.73,
+              "diameter_mm": 17.27,
+              "magnetic": null,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Аукцион «Монеты и Медали» №164, лот 473 — 10 копеек 1947 года, пробные, Ушаков—Федорин №38",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=45&nominal=0&num=20&orderdirection=DESC&ordername=3&p=0&page=2&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аукцион №164 указывает 1,73 г. В более раннем описании аукциона №106, лот 391, указана масса 1,44 г; без доказанной раздельной провенансной истории это расхождение не оформлено как второй экземпляр."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ussr-1947-15-kopeek",
+      "year": 1947,
+      "denomination": "15 копеек",
+      "title": "Пробные 15 копеек 1947 года — 16 витков ленты",
+      "status": "documented",
+      "note": "Демонстрационный мельхиоровый экземпляр с 16 витками ленты и следами снятия крепёжных дужек на лицевой стороне.",
+      "prototypes": [
+        {
+          "id": "uf-39-cupronickel-16-ribbons",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "39",
+            "rarity": "R-5"
+          },
+          "design": "Аверс Ф-61, реверс Ф-62; герб СССР с 16 витками ленты. Мельхиор, диаметр 19,56 мм, гурт рубчатый. На лицевой стороне следы снятия крепёжных элементов.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-mm164-1947-15k-uf39",
+              "marks": [],
+              "metal": "мельхиор",
+              "appearance": null,
+              "weight_g": 2.65,
+              "diameter_mm": 19.56,
+              "magnetic": null,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Аукцион «Монеты и Медали» №164, лот 472 — 15 копеек 1947 года, пробные, Ушаков—Федорин №39",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=45&nominal=0&num=12&orderdirection=DESC&ordername=3&p=0&page=3&per=270"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аукцион №164 указывает 2,65 г; справочные каталоги округляют до 2,7 г. На лицевой стороне следы снятия крепёжных дужек."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ussr-1947-20-kopeek",
+      "year": 1947,
+      "denomination": "20 копеек",
+      "title": "Пробные 20 копеек 1947 года — 16 витков ленты",
+      "status": "documented",
+      "note": "Демонстрационный мельхиоровый экземпляр с 16 витками ленты и следами снятия крепёжных дужек на лицевой стороне.",
+      "prototypes": [
+        {
+          "id": "uf-40-cupronickel-16-ribbons",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "40",
+            "rarity": "R-5"
+          },
+          "design": "Аверс Ф-41, реверс Ф-42; герб СССР с 16 витками ленты. Мельхиор, диаметр 21,8 мм, гурт рубчатый. На лицевой стороне следы снятия крепёжных элементов.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-mm164-1947-20k-uf40",
+              "marks": [],
+              "metal": "мельхиор",
+              "appearance": null,
+              "weight_g": 3.29,
+              "diameter_mm": 21.8,
+              "magnetic": null,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Аукцион «Монеты и Медали» №164, лот 471 — 20 копеек 1947 года, пробные, Ушаков—Федорин №40",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=45&nominal=0&num=12&orderdirection=DESC&ordername=3&p=0&page=3&per=270"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аукцион №164 указывает 3,29 г; справочные каталоги дают нормативные 3,6 г. На лицевой стороне следы снятия крепёжных дужек."
             }
           ]
         }
@@ -2510,6 +2510,256 @@
       ]
     },
     {
+      "id": "sssr-1952-20-kopecks-trial",
+      "year": 1952,
+      "denomination": "20 копеек",
+      "title": "Пробные 20 копеек 1952 года",
+      "status": "documented",
+      "note": "Подтверждены технологические пробы в нескольких сплавах. Разные каталожные номера Ушакова—Федорина учитываются как отдельные варианты; расхождения масс и составов из аукционных описаний не превращаются в дополнительные прототипы.",
+      "prototypes": [
+        {
+          "id": "1952-20k-uf-518",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "518",
+            "rarity": "Р-2"
+          },
+          "design": "Технологическая проба 20 копеек 1952 года; каталожный вариант №518.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1952-20k-uf-518",
+              "marks": [],
+              "metal": "немагнитная нержавеющая сталь (железо-хромо-никелевый сплав с примесями меди, цинка, титана и марганца)",
+              "appearance": null,
+              "weight_g": 3.14,
+              "diameter_mm": null,
+              "magnetic": false,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №73, лот 490",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=45&nominal=137&num=20&orderdirection=DESC&ordername=2&p=0&page=37&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аукционное описание указывает Ушаков—Федорин №518 (Р-2); масса 3.14 г."
+            }
+          ]
+        },
+        {
+          "id": "1952-20k-uf-519",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "519",
+            "rarity": "Р-2"
+          },
+          "design": "Технологическая проба 20 копеек 1952 года; каталожный вариант №519.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1952-20k-uf-519",
+              "marks": [],
+              "metal": "латунь (медно-цинковый сплав с примесями марганца, железа и никеля)",
+              "appearance": null,
+              "weight_g": 3.49,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №85, лот 640",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=45&nominal=0&num=44&orderdirection=ASC&ordername=1&p=0&page=932&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аукционное описание указывает Ушаков—Федорин №519 (Р-2); масса 3.49 г."
+            }
+          ]
+        },
+        {
+          "id": "1952-20k-uf-521",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "521",
+            "rarity": "Р-2"
+          },
+          "design": "Технологическая проба 20 копеек 1952 года; каталожный вариант №521.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1952-20k-uf-521",
+              "marks": [],
+              "metal": "медно-цинковый сплав с примесями марганца и железа (латунь)",
+              "appearance": null,
+              "weight_g": 3.36,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион И-5, лот 881",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=45&nominal=0&num=20&orderdirection=DESC&ordername=2&p=0&page=299&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аукционное описание указывает Ушаков—Федорин №521 (Р-2); масса 3.36 г."
+            }
+          ]
+        },
+        {
+          "id": "1952-20k-uf-522",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "522",
+            "rarity": "Р-2"
+          },
+          "design": "Технологическая проба 20 копеек 1952 года; каталожный вариант №522.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1952-20k-uf-522",
+              "marks": [],
+              "metal": "алюминиево-магниевый сплав с примесями марганца и хрома",
+              "appearance": null,
+              "weight_g": 1.1,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №73, лот 488 (в составе лота из трёх монет)",
+                "url": "https://numismat.ru/au.shtml?au=73&descr=&lottype=0&material=0&nominal=0&num=50&orderdirection=DESC&ordername=&page=2&per="
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аукционное описание указывает Ушаков—Федорин №522 (Р-2); масса 1.1 г."
+            }
+          ]
+        },
+        {
+          "id": "1952-20k-uf-523",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "523",
+            "rarity": "Р-2"
+          },
+          "design": "Технологическая проба 20 копеек 1952 года; каталожный вариант №523.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1952-20k-uf-523",
+              "marks": [],
+              "metal": "латунь (медно-цинковый сплав с примесями марганца и алюминия)",
+              "appearance": null,
+              "weight_g": 3.48,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №73, лот 489 (в составе лота из трёх монет)",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=45&nominal=0&num=44&orderdirection=ASC&ordername=3&p=0&page=688&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аукционное описание указывает Ушаков—Федорин №523 (Р-2); масса 3.48 г."
+            }
+          ]
+        },
+        {
+          "id": "1952-20k-uf-524",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "524",
+            "rarity": "Р-2"
+          },
+          "design": "Технологическая проба 20 копеек 1952 года; каталожный вариант №524.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1952-20k-uf-524",
+              "marks": [],
+              "metal": "алюминиевый сплав с примесями меди, магния и марганца",
+              "appearance": null,
+              "weight_g": 1.1,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №91, лот 647",
+                "url": "https://numismat.ru/au.shtml?au=91&descr=&lottype=0&material=0&nominal=0&num=10&orderdirection=ASC&ordername=0&page=65&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аукционное описание: алюминий, 1,10 г; Ушаков—Федорин №524 (Р-2). Другие описания того же каталожного номера указывают близкие массы и уточняют легирующие добавки; это не отдельные прототипы."
+            }
+          ]
+        },
+        {
+          "id": "1952-20k-uf-525",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "525",
+            "rarity": "Р-2"
+          },
+          "design": "Технологическая проба 20 копеек 1952 года; каталожный вариант №525.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1952-20k-uf-525",
+              "marks": [],
+              "metal": "алюминиево-марганцевый сплав",
+              "appearance": null,
+              "weight_g": 1.11,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №73, лот 488 (в составе лота из трёх монет)",
+                "url": "https://numismat.ru/au.shtml?au=73&descr=&lottype=0&material=0&nominal=0&num=50&orderdirection=DESC&ordername=&page=2&per="
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аукционное описание указывает Ушаков—Федорин №525 (Р-2); масса 1.11 г."
+            }
+          ]
+        },
+        {
+          "id": "1952-20k-uf-526",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "526",
+            "rarity": "Р-2"
+          },
+          "design": "Технологическая проба 20 копеек 1952 года; каталожный вариант №526.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1952-20k-uf-526",
+              "marks": [],
+              "metal": "магниевый сплав с примесью марганца",
+              "appearance": null,
+              "weight_g": 0.71,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №85, лот 641",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=45&nominal=0&num=20&orderdirection=DESC&ordername=2&p=0&page=303&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аукционное описание указывает Ушаков—Федорин №526 (Р-2); масса 0.71 г."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "sssr-1953-1-kopeyka",
       "year": 1953,
       "denomination": "1 копейка",
@@ -2541,6 +2791,115 @@
               },
               "image": null,
               "imageRights": "not_cleared"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1953-2-kopeyki",
+      "year": 1953,
+      "denomination": "2 копейки",
+      "title": "Пробные 2 копейки 1953 года",
+      "status": "documented",
+      "prototypes": [
+        {
+          "id": "uf-65",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "65",
+            "rarity": "Р4"
+          },
+          "design": "Надпись «СССР» под гербом; под номиналом скрещенные серп и молот.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "sovmint-1953-2k-65",
+              "marks": [],
+              "metal": "медно-цинково-никелевый сплав",
+              "appearance": "серо-стальной",
+              "weight_g": 2.06,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "SovMint — пробные 2 копейки 1953 года",
+                "url": "https://sovmint.ru/katalog/2-kopejki/2-kopejki-1953-probnye/"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1953-3-kopeyki",
+      "year": 1953,
+      "denomination": "3 копейки",
+      "title": "Пробные 3 копейки 1953 года",
+      "status": "documented",
+      "prototypes": [
+        {
+          "id": "uf-64",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "64",
+            "rarity": "Р3"
+          },
+          "design": "Круговая надпись вокруг герба; под номиналом скрещенные серп и молот.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "sovmint-1953-3k-64",
+              "marks": [],
+              "metal": "железо-хромо-никелевый сплав",
+              "appearance": "серо-стальной",
+              "weight_g": 2.66,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "SovMint — пробные 3 копейки 1953 года",
+                "url": "https://sovmint.ru/katalog/3-kopejki/3-kopejki-1953-probnye/"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1953-5-kopeek",
+      "year": 1953,
+      "denomination": "5 копеек",
+      "title": "Пробные 5 копеек 1953 года",
+      "status": "provisional",
+      "note": "Неполное описание: не установлены рисунок сторон и каталожная атрибуция.",
+      "prototypes": [
+        {
+          "id": "unattributed-5k-1953",
+          "catalogue": null,
+          "design": null,
+          "status": "provisional",
+          "specimens": [
+            {
+              "id": "sovmint-1953-5k-unattributed",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": 5.34,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "SovMint — пробные 5 копеек 1953 года",
+                "url": "https://sovmint.ru/katalog/5-kopeek/5-kopeek-1953-probnye/"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "На странице не указаны рисунок сторон и номер Ушакова—Федорина. В аукционном архиве упоминаются №78, №79 и обозначение №78а без надёжной привязки к этому описанию."
             }
           ]
         }
@@ -2649,43 +3008,6 @@
       ]
     },
     {
-      "id": "sssr-1953-2-kopeyki",
-      "year": 1953,
-      "denomination": "2 копейки",
-      "title": "Пробные 2 копейки 1953 года",
-      "status": "documented",
-      "prototypes": [
-        {
-          "id": "uf-65",
-          "catalogue": {
-            "name": "Ушаков—Федорин",
-            "number": "65",
-            "rarity": "Р4"
-          },
-          "design": "Надпись «СССР» под гербом; под номиналом скрещенные серп и молот.",
-          "status": "documented",
-          "specimens": [
-            {
-              "id": "sovmint-1953-2k-65",
-              "marks": [],
-              "metal": "медно-цинково-никелевый сплав",
-              "appearance": "серо-стальной",
-              "weight_g": 2.06,
-              "diameter_mm": null,
-              "magnetic": null,
-              "edge": null,
-              "source": {
-                "title": "SovMint — пробные 2 копейки 1953 года",
-                "url": "https://sovmint.ru/katalog/2-kopejki/2-kopejki-1953-probnye/"
-              },
-              "image": null,
-              "imageRights": "not_cleared"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "sssr-1953-20-kopeek",
       "year": 1953,
       "denomination": "20 копеек",
@@ -2773,78 +3095,6 @@
               },
               "image": null,
               "imageRights": "not_cleared"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sssr-1953-3-kopeyki",
-      "year": 1953,
-      "denomination": "3 копейки",
-      "title": "Пробные 3 копейки 1953 года",
-      "status": "documented",
-      "prototypes": [
-        {
-          "id": "uf-64",
-          "catalogue": {
-            "name": "Ушаков—Федорин",
-            "number": "64",
-            "rarity": "Р3"
-          },
-          "design": "Круговая надпись вокруг герба; под номиналом скрещенные серп и молот.",
-          "status": "documented",
-          "specimens": [
-            {
-              "id": "sovmint-1953-3k-64",
-              "marks": [],
-              "metal": "железо-хромо-никелевый сплав",
-              "appearance": "серо-стальной",
-              "weight_g": 2.66,
-              "diameter_mm": null,
-              "magnetic": null,
-              "edge": null,
-              "source": {
-                "title": "SovMint — пробные 3 копейки 1953 года",
-                "url": "https://sovmint.ru/katalog/3-kopejki/3-kopejki-1953-probnye/"
-              },
-              "image": null,
-              "imageRights": "not_cleared"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sssr-1953-5-kopeek",
-      "year": 1953,
-      "denomination": "5 копеек",
-      "title": "Пробные 5 копеек 1953 года",
-      "status": "provisional",
-      "note": "Неполное описание: не установлены рисунок сторон и каталожная атрибуция.",
-      "prototypes": [
-        {
-          "id": "unattributed-5k-1953",
-          "catalogue": null,
-          "design": null,
-          "status": "provisional",
-          "specimens": [
-            {
-              "id": "sovmint-1953-5k-unattributed",
-              "marks": [],
-              "metal": "медно-никелевый сплав",
-              "appearance": null,
-              "weight_g": 5.34,
-              "diameter_mm": null,
-              "magnetic": null,
-              "edge": null,
-              "source": {
-                "title": "SovMint — пробные 5 копеек 1953 года",
-                "url": "https://sovmint.ru/katalog/5-kopeek/5-kopeek-1953-probnye/"
-              },
-              "image": null,
-              "imageRights": "not_cleared",
-              "note": "На странице не указаны рисунок сторон и номер Ушакова—Федорина. В аукционном архиве упоминаются №78, №79 и обозначение №78а без надёжной привязки к этому описанию."
             }
           ]
         }
@@ -3005,6 +3255,102 @@
               "image": null,
               "imageRights": "not_cleared",
               "note": "Источник приводит массу 7,90 г. Не установлено, относится ли расхождение к разным физическим экземплярам или к ошибке описания."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1956-2-rublya",
+      "year": 1956,
+      "denomination": "2 рубля",
+      "title": "Пробные 2 рубля 1956 года",
+      "status": "documented",
+      "prototypes": [
+        {
+          "id": "uf-339",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "339"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "sovmint-1956-2r-A6",
+              "marks": [
+                "A6"
+              ],
+              "metal": "алюминий",
+              "appearance": null,
+              "weight_g": 3.31,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "SovMint — пробные 2 рубля 1956 года, A6",
+                "url": "https://sovmint.ru/katalog/2-rublya/2-rublya-1956-probnye/"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-348",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "348"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "sovmint-1956-2r-A17",
+              "marks": [
+                "A17"
+              ],
+              "metal": "медно-цинковый сплав",
+              "appearance": null,
+              "weight_g": 10.17,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "SovMint — пробные 2 рубля 1956 года, A17",
+                "url": "https://sovmint.ru/katalog/2-rublya/2-rublya-1956-probnye/"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-355",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "355"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "sovmint-1956-2r-A30",
+              "marks": [
+                "A30"
+              ],
+              "metal": "железо, плакированное медно-никелевым сплавом",
+              "appearance": "красный",
+              "weight_g": 9.2,
+              "diameter_mm": null,
+              "magnetic": true,
+              "edge": null,
+              "source": {
+                "title": "SovMint — пробные 2 рубля 1956 года, A30",
+                "url": "https://sovmint.ru/katalog/2-rublya/2-rublya-1956-probnye/"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
             }
           ]
         }
@@ -3445,102 +3791,6 @@
               "source": {
                 "title": "SovMint — пробные 15 копеек 1956 года, A15",
                 "url": "https://sovmint.ru/katalog/15-kopeek/15-kopeek-1956-probnye/"
-              },
-              "image": null,
-              "imageRights": "not_cleared"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sssr-1956-2-rublya",
-      "year": 1956,
-      "denomination": "2 рубля",
-      "title": "Пробные 2 рубля 1956 года",
-      "status": "documented",
-      "prototypes": [
-        {
-          "id": "uf-339",
-          "catalogue": {
-            "name": "Ушаков—Федорин",
-            "number": "339"
-          },
-          "design": null,
-          "status": "documented",
-          "specimens": [
-            {
-              "id": "sovmint-1956-2r-A6",
-              "marks": [
-                "A6"
-              ],
-              "metal": "алюминий",
-              "appearance": null,
-              "weight_g": 3.31,
-              "diameter_mm": null,
-              "magnetic": null,
-              "edge": null,
-              "source": {
-                "title": "SovMint — пробные 2 рубля 1956 года, A6",
-                "url": "https://sovmint.ru/katalog/2-rublya/2-rublya-1956-probnye/"
-              },
-              "image": null,
-              "imageRights": "not_cleared"
-            }
-          ]
-        },
-        {
-          "id": "uf-348",
-          "catalogue": {
-            "name": "Ушаков—Федорин",
-            "number": "348"
-          },
-          "design": null,
-          "status": "documented",
-          "specimens": [
-            {
-              "id": "sovmint-1956-2r-A17",
-              "marks": [
-                "A17"
-              ],
-              "metal": "медно-цинковый сплав",
-              "appearance": null,
-              "weight_g": 10.17,
-              "diameter_mm": null,
-              "magnetic": null,
-              "edge": null,
-              "source": {
-                "title": "SovMint — пробные 2 рубля 1956 года, A17",
-                "url": "https://sovmint.ru/katalog/2-rublya/2-rublya-1956-probnye/"
-              },
-              "image": null,
-              "imageRights": "not_cleared"
-            }
-          ]
-        },
-        {
-          "id": "uf-355",
-          "catalogue": {
-            "name": "Ушаков—Федорин",
-            "number": "355"
-          },
-          "design": null,
-          "status": "documented",
-          "specimens": [
-            {
-              "id": "sovmint-1956-2r-A30",
-              "marks": [
-                "A30"
-              ],
-              "metal": "железо, плакированное медно-никелевым сплавом",
-              "appearance": "красный",
-              "weight_g": 9.2,
-              "diameter_mm": null,
-              "magnetic": true,
-              "edge": null,
-              "source": {
-                "title": "SovMint — пробные 2 рубля 1956 года, A30",
-                "url": "https://sovmint.ru/katalog/2-rublya/2-rublya-1956-probnye/"
               },
               "image": null,
               "imageRights": "not_cleared"
@@ -4495,6 +4745,84 @@
       ]
     },
     {
+      "id": "sssr-1961-2-kopeek",
+      "year": 1961,
+      "denomination": "2 копейки",
+      "title": "Пробные 2 копейки 1961 года",
+      "status": "documented",
+      "prototypes": [
+        {
+          "id": "f-137",
+          "catalogue": {
+            "name": "Федорин",
+            "number": "Ф-137",
+            "rarity": null
+          },
+          "design": "Реверс с цифрами даты иного размера; аверс — тиражный штемпель 1.11 Ф-90.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "fedorin-1961-2k-f137",
+              "marks": [],
+              "metal": null,
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "А. И. Федорин — «Монеты страны Советов. 1921–1991», приложение «Пробные монеты»",
+                "url": "https://ru.djvu.online/file/RFahY5p62w9Bs"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожное описание, с. 345. Металл, диаметр, масса и гуртовка соответствуют стандартным тиражным монетам; отдельные измерения не приведены."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1961-3-kopeek",
+      "year": 1961,
+      "denomination": "3 копейки",
+      "title": "Пробные 3 копейки 1961 года",
+      "status": "documented",
+      "prototypes": [
+        {
+          "id": "f-124",
+          "catalogue": {
+            "name": "Федорин",
+            "number": "Ф-124",
+            "rarity": null
+          },
+          "design": "Реверс с цифрами даты иного размера; аверс — тиражный штемпель 1 Ф-91.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "fedorin-1961-3k-f124",
+              "marks": [],
+              "metal": null,
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "А. И. Федорин — «Монеты страны Советов. 1921–1991», приложение «Пробные монеты»",
+                "url": "https://ru.djvu.online/file/RFahY5p62w9Bs"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожное описание, с. 342. Металл, диаметр, масса и гуртовка соответствуют стандартным тиражным монетам; отдельные измерения не приведены."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "sssr-1961-10-kopeek",
       "year": 1961,
       "denomination": "10 копеек",
@@ -4635,45 +4963,6 @@
       ]
     },
     {
-      "id": "sssr-1961-2-kopeek",
-      "year": 1961,
-      "denomination": "2 копейки",
-      "title": "Пробные 2 копейки 1961 года",
-      "status": "documented",
-      "prototypes": [
-        {
-          "id": "f-137",
-          "catalogue": {
-            "name": "Федорин",
-            "number": "Ф-137",
-            "rarity": null
-          },
-          "design": "Реверс с цифрами даты иного размера; аверс — тиражный штемпель 1.11 Ф-90.",
-          "status": "documented",
-          "specimens": [
-            {
-              "id": "fedorin-1961-2k-f137",
-              "marks": [],
-              "metal": null,
-              "appearance": null,
-              "weight_g": null,
-              "diameter_mm": null,
-              "magnetic": null,
-              "edge": null,
-              "source": {
-                "title": "А. И. Федорин — «Монеты страны Советов. 1921–1991», приложение «Пробные монеты»",
-                "url": "https://ru.djvu.online/file/RFahY5p62w9Bs"
-              },
-              "image": null,
-              "imageRights": "not_cleared",
-              "recordType": "catalogue_reference",
-              "note": "Каталожное описание, с. 345. Металл, диаметр, масса и гуртовка соответствуют стандартным тиражным монетам; отдельные измерения не приведены."
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "sssr-1961-20-kopeek",
       "year": 1961,
       "denomination": "20 копеек",
@@ -4738,45 +5027,6 @@
               "imageRights": "not_cleared",
               "recordType": "catalogue_reference",
               "note": "Каталожное описание, с. 329. Пробные экземпляры отмечены в медно-никелевом сплаве и латуни; источник не распределяет эти металлы по отдельным вариантам."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sssr-1961-3-kopeek",
-      "year": 1961,
-      "denomination": "3 копейки",
-      "title": "Пробные 3 копейки 1961 года",
-      "status": "documented",
-      "prototypes": [
-        {
-          "id": "f-124",
-          "catalogue": {
-            "name": "Федорин",
-            "number": "Ф-124",
-            "rarity": null
-          },
-          "design": "Реверс с цифрами даты иного размера; аверс — тиражный штемпель 1 Ф-91.",
-          "status": "documented",
-          "specimens": [
-            {
-              "id": "fedorin-1961-3k-f124",
-              "marks": [],
-              "metal": null,
-              "appearance": null,
-              "weight_g": null,
-              "diameter_mm": null,
-              "magnetic": null,
-              "edge": null,
-              "source": {
-                "title": "А. И. Федорин — «Монеты страны Советов. 1921–1991», приложение «Пробные монеты»",
-                "url": "https://ru.djvu.online/file/RFahY5p62w9Bs"
-              },
-              "image": null,
-              "imageRights": "not_cleared",
-              "recordType": "catalogue_reference",
-              "note": "Каталожное описание, с. 342. Металл, диаметр, масса и гуртовка соответствуют стандартным тиражным монетам; отдельные измерения не приведены."
             }
           ]
         }
@@ -5825,42 +6075,6 @@
       ]
     },
     {
-      "id": "sssr-1970-100-rubles-lenin-gold-trial",
-      "year": 1970,
-      "denomination": "100 рублей",
-      "title": "Пробная золотая 100 рублей 1970 года «100 лет со дня рождения В. И. Ленина»",
-      "status": "documented",
-      "note": "Пробный памятный выпуск из золотой серии к 100-летию В. И. Ленина. По данным Гознака, комплект номиналов 10, 25, 50 и 100 рублей был отчеканен в 1969 году, но не утверждён к массовому выпуску; на монетах указан 1970 год.",
-      "prototypes": [
-        {
-          "id": "gznak-1969-100-rubles",
-          "catalogue": null,
-          "design": "Золотая пробная памятная монета номиналом 100 рублей из серии к 100-летию В. И. Ленина; дата на монете — 1970.",
-          "status": "documented",
-          "specimens": [
-            {
-              "id": "ref-100r-1970-gold-trial",
-              "marks": [],
-              "metal": "золото 900-й пробы",
-              "appearance": null,
-              "weight_g": 103.19,
-              "diameter_mm": 50,
-              "magnetic": null,
-              "edge": "рифлёный гурт",
-              "source": {
-                "title": "Гознак — коллекция, пробная золотая монета 100 рублей 1970 года",
-                "url": "https://museum.goznak.ru/about/collection/"
-              },
-              "image": null,
-              "imageRights": "not_cleared",
-              "recordType": "catalogue_reference",
-              "note": "Каталожная фиксация музейного комплекта. Не описание аукционной продажи отдельного экземпляра."
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "sssr-1970-25-rubles-lenin-gold-trial",
       "year": 1970,
       "denomination": "25 рублей",
@@ -5952,6 +6166,42 @@
               "source": {
                 "title": "SovMint — пробные золотые монеты 1970 года, 50 рублей",
                 "url": "https://sovmint.ru/probnye-monety-1970-goda-k-stoletiyu-so-dnya-rozhdeniya-v-i-lenina/"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная фиксация музейного комплекта. Не описание аукционной продажи отдельного экземпляра."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1970-100-rubles-lenin-gold-trial",
+      "year": 1970,
+      "denomination": "100 рублей",
+      "title": "Пробная золотая 100 рублей 1970 года «100 лет со дня рождения В. И. Ленина»",
+      "status": "documented",
+      "note": "Пробный памятный выпуск из золотой серии к 100-летию В. И. Ленина. По данным Гознака, комплект номиналов 10, 25, 50 и 100 рублей был отчеканен в 1969 году, но не утверждён к массовому выпуску; на монетах указан 1970 год.",
+      "prototypes": [
+        {
+          "id": "gznak-1969-100-rubles",
+          "catalogue": null,
+          "design": "Золотая пробная памятная монета номиналом 100 рублей из серии к 100-летию В. И. Ленина; дата на монете — 1970.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-100r-1970-gold-trial",
+              "marks": [],
+              "metal": "золото 900-й пробы",
+              "appearance": null,
+              "weight_g": 103.19,
+              "diameter_mm": 50,
+              "magnetic": null,
+              "edge": "рифлёный гурт",
+              "source": {
+                "title": "Гознак — коллекция, пробная золотая монета 100 рублей 1970 года",
+                "url": "https://museum.goznak.ru/about/collection/"
               },
               "image": null,
               "imageRights": "not_cleared",
@@ -6107,45 +6357,6 @@
       ]
     },
     {
-      "id": "sssr-1979-20-kopecks-smooth-edge",
-      "year": 1979,
-      "denomination": "20 копеек",
-      "title": "Пробные 20 копеек 1979 года с гладким гуртом",
-      "status": "documented",
-      "note": "Технологическая проба: стандартная монетная заготовка отчеканена в специальном гладком кольце. Не путать с браком чеканки вне гуртильного кольца. Ушаков—Федорин №536 (Р-4).",
-      "prototypes": [
-        {
-          "id": "uf-536",
-          "catalogue": {
-            "name": "Ушаков—Федорин",
-            "number": "536",
-            "rarity": "Р4"
-          },
-          "design": "Аверс: штемпель 1.2, вторые колосья без остей, герб СССР с 15 витками ленты; реверс: штемпель Ф-96. Технологическая проба с гладким гуртом.",
-          "status": "documented",
-          "specimens": [
-            {
-              "id": "auction-rarecoins4-lot642-uf536",
-              "marks": [],
-              "metal": "медно-никелевый сплав белого цвета",
-              "appearance": null,
-              "weight_g": 3.27,
-              "diameter_mm": null,
-              "magnetic": null,
-              "edge": "гладкий",
-              "source": {
-                "title": "Аукционный дом «Редкие монеты», аукцион №4, лот 642 — 20 копеек 1979, УФ №536",
-                "url": "https://rarecoins.ru/aukciony/aukcion-n4.html?list_page=22"
-              },
-              "image": null,
-              "imageRights": "not_cleared",
-              "note": "Конкретный аукционный экземпляр MS65; масса 3,27 г. В справочном описании Raritetus приводится 3,2 г и диаметр 22,2 мм."
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "sssr-1979-3-kopecks-smooth-edge",
       "year": 1979,
       "denomination": "3 копейки",
@@ -6215,6 +6426,45 @@
       ]
     },
     {
+      "id": "sssr-1979-20-kopecks-smooth-edge",
+      "year": 1979,
+      "denomination": "20 копеек",
+      "title": "Пробные 20 копеек 1979 года с гладким гуртом",
+      "status": "documented",
+      "note": "Технологическая проба: стандартная монетная заготовка отчеканена в специальном гладком кольце. Не путать с браком чеканки вне гуртильного кольца. Ушаков—Федорин №536 (Р-4).",
+      "prototypes": [
+        {
+          "id": "uf-536",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "536",
+            "rarity": "Р4"
+          },
+          "design": "Аверс: штемпель 1.2, вторые колосья без остей, герб СССР с 15 витками ленты; реверс: штемпель Ф-96. Технологическая проба с гладким гуртом.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-rarecoins4-lot642-uf536",
+              "marks": [],
+              "metal": "медно-никелевый сплав белого цвета",
+              "appearance": null,
+              "weight_g": 3.27,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "гладкий",
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №4, лот 642 — 20 копеек 1979, УФ №536",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n4.html?list_page=22"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "Конкретный аукционный экземпляр MS65; масса 3,27 г. В справочном описании Raritetus приводится 3,2 г и диаметр 22,2 мм."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "sssr-1980-1-ruble-olympics-trial",
       "year": 1980,
       "denomination": "1 рубль",
@@ -6271,6 +6521,45 @@
               "imageRights": "not_cleared",
               "recordType": "catalogue_reference",
               "note": "Каталожная фиксация по описанию и фотографиям экземпляров из экспозиции музея Гознака."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1980-3-kopecks-smooth-edge",
+      "year": 1980,
+      "denomination": "3 копейки",
+      "title": "Пробные 3 копейки 1980 года с гладким гуртом",
+      "status": "documented",
+      "note": "Технологическая проба — чеканка стандартной заготовки в специальном гладком кольце. Ушаков—Федорин №538 (Р-4). Не путать с браком чеканки вне гуртильного кольца.",
+      "prototypes": [
+        {
+          "id": "uf-538",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "538",
+            "rarity": "Р4"
+          },
+          "design": "Аверс: штемпель 3.2; реверс: штемпель Ф-116. Медно-цинковый сплав, гладкий гурт.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-rarecoins4-lot644-uf538",
+              "marks": [],
+              "metal": "медно-цинковый сплав",
+              "appearance": null,
+              "weight_g": 2.82,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "гладкий",
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №4, лот 644 — 3 копейки 1980, УФ №538",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n4.html?list_page=22"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "Конкретный аукционный экземпляр MS64; масса 2,82 г."
             }
           ]
         }
@@ -6361,45 +6650,6 @@
               "imageRights": "not_cleared",
               "recordType": "catalogue_reference",
               "note": "Каталожная фиксация единственного известного экземпляра из коллекции спецфонда Гознака."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sssr-1980-3-kopecks-smooth-edge",
-      "year": 1980,
-      "denomination": "3 копейки",
-      "title": "Пробные 3 копейки 1980 года с гладким гуртом",
-      "status": "documented",
-      "note": "Технологическая проба — чеканка стандартной заготовки в специальном гладком кольце. Ушаков—Федорин №538 (Р-4). Не путать с браком чеканки вне гуртильного кольца.",
-      "prototypes": [
-        {
-          "id": "uf-538",
-          "catalogue": {
-            "name": "Ушаков—Федорин",
-            "number": "538",
-            "rarity": "Р4"
-          },
-          "design": "Аверс: штемпель 3.2; реверс: штемпель Ф-116. Медно-цинковый сплав, гладкий гурт.",
-          "status": "documented",
-          "specimens": [
-            {
-              "id": "auction-rarecoins4-lot644-uf538",
-              "marks": [],
-              "metal": "медно-цинковый сплав",
-              "appearance": null,
-              "weight_g": 2.82,
-              "diameter_mm": null,
-              "magnetic": null,
-              "edge": "гладкий",
-              "source": {
-                "title": "Аукционный дом «Редкие монеты», аукцион №4, лот 644 — 3 копейки 1980, УФ №538",
-                "url": "https://rarecoins.ru/aukciony/aukcion-n4.html?list_page=22"
-              },
-              "image": null,
-              "imageRights": "not_cleared",
-              "note": "Конкретный аукционный экземпляр MS64; масса 2,82 г."
             }
           ]
         }
@@ -6935,6 +7185,60 @@
       ]
     },
     {
+      "id": "sssr-1990-5-kopecks-bimetal-trial",
+      "year": 1990,
+      "denomination": "5 копеек",
+      "title": "Пробные 5 копеек 1990 года на биметаллической заготовке",
+      "status": "documented",
+      "note": "Экспериментальный чекан на составной биметаллической заготовке: наружное кольцо из медно-цинкового сплава, центральная вставка из медно-никелевого сплава. Гурт рубчатый. Это опытный образец, а не обычный пятак и не регулярная разновидность. Источники расходятся в количестве известных экземпляров: Russian-Money указывает один, Numismatics-ks — два; аукцион «Монеты и Медали» подтверждает конкретный экземпляр массой 4,77 г.",
+      "prototypes": [
+        {
+          "id": "bimetal-100r-planchet",
+          "catalogue": null,
+          "design": "Обычный рисунок 5 копеек 1990 года на составной биметаллической заготовке: наружное кольцо из медно-цинкового сплава, центральная вставка диаметром 17 мм из медно-никелевого сплава.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-5k-1990-bimetal",
+              "marks": [],
+              "metal": "биметалл: латунное кольцо и медно-никелевая вставка",
+              "appearance": null,
+              "weight_g": 4.78,
+              "diameter_mm": null,
+              "magnetic": false,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Moneta-Russia — 5 копеек 1990 года, пробный биметаллический выпуск",
+                "url": "https://moneta-russia.ru/soyuz/top/5-kopeek-1990-goda-tsena.php"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная масса 4,78 г; центральная вставка 17 мм. Russian-Money указывает один известный экземпляр; Numismatics-ks сообщает о двух экземплярах и диапазоне массы 4,71–4,77 г."
+            },
+            {
+              "id": "auction-mm118-lot473-5k-1990-bimetal",
+              "marks": [],
+              "metal": "биметалл: латунное кольцо и медно-никелевая вставка",
+              "appearance": null,
+              "weight_g": 4.77,
+              "diameter_mm": null,
+              "magnetic": false,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Аукцион «Монеты и Медали» №118, лот 473 — пробные 5 копеек 1990 года",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=0&material=0&nominal=129&num=20&orderdirection=DESC&ordername=2&p=0&page=1&per=270"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Конкретный аукционный экземпляр ЛМД, масса 4,77 г. В описании указано, что это опытный экспериментальный образец; гурт рубчатый."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "sssr-1990-15-kopecks-double-sided-imprints",
       "year": 1990,
       "denomination": "15 копеек",
@@ -7007,60 +7311,6 @@
       ]
     },
     {
-      "id": "sssr-1990-5-kopecks-bimetal-trial",
-      "year": 1990,
-      "denomination": "5 копеек",
-      "title": "Пробные 5 копеек 1990 года на биметаллической заготовке",
-      "status": "documented",
-      "note": "Экспериментальный чекан на составной биметаллической заготовке: наружное кольцо из медно-цинкового сплава, центральная вставка из медно-никелевого сплава. Гурт рубчатый. Это опытный образец, а не обычный пятак и не регулярная разновидность. Источники расходятся в количестве известных экземпляров: Russian-Money указывает один, Numismatics-ks — два; аукцион «Монеты и Медали» подтверждает конкретный экземпляр массой 4,77 г.",
-      "prototypes": [
-        {
-          "id": "bimetal-100r-planchet",
-          "catalogue": null,
-          "design": "Обычный рисунок 5 копеек 1990 года на составной биметаллической заготовке: наружное кольцо из медно-цинкового сплава, центральная вставка диаметром 17 мм из медно-никелевого сплава.",
-          "status": "documented",
-          "specimens": [
-            {
-              "id": "ref-5k-1990-bimetal",
-              "marks": [],
-              "metal": "биметалл: латунное кольцо и медно-никелевая вставка",
-              "appearance": null,
-              "weight_g": 4.78,
-              "diameter_mm": null,
-              "magnetic": false,
-              "edge": "рубчатый",
-              "source": {
-                "title": "Moneta-Russia — 5 копеек 1990 года, пробный биметаллический выпуск",
-                "url": "https://moneta-russia.ru/soyuz/top/5-kopeek-1990-goda-tsena.php"
-              },
-              "image": null,
-              "imageRights": "not_cleared",
-              "recordType": "catalogue_reference",
-              "note": "Каталожная масса 4,78 г; центральная вставка 17 мм. Russian-Money указывает один известный экземпляр; Numismatics-ks сообщает о двух экземплярах и диапазоне массы 4,71–4,77 г."
-            },
-            {
-              "id": "auction-mm118-lot473-5k-1990-bimetal",
-              "marks": [],
-              "metal": "биметалл: латунное кольцо и медно-никелевая вставка",
-              "appearance": null,
-              "weight_g": 4.77,
-              "diameter_mm": null,
-              "magnetic": false,
-              "edge": "рубчатый",
-              "source": {
-                "title": "Аукцион «Монеты и Медали» №118, лот 473 — пробные 5 копеек 1990 года",
-                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=0&material=0&nominal=129&num=20&orderdirection=DESC&ordername=2&p=0&page=1&per=270"
-              },
-              "image": null,
-              "imageRights": "not_cleared",
-              "recordType": "auction",
-              "note": "Конкретный аукционный экземпляр ЛМД, масса 4,77 г. В описании указано, что это опытный экспериментальный образец; гурт рубчатый."
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "sssr-1991-1-kopeck-magnetic-mmd",
       "year": 1991,
       "denomination": "1 копейка",
@@ -7113,42 +7363,6 @@
               "imageRights": "not_cleared",
               "recordType": "auction",
               "note": "Конкретный аукционный экземпляр; Ушаков—Федорин №546 (Р-1), масса 1,33 г. Аукцион прямо указывает железо с медно-цинковой плакировкой."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sssr-1991-20-kopecks-copper-trial-candidate",
-      "year": 1991,
-      "denomination": "20 копеек",
-      "title": "Предположительно пробные 20 копеек 1991 года на медной заготовке",
-      "status": "provisional",
-      "note": "Один известный аукционный экземпляр ЛМД из меди, 2,6 г, диаметр 22,2 мм. Gdenashel относит его к пробным; другие публикации называют его предположительным пробным оттиском. До появления более полной атрибуции сохраняется предварительный статус.",
-      "prototypes": [
-        {
-          "id": "copper-planchet-imprint",
-          "catalogue": null,
-          "design": "Рисунок 20 копеек 1991 года на медной заготовке; ЛМД.",
-          "status": "provisional",
-          "specimens": [
-            {
-              "id": "auction-mm82-lot580-20k-1991-copper",
-              "marks": [],
-              "metal": "медь",
-              "appearance": null,
-              "weight_g": 2.6,
-              "diameter_mm": 22.2,
-              "magnetic": false,
-              "edge": "рубчатый",
-              "source": {
-                "title": "Аукцион «Монеты и Медали» №82, лот 580 — 20 копеек 1991 года, технологический/пробный оттиск в меди",
-                "url": "https://gdenashel.ru/sale/8e5cbf71-3e6a-42d9-942e-4072cee3ffb0"
-              },
-              "image": null,
-              "imageRights": "not_cleared",
-              "recordType": "auction",
-              "note": "Конкретный аукционный экземпляр: медь, 2,60 г, диаметр 22,2 мм, гурт рубчатый, ЛМД. Аукцион формулирует атрибуцию осторожно: «технологический (?) (пробный?) оттиск»; поэтому статус остаётся provisional."
             }
           ]
         }
@@ -7243,6 +7457,42 @@
       ]
     },
     {
+      "id": "sssr-1991-20-kopecks-copper-trial-candidate",
+      "year": 1991,
+      "denomination": "20 копеек",
+      "title": "Предположительно пробные 20 копеек 1991 года на медной заготовке",
+      "status": "provisional",
+      "note": "Один известный аукционный экземпляр ЛМД из меди, 2,6 г, диаметр 22,2 мм. Gdenashel относит его к пробным; другие публикации называют его предположительным пробным оттиском. До появления более полной атрибуции сохраняется предварительный статус.",
+      "prototypes": [
+        {
+          "id": "copper-planchet-imprint",
+          "catalogue": null,
+          "design": "Рисунок 20 копеек 1991 года на медной заготовке; ЛМД.",
+          "status": "provisional",
+          "specimens": [
+            {
+              "id": "auction-mm82-lot580-20k-1991-copper",
+              "marks": [],
+              "metal": "медь",
+              "appearance": null,
+              "weight_g": 2.6,
+              "diameter_mm": 22.2,
+              "magnetic": false,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Аукцион «Монеты и Медали» №82, лот 580 — 20 копеек 1991 года, технологический/пробный оттиск в меди",
+                "url": "https://gdenashel.ru/sale/8e5cbf71-3e6a-42d9-942e-4072cee3ffb0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Конкретный аукционный экземпляр: медь, 2,60 г, диаметр 22,2 мм, гурт рубчатый, ЛМД. Аукцион формулирует атрибуцию осторожно: «технологический (?) (пробный?) оттиск»; поэтому статус остаётся provisional."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "sssr-1992-1-kopeck-lmd",
       "year": 1992,
       "denomination": "1 копейка",
@@ -7277,6 +7527,46 @@
               "imageRights": "not_cleared",
               "recordType": "catalogue_reference",
               "note": "Справочные параметры: 1.34 г, диаметр 14.7 мм; магнитная."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1992-5-kopecks-lmd",
+      "year": 1992,
+      "denomination": "5 копеек",
+      "title": "Пробные 5 копеек 1992 года ЛМД «Государственный банк СССР»",
+      "status": "documented",
+      "note": "Пробный ряд Ленинградского монетного двора с датой 1992 года. Сталь, плакированная латунью, магнитная, гладкий гурт. Проект предположительно разрабатывался в конце 1991 — начале 1992 года.",
+      "prototypes": [
+        {
+          "id": "uf-801",
+          "catalogue": {
+            "name": "Ушаков—Федорин, дополнительное приложение",
+            "number": "801",
+            "rarity": "Р5"
+          },
+          "design": "Аверс: курсивная аббревиатура «СССР» в центре, круговая надпись «Государственный банк» и звезда-разделитель. Реверс — номинал и растительный орнамент; ЛМД.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "ref-5k-1992-lmd-801",
+              "marks": [],
+              "metal": "сталь, плакированная латунью",
+              "appearance": null,
+              "weight_g": 1.95,
+              "diameter_mm": 17.1,
+              "magnetic": true,
+              "edge": "гладкий",
+              "source": {
+                "title": "Raritetus — пробные 5 копеек 1992 года ЛМД, УФ №801",
+                "url": "https://www.raritetus.ru/stoimost-monet/monety-sssr/probnye/5-kopeek-1992-l-probnye-15805/"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Справочные параметры: 1.95 г, диаметр 17.1 мм; магнитная."
             }
           ]
         }
@@ -7357,46 +7647,6 @@
               "imageRights": "not_cleared",
               "recordType": "catalogue_reference",
               "note": "Справочные параметры: 4.04 г, диаметр 21.8 мм; магнитная."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sssr-1992-5-kopecks-lmd",
-      "year": 1992,
-      "denomination": "5 копеек",
-      "title": "Пробные 5 копеек 1992 года ЛМД «Государственный банк СССР»",
-      "status": "documented",
-      "note": "Пробный ряд Ленинградского монетного двора с датой 1992 года. Сталь, плакированная латунью, магнитная, гладкий гурт. Проект предположительно разрабатывался в конце 1991 — начале 1992 года.",
-      "prototypes": [
-        {
-          "id": "uf-801",
-          "catalogue": {
-            "name": "Ушаков—Федорин, дополнительное приложение",
-            "number": "801",
-            "rarity": "Р5"
-          },
-          "design": "Аверс: курсивная аббревиатура «СССР» в центре, круговая надпись «Государственный банк» и звезда-разделитель. Реверс — номинал и растительный орнамент; ЛМД.",
-          "status": "documented",
-          "specimens": [
-            {
-              "id": "ref-5k-1992-lmd-801",
-              "marks": [],
-              "metal": "сталь, плакированная латунью",
-              "appearance": null,
-              "weight_g": 1.95,
-              "diameter_mm": 17.1,
-              "magnetic": true,
-              "edge": "гладкий",
-              "source": {
-                "title": "Raritetus — пробные 5 копеек 1992 года ЛМД, УФ №801",
-                "url": "https://www.raritetus.ru/stoimost-monet/monety-sssr/probnye/5-kopeek-1992-l-probnye-15805/"
-              },
-              "image": null,
-              "imageRights": "not_cleared",
-              "recordType": "catalogue_reference",
-              "note": "Справочные параметры: 1.95 г, диаметр 17.1 мм; магнитная."
             }
           ]
         }
