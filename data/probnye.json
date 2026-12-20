@@ -2875,8 +2875,8 @@
       "year": 1953,
       "denomination": "5 копеек",
       "title": "Пробные 5 копеек 1953 года",
-      "status": "provisional",
-      "note": "Неполное описание: не установлены рисунок сторон и каталожная атрибуция.",
+      "status": "documented",
+      "note": "Добавлены три аукционно подтверждённых варианта Ушакова—Федорина №78, №79 и №78а. Описание SovMint массой 5,34 г оставлено отдельной неатрибутированной записью: без сопоставления изображения нельзя доказать, что это один из уже внесённых вариантов, поэтому оно не превращено в четвёртый подтверждённый прототип.",
       "prototypes": [
         {
           "id": "unattributed-5k-1953",
@@ -2900,6 +2900,96 @@
               "image": null,
               "imageRights": "not_cleared",
               "note": "На странице не указаны рисунок сторон и номер Ушакова—Федорина. В аукционном архиве упоминаются №78, №79 и обозначение №78а без надёжной привязки к этому описанию."
+            }
+          ]
+        },
+        {
+          "id": "1953-5k-uf-78",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "78",
+            "rarity": "Р-2"
+          },
+          "design": "Аверс: надпись «СССР» под гербом в одну строку. Реверс: дата под серпом и молотом, широкая цифра 5.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1953-5k-uf-78",
+              "marks": [],
+              "metal": "медно-цинково-никелевый сплав",
+              "appearance": null,
+              "weight_g": 5.29,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №126, лот 478",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=0&material=0&nominal=129&num=20&orderdirection=DESC&ordername=2&p=0&page=28&per=270"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аукционное описание прямо указывает пробный выпуск и Ушаков—Федорин №78 (Р-2); масса 5,29 г."
+            }
+          ]
+        },
+        {
+          "id": "1953-5k-uf-79",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "79",
+            "rarity": "Р-5"
+          },
+          "design": "Аверс: надпись «СССР» под гербом в одну строку. Реверс: дата под серпом и молотом, тонкая цифра 5.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1953-5k-uf-79",
+              "marks": [],
+              "metal": "медно-цинково-никелевый сплав",
+              "appearance": "серо-голубой",
+              "weight_g": 5.27,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "рубчатый",
+              "source": {
+                "title": "«Монеты и Медали», аукцион №110, лот 737",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=45&nominal=0&num=20&orderdirection=DESC&ordername=3&p=0&page=7&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аукционное описание: Ушаков—Федорин №79 (Р-5), гурт рубчатый, масса 5,27 г. Другой проход №79 указывает 5,33 г; это расхождение массы, а не отдельный прототип."
+            }
+          ]
+        },
+        {
+          "id": "1953-5k-uf-78а",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "78а",
+            "rarity": "Р-4"
+          },
+          "design": "Аверс: круговая надпись вокруг герба. Реверс: дата под серпом и молотом, широкая цифра 5.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1953-5k-uf-78а",
+              "marks": [],
+              "metal": "медно-цинково-никелевый сплав",
+              "appearance": null,
+              "weight_g": 5.17,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №80, лот 503",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=45&nominal=0&num=20&orderdirection=DESC&ordername=3&p=0&page=7&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аукционное описание выделяет дополнительное сочетание штемпелей №78а (Р-4); масса 5,17 г."
             }
           ]
         }
