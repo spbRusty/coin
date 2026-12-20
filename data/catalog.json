@@ -12784,16 +12784,6 @@
       "i": "images/d3272f8199f2f119.webp"
     },
     {
-      "id": "befd205a76",
-      "t": "полтинник 1924 года",
-      "y": 1924,
-      "d": "50 копеек",
-      "p": "sssr",
-      "ty": "regular",
-      "v": [],
-      "i": "images/f2bae6684daa3b80.webp"
-    },
-    {
       "id": "2f4757ba74",
       "t": "1 копейка 1925 года",
       "y": 1925,
@@ -45830,6 +45820,6 @@
       "i": "assets/placeholder.svg"
     }
   ],
-  "total": 4145,
+  "total": 4144,
   "variantsTotal": 2589
 }
