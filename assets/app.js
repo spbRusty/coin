@@ -191,11 +191,11 @@
       function matchesToken(coin, token) {
         var title = titleMeta(coin);
         var hay = norm([coin.t, coin.d, coin.y, coin.s, coin.h].join(' '));
-        if (/^\\d{4}$/.test(token)) return String(coin.y || '') === token;
-        if (/^\\d+$/.test(token) && hasDenomination) {
+        if (/^\d{4}$/.test(token)) return String(coin.y || '') === token;
+        if (/^\d+$/.test(token) && hasDenomination) {
           return new RegExp('(^|[^0-9])' + token + '([^0-9]|$)').test(title);
         }
-        if (/^\\d+$/.test(token)) {
+        if (/^\d+$/.test(token)) {
           return new RegExp('(^|[^0-9])' + token + '([^0-9]|$)').test(hay);
         }
         return hay.indexOf(token) !== -1;
