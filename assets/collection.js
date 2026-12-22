@@ -156,6 +156,23 @@
         delete state.items[oldId1991Ten];
         try { window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
       }
+      // Объединение старой карточки 50 копеек 1991 «ГКЧП» с записью Госбанка СССР.
+      var oldId1991Fifty = '70a1062570';
+      var newId1991Fifty = 'eca33c465a';
+      if (state.items && state.items[oldId1991Fifty]) {
+        var oldEntry1991Fifty = state.items[oldId1991Fifty];
+        var currentEntry1991Fifty = state.items[newId1991Fifty];
+        if (!currentEntry1991Fifty) state.items[newId1991Fifty] = oldEntry1991Fifty;
+        else {
+          currentEntry1991Fifty.comment = currentEntry1991Fifty.comment || oldEntry1991Fifty.comment || '';
+          currentEntry1991Fifty.variants = currentEntry1991Fifty.variants || {};
+          Object.keys(oldEntry1991Fifty.variants || {}).forEach(function (key) {
+            if (!currentEntry1991Fifty.variants[key]) currentEntry1991Fifty.variants[key] = oldEntry1991Fifty.variants[key];
+          });
+        }
+        delete state.items[oldId1991Fifty];
+        try { window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+      }
       return state;
     } catch (e) {
       return emptyState();
