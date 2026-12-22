@@ -10211,6 +10211,37 @@
               "note": "В описании набора указаны алюминиевый сплав с медью и свинцом, 5,66 г; атрибуция Ушаков—Федорин №383, R-5."
             }
           ]
+        },
+        {
+          "id": "uf-396",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "396",
+            "rarity": "R-5"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-5r-uf-396-au164-lot479",
+              "marks": [
+                "2"
+              ],
+              "metal": "никелевый сплав",
+              "appearance": "светло-серый",
+              "weight_g": 18.19,
+              "diameter_mm": 34,
+              "magnetic": true,
+              "edge": "гладкий",
+              "source": {
+                "title": "«Монеты и Медали», аукцион №164, лот 479",
+                "url": "https://www.numismat.ru/au.shtml?au=164&b=0&descr=&f=0&lottype=0&material=0&nominal=0&num=12&orderdirection=DESC&ordername=3&p=0&page=7&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "В описании указан дефект заготовки; в каталог разновидностей дефект не переносится."
+            }
+          ]
         }
       ]
     }
