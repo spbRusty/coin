@@ -3739,6 +3739,36 @@
               "note": "Аукцион указывает №318 (R-3); клеймо А28. клеймо на реверсе. Аукцион отдельно отмечает букву А перед номером сплава."
             }
           ]
+        },
+        {
+          "id": "uf-293-unmarked",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "293",
+            "rarity": "R-4"
+          },
+          "design": "Пробный рубль 1956 года без клейма номера сплава.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-1r-uf-293-au45-lot925",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": "белый",
+              "weight_g": 8.7,
+              "diameter_mm": 27,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №45, лот 925 — набор пробных монет 1956 года без клейм",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n45/sssr/925_nabor_monet.html"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Без клейма номера сплава."
+            }
+          ]
         }
       ]
     },
@@ -4050,6 +4080,36 @@
               "imageRights": "not_cleared",
               "recordType": "auction",
               "note": "Аукцион указывает №null; клеймо А28. клеймо на реверсе. Ненумерованный вариант; индивидуальный номер Ушакова—Федорина не приводится."
+            }
+          ]
+        },
+        {
+          "id": "uf-334-unmarked",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "334",
+            "rarity": "R-5"
+          },
+          "design": "Пробные 2 рубля 1956 года без клейма номера сплава.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-2r-uf-334-au45-lot925",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": "белый",
+              "weight_g": 9.72,
+              "diameter_mm": 29,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №45, лот 925 — набор пробных монет 1956 года без клейм",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n45/sssr/925_nabor_monet.html"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аукционная атрибуция №334 соответствует двухрублёвому номиналу."
             }
           ]
         }
@@ -4789,6 +4849,24 @@
               "image": null,
               "imageRights": "not_cleared",
               "note": "Второй документированный экземпляр того же Федорин №147 без клейма; аукционная масса 1,66 г против 1,73 г у экземпляра аукциона №129."
+            },
+            {
+              "id": "auction-1956-10k-uf-147-au45-lot925",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": "белый",
+              "weight_g": 1.41,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №45, лот 925 — набор пробных монет 1956 года без клейм",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n45/sssr/925_nabor_monet.html"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Отдельный экземпляр из набора без клейма. В источнике диаметр напечатан как 1,75 мм — очевидно некорректное значение, поэтому поле диаметра оставлено пустым."
             }
           ]
         },
@@ -5178,6 +5256,24 @@
               "image": null,
               "imageRights": "not_cleared",
               "note": "Пробная монета без клейма номера сплава; штемпели 15 копеек 1953 года типа II и образца 1953 года типа IV с датой 1956."
+            },
+            {
+              "id": "auction-1956-15k-uf-181-au45-lot925",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": "белый",
+              "weight_g": 2.78,
+              "diameter_mm": 19.56,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №45, лот 925 — набор пробных монет 1956 года без клейм",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n45/sssr/925_nabor_monet.html"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Отдельный экземпляр из набора без клейма; ранее учтённый экземпляр имеет массу 2,50 г."
             }
           ]
         },
@@ -6271,6 +6367,36 @@
               "note": "Аукцион указывает №241 (R-2); клеймо А28. клеймо на аверсе справа. Аукцион указывает букву А перед номером сплава и положение клейма справа."
             }
           ]
+        },
+        {
+          "id": "uf-215-unmarked-flat-star",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "215",
+            "rarity": "ЕД"
+          },
+          "design": "Пробные 20 копеек 1956 года без клейма сплава; плоская звезда.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-20k-uf-215-au45-lot925",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": "белый",
+              "weight_g": 3.98,
+              "diameter_mm": 21.8,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №45, лот 925 — набор пробных монет 1956 года без клейм",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n45/sssr/925_nabor_monet.html"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аукцион отмечает плоскую звезду; сохранена особая каталожная помета «ЕД»."
+            }
+          ]
         }
       ]
     },
@@ -7179,6 +7305,24 @@
               "image": null,
               "imageRights": "not_cleared",
               "note": "Экземпляр без надчекана номера сплава; базовый вариант пробных 50 копеек 1956 года."
+            },
+            {
+              "id": "auction-1956-50k-uf-250-au45-lot925",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": "белый",
+              "weight_g": 4.79,
+              "diameter_mm": 24,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №45, лот 925 — набор пробных монет 1956 года без клейм",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n45/sssr/925_nabor_monet.html"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Отдельный экземпляр из набора без клейма; ранее учтённый экземпляр имеет массу 4,84 г."
             }
           ]
         },
@@ -11077,6 +11221,36 @@
               "note": "Аукцион указывает №372 (R-5); клеймо А28. клеймо на реверсе. Аукцион отдельно отмечает букву А перед номером сплава."
             }
           ]
+        },
+        {
+          "id": "uncat-1956-3r-unmarked-au45",
+          "catalogue": {
+            "name": "Аукцион «Редкие монеты»",
+            "number": "не установлен",
+            "rarity": "не указана"
+          },
+          "design": "Пробные 3 рубля 1956 года без клейма сплава, медно-никелевый сплав. В описании лота указан номер 334, однако он относится к двухрублёвому номиналу; каталожная атрибуция трёхрублёвой монеты не подтверждена.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-3r-uncat-unmarked-au45-lot925",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": "белый",
+              "weight_g": 14.73,
+              "diameter_mm": 31.6,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №45, лот 925 — набор пробных монет 1956 года без клейм",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n45/sssr/925_nabor_monet.html"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аукцион указывает №334, но номер противоречит номиналу; не присваивать его 3 рублям без подтверждения."
+            }
+          ]
         }
       ]
     },
@@ -11130,6 +11304,24 @@
               "image": null,
               "imageRights": "not_cleared",
               "note": "Второе аукционное описание прототипа №379 без клейма номера сплава. Масса отличается от ранее внесённого экземпляра; экземпляры не объединялись физически, запись добавлена как отдельное свидетельство того же каталожного номера."
+            },
+            {
+              "id": "auction-1956-5r-uf-379-au45-lot925",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": "белый",
+              "weight_g": 18.16,
+              "diameter_mm": 34,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №45, лот 925 — набор пробных монет 1956 года без клейм",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n45/sssr/925_nabor_monet.html"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Отдельный экземпляр из набора без клейм; масса отличается от двух ранее учтённых аукционных описаний."
             }
           ]
         },
