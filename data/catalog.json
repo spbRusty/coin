@@ -559,14 +559,14 @@
       "p": "rf",
       "ty": "regular",
       "d": "10 копеек",
-      "n": 21
+      "n": 22
     },
     {
       "id": "rf|regular|50 копеек",
       "p": "rf",
       "ty": "regular",
       "d": "50 копеек",
-      "n": 20
+      "n": 21
     },
     {
       "id": "rf|regular|1 рубль",
@@ -46049,8 +46049,28 @@
       "ty": "regular",
       "v": [],
       "i": "assets/placeholder.svg"
+    },
+    {
+      "id": "50k2024spmd1",
+      "t": "50 копеек 2024 года СПМД",
+      "y": 2024,
+      "d": "50 копеек",
+      "p": "rf",
+      "ty": "regular",
+      "v": [],
+      "i": "assets/placeholder.svg"
+    },
+    {
+      "id": "10k2024spmd1",
+      "t": "10 копеек 2024 года СПМД",
+      "y": 2024,
+      "d": "10 копеек",
+      "p": "rf",
+      "ty": "regular",
+      "v": [],
+      "i": "assets/placeholder.svg"
     }
   ],
-  "total": 4145,
+  "total": 4147,
   "variantsTotal": 2769
 }
