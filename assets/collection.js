@@ -139,6 +139,23 @@
         delete state.items[oldId1924];
         try { window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
       }
+      // Объединение старой карточки «ГКЧП» с основной карточкой 10 копеек 1991 года.
+      var oldId1991Ten = '5127d0e5da';
+      var newId1991Ten = 'b662102271';
+      if (state.items && state.items[oldId1991Ten]) {
+        var oldEntry1991Ten = state.items[oldId1991Ten];
+        var currentEntry1991Ten = state.items[newId1991Ten];
+        if (!currentEntry1991Ten) state.items[newId1991Ten] = oldEntry1991Ten;
+        else {
+          currentEntry1991Ten.comment = currentEntry1991Ten.comment || oldEntry1991Ten.comment || '';
+          currentEntry1991Ten.variants = currentEntry1991Ten.variants || {};
+          Object.keys(oldEntry1991Ten.variants || {}).forEach(function (key) {
+            if (!currentEntry1991Ten.variants[key]) currentEntry1991Ten.variants[key] = oldEntry1991Ten.variants[key];
+          });
+        }
+        delete state.items[oldId1991Ten];
+        try { window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+      }
       return state;
     } catch (e) {
       return emptyState();
