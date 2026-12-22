@@ -3707,6 +3707,38 @@
               "note": "Указан базовый номер №306 (R-3), без звёздочки. Не объединять с дополнительным №306* / 13 (R-5)."
             }
           ]
+        },
+        {
+          "id": "uf-318-A28",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "318",
+            "rarity": "R-3"
+          },
+          "design": "Пробный рубль 1956 года с клеймом А28 перед номером сплава.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-1r-uf-318-A28-rarecoins5-lot700",
+              "marks": [
+                "А28"
+              ],
+              "metal": "железо, плакированное медно-цинковым сплавом",
+              "appearance": "золотистый",
+              "weight_g": 8.1,
+              "diameter_mm": null,
+              "magnetic": true,
+              "edge": "гладкий",
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №5, лот 700 — набор из восьми пробных монет 1956 года с клеймом А28",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n5/sssr/700_nabor_probnih_monet.html"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аукцион указывает №318 (R-3); клеймо А28. клеймо на реверсе. Аукцион отдельно отмечает букву А перед номером сплава."
+            }
+          ]
         }
       ]
     },
@@ -3986,6 +4018,38 @@
               "imageRights": "not_cleared",
               "recordType": "auction",
               "note": "Ненумерованный вариант: аукцион не приводит номер Ушакова—Федорина."
+            }
+          ]
+        },
+        {
+          "id": "uncat-1956-2r-A28",
+          "catalogue": {
+            "name": "Аукцион «Редкие монеты»",
+            "number": "не описан в нумизматической литературе",
+            "rarity": "не указана"
+          },
+          "design": "Пробные 2 рубля 1956 года в железе, плакированном медно-цинковым сплавом, с клеймом А28; аукцион указывает, что номинал в таком сплаве не описан в литературе.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-2r-uncat-A28-rarecoins5-lot700",
+              "marks": [
+                "А28"
+              ],
+              "metal": "железо, плакированное медно-цинковым сплавом",
+              "appearance": "золотистый",
+              "weight_g": 9.42,
+              "diameter_mm": null,
+              "magnetic": true,
+              "edge": "гладкий",
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №5, лот 700 — набор из восьми пробных монет 1956 года с клеймом А28",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n5/sssr/700_nabor_probnih_monet.html"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аукцион указывает №null; клеймо А28. клеймо на реверсе. Ненумерованный вариант; индивидуальный номер Ушакова—Федорина не приводится."
             }
           ]
         }
@@ -4272,6 +4336,26 @@
               },
               "image": null,
               "imageRights": "not_cleared"
+            },
+            {
+              "id": "auction-1956-10k-uf-172-A28-rarecoins5-lot700",
+              "marks": [
+                "А28"
+              ],
+              "metal": "железо, плакированное медно-цинковым сплавом",
+              "appearance": "золотистый",
+              "weight_g": 1.62,
+              "diameter_mm": null,
+              "magnetic": true,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №5, лот 700 — набор из восьми пробных монет 1956 года с клеймом А28",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n5/sssr/700_nabor_probnih_monet.html"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аукцион указывает №172 (R-2); клеймо А28. клеймо на аверсе справа. Отдельный аукционный экземпляр; в существующей записи №172 / А28 указана масса 1,65 г."
             }
           ]
         },
@@ -5485,6 +5569,38 @@
               "note": "Мягкий металл; аукцион указывает Ушаков—Федорин №185 (R-2)."
             }
           ]
+        },
+        {
+          "id": "uf-206-A28",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "206",
+            "rarity": "R-2"
+          },
+          "design": "Пробные 15 копеек 1956 года с клеймом А28 справа.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-15k-uf-206-A28-rarecoins5-lot700",
+              "marks": [
+                "А28"
+              ],
+              "metal": "железо, плакированное медно-цинковым сплавом",
+              "appearance": "золотистый",
+              "weight_g": 2.45,
+              "diameter_mm": null,
+              "magnetic": true,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №5, лот 700 — набор из восьми пробных монет 1956 года с клеймом А28",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n5/sssr/700_nabor_probnih_monet.html"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аукцион указывает №206 (R-2); клеймо А28. клеймо на аверсе справа. Аукцион указывает букву А перед номером сплава и положение клейма справа."
+            }
+          ]
         }
       ]
     },
@@ -6121,6 +6237,38 @@
               "imageRights": "not_cleared",
               "recordType": "auction",
               "note": "В описании набора указан Ушаков—Федорин №228 (R-2); клеймо А12 на аверсе."
+            }
+          ]
+        },
+        {
+          "id": "uf-241-A28",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "241",
+            "rarity": "R-2"
+          },
+          "design": "Пробные 20 копеек 1956 года с клеймом А28 справа.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-20k-uf-241-A28-rarecoins5-lot700",
+              "marks": [
+                "А28"
+              ],
+              "metal": "железо, плакированное медно-цинковым сплавом",
+              "appearance": "золотистый",
+              "weight_g": 3.22,
+              "diameter_mm": null,
+              "magnetic": true,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №5, лот 700 — набор из восьми пробных монет 1956 года с клеймом А28",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n5/sssr/700_nabor_probnih_monet.html"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аукцион указывает №241 (R-2); клеймо А28. клеймо на аверсе справа. Аукцион указывает букву А перед номером сплава и положение клейма справа."
             }
           ]
         }
@@ -6778,6 +6926,26 @@
               },
               "image": null,
               "imageRights": "not_cleared"
+            },
+            {
+              "id": "auction-1956-50k-uf-275-A28-rarecoins5-lot700",
+              "marks": [
+                "А28"
+              ],
+              "metal": "железо, плакированное медно-цинковым сплавом",
+              "appearance": "золотистый",
+              "weight_g": 4.27,
+              "diameter_mm": null,
+              "magnetic": true,
+              "edge": "гладкий",
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №5, лот 700 — набор из восьми пробных монет 1956 года с клеймом А28",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n5/sssr/700_nabor_probnih_monet.html"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аукцион указывает №275 (R-3); клеймо А28. клеймо на аверсе справа. Отдельный аукционный экземпляр; в существующей записи №275 / А28 указана масса 4,29 г."
             }
           ]
         },
@@ -10877,6 +11045,38 @@
               "note": "Ненумерованный вариант: аукцион не приводит номер Ушакова—Федорина."
             }
           ]
+        },
+        {
+          "id": "uf-372-A28",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "372",
+            "rarity": "R-5"
+          },
+          "design": "Пробные 3 рубля 1956 года с клеймом А28 перед номером сплава.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-3r-uf-372-A28-rarecoins5-lot700",
+              "marks": [
+                "А28"
+              ],
+              "metal": "железо, плакированное медно-цинковым сплавом",
+              "appearance": "золотистый",
+              "weight_g": 13.59,
+              "diameter_mm": null,
+              "magnetic": true,
+              "edge": "гладкий",
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №5, лот 700 — набор из восьми пробных монет 1956 года с клеймом А28",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n5/sssr/700_nabor_probnih_monet.html"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аукцион указывает №372 (R-5); клеймо А28. клеймо на реверсе. Аукцион отдельно отмечает букву А перед номером сплава."
+            }
+          ]
         }
       ]
     },
@@ -11110,6 +11310,38 @@
               "image": null,
               "imageRights": "not_cleared",
               "note": "В описании указан дефект заготовки; в каталог разновидностей дефект не переносится."
+            }
+          ]
+        },
+        {
+          "id": "uncat-1956-5r-A28",
+          "catalogue": {
+            "name": "Аукцион «Редкие монеты»",
+            "number": "не описан в нумизматической литературе",
+            "rarity": "не указана"
+          },
+          "design": "Пробные 5 рублей 1956 года в железе, плакированном медно-цинковым сплавом, с клеймом А28; аукцион указывает, что номинал в таком сплаве не описан в литературе.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-5r-uncat-A28-rarecoins5-lot700",
+              "marks": [
+                "А28"
+              ],
+              "metal": "железо, плакированное медно-цинковым сплавом",
+              "appearance": "золотистый",
+              "weight_g": 15.92,
+              "diameter_mm": null,
+              "magnetic": true,
+              "edge": "гладкий",
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №5, лот 700 — набор из восьми пробных монет 1956 года с клеймом А28",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n5/sssr/700_nabor_probnih_monet.html"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аукцион указывает №null; клеймо А28. клеймо на реверсе. Ненумерованный вариант; индивидуальный номер Ушакова—Федорина не приводится."
             }
           ]
         }
