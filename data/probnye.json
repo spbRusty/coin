@@ -4917,6 +4917,130 @@
               "imageRights": "not_cleared"
             }
           ]
+        },
+        {
+          "id": "uf-218a",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "218а",
+            "rarity": "R-5"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-20k-uf-218a",
+              "marks": [
+                "2"
+              ],
+              "metal": "никелевый сплав",
+              "appearance": "светло-серый",
+              "weight_g": 3.7,
+              "diameter_mm": null,
+              "magnetic": true,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукционный архив, лот 484",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=0&material=0&nominal=137&num=20&orderdirection=DESC&ordername=2&p=0&page=28&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "Клеймо 2; магнитный никелевый сплав; Ушаков—Федорин №218а, R-5."
+            }
+          ]
+        },
+        {
+          "id": "uf-229-star",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "229*",
+            "rarity": "R-5"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-20k-uf-229-star-A13",
+              "marks": [
+                "13"
+              ],
+              "metal": "медно-цинковый сплав с примесью никеля",
+              "appearance": "светло-жёлтый",
+              "weight_g": 3.49,
+              "diameter_mm": null,
+              "magnetic": false,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №97, лот 473",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=0&nominal=137&num=12&orderdirection=ASC&ordername=3&p=0&page=301&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "Надчекан номера сплава 13; Ушаков—Федорин №229*, дополнительное примечание, R-5."
+            }
+          ]
+        },
+        {
+          "id": "uf-245",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "245",
+            "rarity": "R-2"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-20k-uf-245-A34",
+              "marks": [
+                "А34"
+              ],
+              "metal": "медно-цинковый сплав с примесью никеля",
+              "appearance": null,
+              "weight_g": 3.41,
+              "diameter_mm": null,
+              "magnetic": false,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №68, лот 322",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=0&material=0&nominal=0&num=44&orderdirection=ASC&ordername=2&p=0&page=1385&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "Клеймо А34 справа от герба; пробная монета с реверсом образца 1953 года, дата 1956."
+            }
+          ]
+        },
+        {
+          "id": "uf-247",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "247",
+            "rarity": "R-2"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-20k-uf-247-A36",
+              "marks": [
+                "А36"
+              ],
+              "metal": "медно-цинковый сплав с примесью никеля",
+              "appearance": null,
+              "weight_g": 3.47,
+              "diameter_mm": null,
+              "magnetic": false,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукционный архив, лот 443",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=45&nominal=137&num=12&orderdirection=DESC&ordername=2&p=0&page=44&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "Клеймо А36 справа от герба; Ушаков—Федорин №247, R-2."
+            }
+          ]
         }
       ]
     },
