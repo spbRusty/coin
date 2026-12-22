@@ -173,6 +173,23 @@
         delete state.items[oldId1991Fifty];
         try { window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
       }
+      // Объединение старой карточки 1 рубля 1991 «ГКЧП» с записью Госбанка СССР.
+      var oldId1991Ruble = 'e8802307e3';
+      var newId1991Ruble = '83b98479b2';
+      if (state.items && state.items[oldId1991Ruble]) {
+        var oldEntry1991Ruble = state.items[oldId1991Ruble];
+        var currentEntry1991Ruble = state.items[newId1991Ruble];
+        if (!currentEntry1991Ruble) state.items[newId1991Ruble] = oldEntry1991Ruble;
+        else {
+          currentEntry1991Ruble.comment = currentEntry1991Ruble.comment || oldEntry1991Ruble.comment || '';
+          currentEntry1991Ruble.variants = currentEntry1991Ruble.variants || {};
+          Object.keys(oldEntry1991Ruble.variants || {}).forEach(function (key) {
+            if (!currentEntry1991Ruble.variants[key]) currentEntry1991Ruble.variants[key] = oldEntry1991Ruble.variants[key];
+          });
+        }
+        delete state.items[oldId1991Ruble];
+        try { window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+      }
       return state;
     } catch (e) {
       return emptyState();
