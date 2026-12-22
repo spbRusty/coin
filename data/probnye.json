@@ -2823,6 +2823,66 @@
               "note": "Аукционный комплект из восьми пробных номиналов; №48 (R-2)."
             }
           ]
+        },
+        {
+          "id": "uf-44",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "44",
+            "rarity": "R-3"
+          },
+          "design": "Пробная 1 копейка 1953 года; тип II аверса с однострочной надписью «СССР», серо-стальной железо-хромо-никелевый сплав.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1953-1k-uf-44-au40-lot984",
+              "marks": [],
+              "metal": "железо-хромо-никелевый сплав",
+              "appearance": "серо-стальной",
+              "weight_g": 0.96,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №40, СССР, лоты 973–986",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n40.html?list_page=33"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аукцион №40, лот 984."
+            }
+          ]
+        },
+        {
+          "id": "uf-47",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "47",
+            "rarity": "R-3"
+          },
+          "design": "Пробная 1 копейка 1953 года; тип I аверса с круговой надписью вокруг герба и тип II реверса.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1953-1k-uf-47-au40-lot986",
+              "marks": [],
+              "metal": "медно-цинково-никелевый сплав",
+              "appearance": "светло-жёлтый",
+              "weight_g": 1.11,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №40, СССР, лоты 973–986",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n40.html?list_page=33"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аукцион №40, лот 986."
+            }
+          ]
         }
       ]
     },
@@ -2874,9 +2934,9 @@
             {
               "id": "auction-1953-2k-uf-58-au40-lot973",
               "marks": [],
-              "metal": "медно-цинково-никелевый сплав",
-              "appearance": "серо-голубой",
-              "weight_g": 1.81,
+              "metal": "медь",
+              "appearance": "красный",
+              "weight_g": 2.11,
               "diameter_mm": 18,
               "magnetic": null,
               "edge": "рубчатый",
@@ -2887,7 +2947,55 @@
               "image": null,
               "imageRights": "not_cleared",
               "recordType": "auction",
-              "note": "Аукционный комплект из восьми пробных номиналов; №58 (R-2). Отдельный медный экземпляр №58 уже присутствует в базе."
+              "note": "В комплекте №40, лот 973, для №58 указана масса 2,11 г; описание отдельного лота №981 подтверждает медный вариант около 2,09 г, но номер там не назван."
+            },
+            {
+              "id": "auction-1953-2k-uf-58-au40-lot983",
+              "marks": [],
+              "metal": "медно-цинково-никелевый сплав",
+              "appearance": "серо-голубой",
+              "weight_g": 1.81,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №40, СССР, лоты 973–986",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n40.html?list_page=33"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Отдельный лот №983 аукциона №40: Ушаков—Федорин №58 (R-2)."
+            }
+          ]
+        },
+        {
+          "id": "uf-56",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "56",
+            "rarity": "R-3"
+          },
+          "design": "Пробные 2 копейки 1953 года; тип II аверса с однострочной надписью «СССР», светло-жёлтый медно-цинково-никелевый сплав.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1953-2k-uf-56-au40-lot982",
+              "marks": [],
+              "metal": "медно-цинково-никелевый сплав",
+              "appearance": "светло-жёлтый",
+              "weight_g": 2.07,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №40, СССР, лоты 973–986",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n40.html?list_page=33"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аукцион №40, лот 982."
             }
           ]
         }
@@ -2955,6 +3063,36 @@
               "imageRights": "not_cleared",
               "recordType": "auction",
               "note": "Аукционный комплект из восьми пробных номиналов; №67 (R-3)."
+            }
+          ]
+        },
+        {
+          "id": "uf-69",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "69",
+            "rarity": "R-2"
+          },
+          "design": "Пробные 3 копейки 1953 года; тип II аверса и реверса с серпом и молотом на фоне лавровой и дубовой ветвей.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1953-3k-uf-69-au40-lot979",
+              "marks": [],
+              "metal": "медно-цинково-никелевый сплав",
+              "appearance": "серо-голубой",
+              "weight_g": 3.23,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №40, СССР, лоты 973–986",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n40.html?list_page=33"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аукцион №40, лот 979."
             }
           ]
         }
@@ -3187,6 +3325,96 @@
               "note": "Аукцион указывает №94 (R-2), тогда как SovMint для №94 приводит R-3 и железо-хромо-никелевый сплав массой 1,70 г. Противоречие по редкости и металлу оставлено открытым; экземпляры не отождествлять без сравнения изображений."
             }
           ]
+        },
+        {
+          "id": "uf-85",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "85",
+            "rarity": "R-4"
+          },
+          "design": "Пробные 10 копеек 1953 года; тип I аверса с круговой надписью и реверс с картушем.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1953-10k-uf-85-au40-lot977",
+              "marks": [],
+              "metal": "медно-цинково-никелевый сплав",
+              "appearance": "серо-голубой",
+              "weight_g": 1.77,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №40, СССР, лоты 973–986",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n40.html?list_page=33"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аукцион №40, лот 977."
+            }
+          ]
+        },
+        {
+          "id": "uf-90",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "90",
+            "rarity": "R-3"
+          },
+          "design": "Пробные 10 копеек 1953 года; тип I аверса с круговой надписью; уплощённый рельеф номинала и раздвоенная верхняя часть ракушки в венке.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1953-10k-uf-90-au40-lot978",
+              "marks": [],
+              "metal": "медно-цинково-никелевый сплав",
+              "appearance": "светло-жёлтый",
+              "weight_g": 1.75,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №40, СССР, лоты 973–986",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n40.html?list_page=33"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аукцион №40, лот 978."
+            }
+          ]
+        },
+        {
+          "id": "uf-95",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "95",
+            "rarity": "R-2"
+          },
+          "design": "Пробные 10 копеек 1953 года; тип II аверса с однострочной надписью «СССР».",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1953-10k-uf-95-au40-lot980",
+              "marks": [],
+              "metal": "медно-цинково-никелевый сплав",
+              "appearance": "серо-голубой",
+              "weight_g": 1.55,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №40, СССР, лоты 973–986",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n40.html?list_page=33"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аукцион №40, лот 980."
+            }
+          ]
         }
       ]
     },
@@ -3240,6 +3468,36 @@
               "imageRights": "not_cleared",
               "recordType": "auction",
               "note": "Аукцион указывает №111 (R-2); масса ранее внесённого экземпляра SovMint — 2,55 г."
+            }
+          ]
+        },
+        {
+          "id": "uf-110",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "110",
+            "rarity": "R-3"
+          },
+          "design": "Пробные 15 копеек 1953 года; тип II аверса с однострочной надписью «СССР».",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1953-15k-uf-110-au40-lot976",
+              "marks": [],
+              "metal": "алюминиево-марганцевый сплав",
+              "appearance": "белый",
+              "weight_g": 0.8,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №40, СССР, лоты 973–986",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n40.html?list_page=33"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аукцион №40, лот 976."
             }
           ]
         }
@@ -3351,6 +3609,36 @@
               "imageRights": "not_cleared",
               "recordType": "auction",
               "note": "Аукцион указывает №129 (R-2); ранее внесённый экземпляр SovMint имеет массу 3,57 г и другое общее описание сплава."
+            }
+          ]
+        },
+        {
+          "id": "uf-130",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "130",
+            "rarity": "R-2"
+          },
+          "design": "Пробные 20 копеек 1953 года; тип II аверса с однострочной надписью «СССР».",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1953-20k-uf-130-au40-lot975",
+              "marks": [],
+              "metal": "медно-цинково-никелевый сплав",
+              "appearance": "серо-голубой",
+              "weight_g": 3.05,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №40, СССР, лоты 973–986",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n40.html?list_page=33"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аукцион №40, лот 975."
             }
           ]
         }
