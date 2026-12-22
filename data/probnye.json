@@ -3993,9 +3993,132 @@
               "imageRights": "not_cleared"
             }
           ]
+        },
+        {
+          "id": "uf-157",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "157",
+            "rarity": "Р-2"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-10k-157",
+              "marks": [
+                "А10",
+                "3"
+              ],
+              "metal": "алюминиево-медный сплав с примесью марганца",
+              "appearance": "белый",
+              "weight_g": 0.53,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "рубчатый",
+              "source": {
+                "title": "«Монеты и Медали», аукцион №106, лот 487",
+                "url": "https://www.numismat.ru/au.shtml?au=106&b=0&descr=&f=0&lottype=0&material=0&nominal=0&num=44&orderdirection=ASC&ordername=3&p=0&page=16&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-158",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "158",
+            "rarity": "Р-2"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-10k-158",
+              "marks": [
+                "А11",
+                "2"
+              ],
+              "metal": "алюминий с примесью меди и цинка",
+              "appearance": "белый",
+              "weight_g": 0.56,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Аукцион «Империя», подборка пробных монет 1956 года",
+                "url": "https://www.auctionimperia.ru/wdate.php?i=7164&t=offline"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-166",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "166",
+            "rarity": "Р-2"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-10k-166",
+              "marks": [
+                "А19"
+              ],
+              "metal": "медно-никелевый сплав",
+              "appearance": "жёлтый",
+              "weight_g": 1.75,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Аукцион «Империя», подборка пробных монет 1956 года",
+                "url": "https://www.auctionimperia.ru/wdate.php?i=7164&t=offline"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-170",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "170",
+            "rarity": "Р-2"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-10k-170",
+              "marks": [
+                "А23",
+                "2"
+              ],
+              "metal": "медно-марганцевый сплав с примесью никеля",
+              "appearance": null,
+              "weight_g": 1.6,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №102, лот 584",
+                "url": "https://www.numismat.ru/au.shtml?au=102&b=0&descr=&f=0&lottype=0&material=0&nominal=0&num=12&orderdirection=ASC&ordername=5&p=0&page=49&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
         }
       ],
-      "note": "Сверка с Федориным (издание 2004, приложение с пробными монетами): достоверно известны клейма сплавов А1, А2, А3, А4, А6, А7, А8, А9, А10, А11, А12, А13, А14, А15, А16, А17, А18, А19, А20, А21, А22, А23, А26, А28, А29, А30, А33, А34, А35, А36, А45, А46 и экземпляры без клейма. В текущем структурированном перечне прототипов отражены только те номера, для которых найдены отдельные предметные описания/проходы; отсутствие остальных в массиве prototypes не означает, что их не существовало. Не создавать по одному прототипу на каждое клеймо без каталожной привязки и предметного подтверждения."
+      "note": "Сверка с Федориным (издание 2004, приложение с пробными монетами): достоверно известны клейма сплавов А1, А2, А3, А4, А6, А7, А8, А9, А10, А11, А12, А13, А14, А15, А16, А17, А18, А19, А20, А21, А22, А23, А26, А28, А29, А30, А33, А34, А35, А36, А45, А46 и экземпляры без клейма. В текущем структурированном перечне прототипов отражены только те номера, для которых найдены отдельные предметные описания/проходы; отсутствие остальных в массиве prototypes не означает, что их не существовало. Не создавать по одному прототипу на каждое клеймо без каталожной привязки и предметного подтверждения. В этой проверке добавлены предметно подтверждённые номера №157 (А10), №158 (А11), №166 (А19) и №170 (А23)."
     },
     {
       "id": "sssr-1956-15-kopeek",
@@ -4680,6 +4803,26 @@
               "image": null,
               "imageRights": "not_cleared",
               "note": "Аукционные описания относят к №257; встречаются массы 3,43 и 3,45 г. Сохранено исходное измерение, расхождение отмечено."
+            },
+            {
+              "id": "auction-1956-50k-257-auction106",
+              "marks": [
+                "А7",
+                "2"
+              ],
+              "metal": "хром с примесью железа",
+              "appearance": "тёмно-серо-стальной",
+              "weight_g": 3.45,
+              "diameter_mm": null,
+              "magnetic": true,
+              "edge": "гладкий",
+              "source": {
+                "title": "«Монеты и Медали», аукционный проход 50 копеек 1956 года, №257",
+                "url": "https://www.numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=0&material=0&nominal=0&num=28&orderdirection=DESC&ordername=3&p=0&page=54&per=270"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "Другой аукционный экземпляр того же №257: 3,45 г против 3,43 г в ранее внесённом проходе. Не считать отдельным прототипом."
             }
           ]
         },
@@ -4805,9 +4948,192 @@
               "imageRights": "not_cleared"
             }
           ]
+        },
+        {
+          "id": "uf-252",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "252",
+            "rarity": "Р-3"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-50k-252",
+              "marks": [
+                "А2",
+                "I"
+              ],
+              "metal": "никель",
+              "appearance": "белый",
+              "weight_g": 4.87,
+              "diameter_mm": null,
+              "magnetic": true,
+              "edge": "гладкий",
+              "source": {
+                "title": "«Монеты и Медали», описание 50 копеек 1956 года, №252",
+                "url": "https://www.numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=0&nominal=0&num=50&orderdirection=DESC&ordername=2&p=0&page=176&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-253",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "253",
+            "rarity": "Р-3"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-50k-253",
+              "marks": [
+                "А3",
+                "2"
+              ],
+              "metal": "цинк",
+              "appearance": "тёмно-серый",
+              "weight_g": 4.24,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "гладкий",
+              "source": {
+                "title": "«Монеты и Медали», аукцион №115, лот 502",
+                "url": "https://www.numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=0&nominal=145&num=44&orderdirection=DESC&ordername=3&p=0&page=80&per=270"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-256",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "256",
+            "rarity": "Р-3"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-50k-256",
+              "marks": [
+                "А6"
+              ],
+              "metal": "алюминий с примесью меди и свинца",
+              "appearance": "белый",
+              "weight_g": 1.49,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "гладкий",
+              "source": {
+                "title": "«Монеты и Медали», аукцион №139, лот 428",
+                "url": "https://www.numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=45&nominal=0&num=44&orderdirection=DESC&ordername=5&p=0&page=887&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-260",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "260",
+            "rarity": "Р-3"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-50k-260",
+              "marks": [
+                "А10",
+                "I"
+              ],
+              "metal": "алюминиево-медный сплав с примесью марганца",
+              "appearance": "белый",
+              "weight_g": 1.48,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "гладкий",
+              "source": {
+                "title": "«Монеты и Медали», описание 50 копеек 1956 года, №260",
+                "url": "https://www.numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=0&nominal=0&num=50&orderdirection=DESC&ordername=2&p=0&page=176&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-270",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "270",
+            "rarity": "Р-3"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-50k-270",
+              "marks": [
+                "А20"
+              ],
+              "metal": "медно-цинковый сплав",
+              "appearance": "жёлто-серый",
+              "weight_g": 4.21,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "гладкий",
+              "source": {
+                "title": "«Монеты и Медали», описание 50 копеек 1956 года, №270",
+                "url": "https://www.numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=0&nominal=0&num=50&orderdirection=DESC&ordername=2&p=0&page=176&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-275",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "275",
+            "rarity": "Р-3"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-50k-275",
+              "marks": [
+                "А28"
+              ],
+              "metal": "железо, плакированное медно-цинковым сплавом",
+              "appearance": null,
+              "weight_g": 4.29,
+              "diameter_mm": null,
+              "magnetic": true,
+              "edge": "гладкий",
+              "source": {
+                "title": "«Монеты и Медали», описание 50 копеек 1956 года, №275",
+                "url": "https://www.numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=0&nominal=145&num=44&orderdirection=DESC&ordername=4&p=0&page=25&per=270"
+              },
+              "image": null,
+              "imageRights": "not_cleared"
+            }
+          ]
         }
       ],
-      "note": "Сверка с Федориным (издание 2004, приложение): достоверно известны клейма А1, А2, А3, А4, А6, А7, А8, А9, А10, А11, А13, А14, А15, А16, А17, А18, А20, А21, А22, А23, А26, А28, А29, А30, А35, А45, А47, А48, А49, А54, 58, 59 и экземпляры без клейма. В структурированном массиве prototypes сейчас представлены только варианты, для которых найдены отдельные каталожные номера и предметные описания; это не исчерпывающий перечень всех известных клейм. Не добавлять недостающие позиции как отдельные прототипы без надёжной привязки к каталогу."
+      "note": "Сверка с Федориным (издание 2004, приложение): достоверно известны клейма А1, А2, А3, А4, А6, А7, А8, А9, А10, А11, А13, А14, А15, А16, А17, А18, А20, А21, А22, А23, А26, А28, А29, А30, А35, А45, А47, А48, А49, А54, 58, 59 и экземпляры без клейма. В структурированном массиве prototypes сейчас представлены только варианты, для которых найдены отдельные каталожные номера и предметные описания; это не исчерпывающий перечень всех известных клейм. Не добавлять недостающие позиции как отдельные прототипы без надёжной привязки к каталогу. В этой проверке добавлены предметно подтверждённые номера №252 (А2), №253 (А3), №256 (А6), №260 (А10), №270 (А20) и №275 (А28). Для №257 / А7 добавлен второй аукционный экземпляр 3,45 г рядом с ранее записанным 3,43 г; это два измерения/прохода одного каталожного варианта, не два прототипа."
     },
     {
       "id": "sssr-1958-10-kopeek",
