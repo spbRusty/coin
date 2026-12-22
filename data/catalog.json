@@ -46089,8 +46089,128 @@
       "ty": "regular",
       "v": [],
       "i": "assets/placeholder.svg"
+    },
+    {
+      "id": "1k2025spmd1",
+      "t": "1 копейка 2025 года СПМД",
+      "y": 2025,
+      "d": "1 копейка",
+      "p": "rf",
+      "ty": "regular",
+      "v": [],
+      "i": "assets/placeholder.svg"
+    },
+    {
+      "id": "5k2025spmd1",
+      "t": "5 копеек 2025 года СПМД",
+      "y": 2025,
+      "d": "5 копеек",
+      "p": "rf",
+      "ty": "regular",
+      "v": [],
+      "i": "assets/placeholder.svg"
+    },
+    {
+      "id": "10k2025spmd1",
+      "t": "10 копеек 2025 года СПМД",
+      "y": 2025,
+      "d": "10 копеек",
+      "p": "rf",
+      "ty": "regular",
+      "v": [],
+      "i": "assets/placeholder.svg"
+    },
+    {
+      "id": "50k2025spmd1",
+      "t": "50 копеек 2025 года СПМД",
+      "y": 2025,
+      "d": "50 копеек",
+      "p": "rf",
+      "ty": "regular",
+      "v": [],
+      "i": "assets/placeholder.svg"
+    },
+    {
+      "id": "1r2025mmd1",
+      "t": "1 рубль 2025 года ММД",
+      "y": 2025,
+      "d": "1 рубль",
+      "p": "rf",
+      "ty": "regular",
+      "v": [],
+      "i": "assets/placeholder.svg"
+    },
+    {
+      "id": "1r2025spmd1",
+      "t": "1 рубль 2025 года СПМД",
+      "y": 2025,
+      "d": "1 рубль",
+      "p": "rf",
+      "ty": "regular",
+      "v": [],
+      "i": "assets/placeholder.svg"
+    },
+    {
+      "id": "2r2025mmd1",
+      "t": "2 рубля 2025 года ММД",
+      "y": 2025,
+      "d": "2 рубля",
+      "p": "rf",
+      "ty": "regular",
+      "v": [],
+      "i": "assets/placeholder.svg"
+    },
+    {
+      "id": "2r2025spmd1",
+      "t": "2 рубля 2025 года СПМД",
+      "y": 2025,
+      "d": "2 рубля",
+      "p": "rf",
+      "ty": "regular",
+      "v": [],
+      "i": "assets/placeholder.svg"
+    },
+    {
+      "id": "5r2025mmd1",
+      "t": "5 рублей 2025 года ММД",
+      "y": 2025,
+      "d": "5 рублей",
+      "p": "rf",
+      "ty": "regular",
+      "v": [],
+      "i": "assets/placeholder.svg"
+    },
+    {
+      "id": "5r2025spmd1",
+      "t": "5 рублей 2025 года СПМД",
+      "y": 2025,
+      "d": "5 рублей",
+      "p": "rf",
+      "ty": "regular",
+      "v": [],
+      "i": "assets/placeholder.svg"
+    },
+    {
+      "id": "10r2025mmd1",
+      "t": "10 рублей 2025 года ММД",
+      "y": 2025,
+      "d": "10 рублей",
+      "p": "rf",
+      "ty": "regular",
+      "v": [],
+      "i": "assets/placeholder.svg"
+    },
+    {
+      "id": "10r2025spmd1",
+      "t": "10 рублей 2025 года СПМД",
+      "y": 2025,
+      "d": "10 рублей",
+      "p": "rf",
+      "ty": "regular",
+      "v": [],
+      "i": "assets/placeholder.svg"
     }
   ],
-  "total": 4149,
+  "total": 4161,
   "variantsTotal": 2769
 }
