@@ -18,7 +18,7 @@
   комментариев (хранится в localStorage браузера, экспорт/импорт JSON),
   прогресс по категориям и списки недостающих монет.
 - `search/` — полнотекстовый поиск по каталогу (`data/search.json`).
-- `AUDIT-2026-12.md`, `AUDIT-MATRIX-REGULAR-USSR.md` и `AUDIT-2026-12-22.md` и `AUDIT-2026-12-22-50kopeek.md` и `AUDIT-2026-12-22-1ruble.md` и `AUDIT-2026-12-22-5rubley.md` и `AUDIT-2026-12-22-10rubley.md` и `AUDIT-2026-12-22-sets1991.md`, `AUDIT-2026-12-22-oldtype-1991.md`, `AUDIT-2026-12-22-1955.md` — журнал и матрица проверки каталога.
+- `AUDIT-2026-12.md`, `AUDIT-MATRIX-REGULAR-USSR.md` и `AUDIT-2026-12-22.md` и `AUDIT-2026-12-22-50kopeek.md` и `AUDIT-2026-12-22-1ruble.md` и `AUDIT-2026-12-22-5rubley.md` и `AUDIT-2026-12-22-10rubley.md` и `AUDIT-2026-12-22-sets1991.md`, `AUDIT-2026-12-22-oldtype-1991.md`, `AUDIT-2026-12-22-1955.md`, `AUDIT-2026-12-22-1956.md` — журнал и матрица проверки каталога.
 - `images/` — оптимизированные фотографии монет в WebP.
 - `assets/` — стили, скрипты и служебная графика.
 
