@@ -46309,8 +46309,28 @@
       "ty": "regular",
       "v": [],
       "i": "assets/placeholder.svg"
+    },
+    {
+      "id": "5kop2023m1",
+      "t": "5 копеек 2023 года ММД",
+      "y": 2023,
+      "d": "5 копеек",
+      "p": "rf",
+      "ty": "regular",
+      "v": [],
+      "i": "assets/placeholder.svg"
+    },
+    {
+      "id": "50kop2023m1",
+      "t": "50 копеек 2023 года ММД",
+      "y": 2023,
+      "d": "50 копеек",
+      "p": "rf",
+      "ty": "regular",
+      "v": [],
+      "i": "assets/placeholder.svg"
     }
   ],
-  "total": 4171,
+  "total": 4173,
   "variantsTotal": 2769
 }
