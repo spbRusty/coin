@@ -45958,7 +45958,7 @@
     },
     {
       "id": "2r2026mmd1",
-      "t": "2 рубля 2026 года",
+      "t": "2 рубля 2026 года ММД",
       "y": 2026,
       "d": "2 рубля",
       "p": "rf",
@@ -46209,8 +46209,108 @@
       "ty": "regular",
       "v": [],
       "i": "assets/placeholder.svg"
+    },
+    {
+      "id": "1k2026spmd1",
+      "t": "1 копейка 2026 года СПМД",
+      "y": 2026,
+      "d": "1 копейка",
+      "p": "rf",
+      "ty": "regular",
+      "v": [],
+      "i": "assets/placeholder.svg"
+    },
+    {
+      "id": "5k2026spmd1",
+      "t": "5 копеек 2026 года СПМД",
+      "y": 2026,
+      "d": "5 копеек",
+      "p": "rf",
+      "ty": "regular",
+      "v": [],
+      "i": "assets/placeholder.svg"
+    },
+    {
+      "id": "10k2026spmd1",
+      "t": "10 копеек 2026 года СПМД",
+      "y": 2026,
+      "d": "10 копеек",
+      "p": "rf",
+      "ty": "regular",
+      "v": [],
+      "i": "assets/placeholder.svg"
+    },
+    {
+      "id": "50k2026spmd1",
+      "t": "50 копеек 2026 года СПМД",
+      "y": 2026,
+      "d": "50 копеек",
+      "p": "rf",
+      "ty": "regular",
+      "v": [],
+      "i": "assets/placeholder.svg"
+    },
+    {
+      "id": "1r2026mmd1",
+      "t": "1 рубль 2026 года ММД",
+      "y": 2026,
+      "d": "1 рубль",
+      "p": "rf",
+      "ty": "regular",
+      "v": [],
+      "i": "assets/placeholder.svg"
+    },
+    {
+      "id": "1r2026spmd1",
+      "t": "1 рубль 2026 года СПМД",
+      "y": 2026,
+      "d": "1 рубль",
+      "p": "rf",
+      "ty": "regular",
+      "v": [],
+      "i": "assets/placeholder.svg"
+    },
+    {
+      "id": "2r2026spmd1",
+      "t": "2 рубля 2026 года СПМД",
+      "y": 2026,
+      "d": "2 рубля",
+      "p": "rf",
+      "ty": "regular",
+      "v": [],
+      "i": "assets/placeholder.svg"
+    },
+    {
+      "id": "5r2026mmd1",
+      "t": "5 рублей 2026 года ММД",
+      "y": 2026,
+      "d": "5 рублей",
+      "p": "rf",
+      "ty": "regular",
+      "v": [],
+      "i": "assets/placeholder.svg"
+    },
+    {
+      "id": "5r2026spmd1",
+      "t": "5 рублей 2026 года СПМД",
+      "y": 2026,
+      "d": "5 рублей",
+      "p": "rf",
+      "ty": "regular",
+      "v": [],
+      "i": "assets/placeholder.svg"
+    },
+    {
+      "id": "10r2026spmd1",
+      "t": "10 рублей 2026 года СПМД",
+      "y": 2026,
+      "d": "10 рублей",
+      "p": "rf",
+      "ty": "regular",
+      "v": [],
+      "i": "assets/placeholder.svg"
     }
   ],
-  "total": 4161,
+  "total": 4171,
   "variantsTotal": 2769
 }
