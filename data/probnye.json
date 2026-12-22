@@ -3675,6 +3675,38 @@
               "note": "В описании набора указан Ушаков—Федорин №305 (R-3), клеймо А12 на реверсе."
             }
           ]
+        },
+        {
+          "id": "uf-306-A13",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "306",
+            "rarity": "R-3"
+          },
+          "design": "Пробный рубль 1956 года с клеймом А13 на реверсе.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "rarecoins-1956-1r-uf-306-A13-au42-lot985",
+              "marks": [
+                "А13"
+              ],
+              "metal": "медно-цинковый сплав с примесью никеля",
+              "appearance": "светло-жёлтый",
+              "weight_g": 8.87,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "гладкий",
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №42, лот 985",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n42.html?list_page=33"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Указан базовый номер №306 (R-3), без звёздочки. Не объединять с дополнительным №306* / 13 (R-5)."
+            }
+          ]
         }
       ]
     },
