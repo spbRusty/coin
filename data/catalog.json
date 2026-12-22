@@ -580,7 +580,7 @@
       "p": "rf",
       "ty": "regular",
       "d": "2 рубля",
-      "n": 28
+      "n": 30
     },
     {
       "id": "rf|regular|5 рублей",
@@ -46029,8 +46029,28 @@
       "ty": "regular",
       "v": [],
       "i": "assets/placeholder.svg"
+    },
+    {
+      "id": "2r2024mmd1",
+      "t": "2 рубля 2024 года ММД",
+      "y": 2024,
+      "d": "2 рубля",
+      "p": "rf",
+      "ty": "regular",
+      "v": [],
+      "i": "assets/placeholder.svg"
+    },
+    {
+      "id": "2r2024spmd1",
+      "t": "2 рубля 2024 года СПМД",
+      "y": 2024,
+      "d": "2 рубля",
+      "p": "rf",
+      "ty": "regular",
+      "v": [],
+      "i": "assets/placeholder.svg"
     }
   ],
-  "total": 4143,
+  "total": 4145,
   "variantsTotal": 2769
 }
