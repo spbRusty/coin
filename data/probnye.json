@@ -4328,6 +4328,26 @@
               },
               "image": null,
               "imageRights": "not_cleared"
+            },
+            {
+              "id": "rarecoins-1956-10k-uf-164-A17-au42-lot990",
+              "marks": [
+                "А17"
+              ],
+              "metal": "медно-цинковый сплав",
+              "appearance": "тускло-жёлтый",
+              "weight_g": 1.75,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №42, лот 990",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n42.html?list_page=33"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Независимое описание №164 / А17; масса 1,75 г против 1,80 г в другом аукционном описании."
             }
           ]
         },
@@ -5009,6 +5029,26 @@
               "image": null,
               "imageRights": "not_cleared",
               "note": "Клеймо А16 слева от герба; Ушаков—Федорин №197, R-2."
+            },
+            {
+              "id": "rarecoins-1956-15k-uf-197-A16-au42-lot989",
+              "marks": [
+                "А16"
+              ],
+              "metal": "медно-цинковый сплав",
+              "appearance": "тёмно-жёлтый",
+              "weight_g": 2.59,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №42, лот 989",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n42.html?list_page=33"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Второе независимое аукционное описание №197 / А16; масса 2,59 г против 2,57 г у другого описанного экземпляра. Не объединять индивидуальные параметры."
             }
           ]
         },
@@ -5790,6 +5830,38 @@
               "imageRights": "not_cleared",
               "recordType": "auction",
               "note": "Клеймо А21 справа от герба; медно-никелевый сплав серо-стального цвета, 3,52 г. Ушаков—Федорин №237, R-2."
+            }
+          ]
+        },
+        {
+          "id": "uf-234-A18",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "234",
+            "rarity": "R-2"
+          },
+          "design": "Пробный вариант 20 копеек 1956 года с клеймом А18.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-20k-uf-234-A18-rarecoins42-lot988",
+              "marks": [
+                "А18"
+              ],
+              "metal": "медно-цинковый сплав с примесью свинца",
+              "appearance": "тёмно-жёлтый",
+              "weight_g": 3.45,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "рубчатый",
+              "source": {
+                "title": "Аукционный дом «Редкие монеты», аукцион №42, лот 988",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n42.html?list_page=33"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "В описании прямо указан Ушаков—Федорин №234 (R-2); индивидуальный диаметр не приведён."
             }
           ]
         }
