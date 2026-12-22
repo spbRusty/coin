@@ -3899,6 +3899,24 @@
               "imageRights": "not_cleared",
               "recordType": "auction",
               "note": "Аукцион №40, лот 980."
+            },
+            {
+              "id": "auction-1953-10k-uf-95-mm149-lot87",
+              "marks": [],
+              "metal": "медно-цинково-никелевый сплав",
+              "appearance": "не указан",
+              "weight_g": 1.59,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №149, лот 87",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=45&nominal=0&num=12&orderdirection=ASC&ordername=3&p=0&page=731&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "УФ №95 (R-2); аверс типа II, реверс типа IV."
             }
           ]
         }
@@ -4080,6 +4098,24 @@
               "imageRights": "not_cleared",
               "recordType": "auction",
               "note": "«Монеты и Медали», №103, лот 680."
+            },
+            {
+              "id": "auction-1953-15k-uf-109-mm118-lot420",
+              "marks": [],
+              "metal": "медно-цинково-никелевый сплав",
+              "appearance": "не указан",
+              "weight_g": 2.7,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №118, лот 420",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=45&nominal=0&num=12&orderdirection=ASC&ordername=3&p=0&page=731&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "УФ №109 (R-3); аверс типа I, реверс типа IV."
             }
           ]
         },
@@ -4257,6 +4293,24 @@
               "imageRights": "not_cleared",
               "recordType": "auction",
               "note": "«Редкие монеты» №4, лот 636; аверс типа II с однострочной надписью «СССР»; R-2."
+            },
+            {
+              "id": "auction-1953-20k-uf-129-mm65-lot395",
+              "marks": [],
+              "metal": "медно-цинково-никелевый сплав",
+              "appearance": "не указан",
+              "weight_g": 3.45,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №65, лот 395",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=0&material=45&nominal=0&num=28&orderdirection=ASC&ordername=4&p=0&page=53&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "УФ №129 (R-2); аверс типа II, реверс типа IV."
             }
           ]
         },
@@ -4498,6 +4552,24 @@
               },
               "image": null,
               "imageRights": "not_cleared"
+            },
+            {
+              "id": "auction-1953-50k-uf-135-mm126-lot475",
+              "marks": [],
+              "metal": "алюминиево-марганцевый сплав",
+              "appearance": "не указан",
+              "weight_g": 2.74,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №126, лот 475",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=45&nominal=0&num=12&orderdirection=ASC&ordername=3&p=0&page=595&per=270"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "УФ №135 (R-4); аверс типа I, реверс типа IIб."
             }
           ]
         },
@@ -4556,6 +4628,24 @@
               "imageRights": "not_cleared",
               "recordType": "auction",
               "note": "Аукционный комплект из восьми пробных номиналов; №144 (R-4)."
+            },
+            {
+              "id": "auction-1953-50k-uf-144-mm123-lot333",
+              "marks": [],
+              "metal": "медно-цинково-никелевый сплав",
+              "appearance": "светло-жёлтый",
+              "weight_g": 8.5,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "гладкий",
+              "source": {
+                "title": "«Монеты и Медали», аукцион №123, лоты 332–333",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=45&nominal=0&num=20&orderdirection=DESC&ordername=3&p=0&page=1&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "УФ №144 (R-4); аверс типа II, реверс типа IV."
             }
           ]
         },
@@ -4706,6 +4796,24 @@
               "imageRights": "not_cleared",
               "recordType": "auction",
               "note": "«Редкие монеты» №34, лот 876; R-4."
+            },
+            {
+              "id": "auction-1953-50k-uf-141-mm123-lot332",
+              "marks": [],
+              "metal": "медно-цинково-никелевый сплав",
+              "appearance": "серо-голубой",
+              "weight_g": 8.58,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "гладкий",
+              "source": {
+                "title": "«Монеты и Медали», аукцион №123, лоты 332–333",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=45&nominal=0&num=20&orderdirection=DESC&ordername=3&p=0&page=1&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "УФ №141 (R-4); аверс типа I, реверс типа IV."
             }
           ]
         },
