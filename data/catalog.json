@@ -573,7 +573,7 @@
       "p": "rf",
       "ty": "regular",
       "d": "1 рубль",
-      "n": 30
+      "n": 32
     },
     {
       "id": "rf|regular|2 рубля",
@@ -587,7 +587,7 @@
       "p": "rf",
       "ty": "regular",
       "d": "5 рублей",
-      "n": 27
+      "n": 29
     },
     {
       "id": "rf|regular|10 рублей",
@@ -45989,8 +45989,48 @@
       "ty": "regular",
       "v": [],
       "i": "assets/placeholder.svg"
+    },
+    {
+      "id": "1r2024mmd1",
+      "t": "1 рубль 2024 года ММД",
+      "y": 2024,
+      "d": "1 рубль",
+      "p": "rf",
+      "ty": "regular",
+      "v": [],
+      "i": "assets/placeholder.svg"
+    },
+    {
+      "id": "1r2024spmd1",
+      "t": "1 рубль 2024 года СПМД",
+      "y": 2024,
+      "d": "1 рубль",
+      "p": "rf",
+      "ty": "regular",
+      "v": [],
+      "i": "assets/placeholder.svg"
+    },
+    {
+      "id": "5r2024mmd1",
+      "t": "5 рублей 2024 года ММД",
+      "y": 2024,
+      "d": "5 рублей",
+      "p": "rf",
+      "ty": "regular",
+      "v": [],
+      "i": "assets/placeholder.svg"
+    },
+    {
+      "id": "5r2024spmd1",
+      "t": "5 рублей 2024 года СПМД",
+      "y": 2024,
+      "d": "5 рублей",
+      "p": "rf",
+      "ty": "regular",
+      "v": [],
+      "i": "assets/placeholder.svg"
     }
   ],
-  "total": 4139,
+  "total": 4143,
   "variantsTotal": 2769
 }
