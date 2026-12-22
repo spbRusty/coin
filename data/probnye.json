@@ -4547,6 +4547,24 @@
               "imageRights": "not_cleared",
               "recordType": "auction",
               "note": "УФ №128 (R-2); аверс без круговой надписи, реверс с полувенком из двух колосьев; алюминиевый сплав, 1,08 г."
+            },
+            {
+              "id": "auction-1953-20k-uf-128-mm85-lot643",
+              "marks": [],
+              "metal": "алюминиево-магниевый сплав",
+              "appearance": "не указан",
+              "weight_g": 1.01,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №85, лот 643",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=45&nominal=137&num=12&orderdirection=DESC&ordername=3&p=0&page=5&per=270"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Отдельное описание экземпляра №128: алюминиево-магниевый сплав, 1,01 г. Не объединять с экземпляром из «Редкие монеты» №40, лот 982 (1,08 г, алюминиевый сплав): различаются металл и масса."
             }
           ]
         },
