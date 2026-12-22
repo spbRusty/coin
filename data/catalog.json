@@ -46304,16 +46304,6 @@
       "i": "assets/placeholder.svg"
     },
     {
-      "id": "10r2026mmd1",
-      "t": "10 рублей 2026 года ММД",
-      "y": 2026,
-      "d": "10 рублей",
-      "p": "rf",
-      "ty": "regular",
-      "v": [],
-      "i": "assets/placeholder.svg"
-    },
-    {
       "id": "10r2026spmd1",
       "t": "10 рублей 2026 года СПМД",
       "y": 2026,
@@ -46344,6 +46334,6 @@
       "i": "assets/placeholder.svg"
     }
   ],
-  "total": 4174,
+  "total": 4173,
   "variantsTotal": 2778
 }
