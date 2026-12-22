@@ -3015,6 +3015,36 @@
               "note": "Атрибуция Ушаков—Федорин №45 (R-3); алюминиево-марганцевый сплав, 0,36 г."
             }
           ]
+        },
+        {
+          "id": "uf-41-1953",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "41",
+            "rarity": "R-5"
+          },
+          "design": "Аверс: тип I — круговая надпись вокруг герба СССР. Реверс: тип I — звезда над цифрой номинала, дата внизу.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1953-1k-uf-41-mm83-lot631",
+              "marks": [],
+              "metal": "медно-цинково-никелевый сплав",
+              "appearance": null,
+              "weight_g": 1.09,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №83, лот 631 — пробная 1 копейка 1953 года",
+                "url": "https://www.numismat.ru/au.shtml?au=83&b=0&descr=&f=0&lottype=0&material=0&nominal=0&num=12&orderdirection=ASC&ordername=1&p=0&page=15&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "УФ №41 (R-5); аверс типа I, реверс типа I; медно-цинково-никелевый сплав, 1,09 г. Старт 220 000 руб., оценка 220 000–280 000 руб., итоговая цена продажи 420 000 руб."
+            }
+          ]
         }
       ]
     },
@@ -3339,6 +3369,24 @@
               },
               "image": null,
               "imageRights": "not_cleared"
+            },
+            {
+              "id": "auction-1953-3k-uf-64-mm83-lot630",
+              "marks": [],
+              "metal": "алюминиево-марганцевый сплав",
+              "appearance": null,
+              "weight_g": 0.97,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №83, лот 630 — пробные 3 копейки 1953 года",
+                "url": "https://www.numismat.ru/au.shtml?au=83&b=0&descr=&f=0&lottype=0&material=0&nominal=0&num=12&orderdirection=ASC&ordername=1&p=0&page=15&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "УФ №64 (R-3); аверс типа I с круговой надписью, реверс типа IIб с меньшей цифрой номинала; алюминиево-марганцевый сплав, 0,97 г. Старт 700 000 руб., оценка 700 000–800 000 руб.; итог продажи в карточке не указан."
             }
           ]
         },
