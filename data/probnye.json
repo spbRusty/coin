@@ -5185,6 +5185,39 @@
               "note": "Крупный формат, толстый кружок. Аверс — штемпель II пробной монеты 5 копеек образца 1953 года; реверс — штемпель оригинального рисунка. Аукцион прямо указывает отсутствие номеров Ушакова—Федорина и Федорина VI; не присваивать номер каталога."
             }
           ]
+        },
+        {
+          "id": "uf-213-A45",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "213",
+            "rarity": "R-2"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-15k-uf-213-A45-au115-lot506",
+              "marks": [
+                "А45",
+                "3"
+              ],
+              "metal": "хромовый сплав",
+              "appearance": "чёрно-серый",
+              "weight_g": 2.46,
+              "diameter_mm": null,
+              "magnetic": true,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №115, лот 506 — 15 копеек 1956 года, №213 / А45",
+                "url": "https://www.numismat.ru/au.shtml?au=115&b=0&descr=&f=0&lottype=0&material=0&nominal=0&num=10&orderdirection=ASC&ordername=5&p=0&page=51&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Клеймо А45 слева от герба, цифра 3 справа; аверс от пробных 15 копеек 1953 года, тип II; реверс образца 1953 года, тип IV, с датой 1956. Хромовый сплав, магнитный, 2,46 г. Ушаков—Федорин №213, R-2."
+            }
+          ]
         }
       ]
     },
@@ -5660,6 +5693,103 @@
               "imageRights": "not_cleared",
               "recordType": "auction",
               "note": "Аверс от пробных 3 копеек 1953 года, тип II; клеймо А35 и цифра 2. Медно-цинково-никелевый сплав светло-серо-стального цвета, 3,52 г. R-2."
+            }
+          ]
+        },
+        {
+          "id": "uf-218-A2",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "218",
+            "rarity": "R-2"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-20k-uf-218-A2-au82-lot523",
+              "marks": [
+                "А2"
+              ],
+              "metal": "никель",
+              "appearance": "белый",
+              "weight_g": 3.58,
+              "diameter_mm": null,
+              "magnetic": true,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №82, лот 523 — 20 копеек 1956 года, №218 / А2",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=0&material=0&nominal=137&num=20&orderdirection=DESC&ordername=2&p=0&page=30&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Клеймо А2 справа от герба; никель, магнитный, 3,58 г. Ушаков—Федорин №218, R-2."
+            }
+          ]
+        },
+        {
+          "id": "uf-223-A7",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "223",
+            "rarity": "R-2"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-20k-uf-223-A7-au102-lot582",
+              "marks": [
+                "А7",
+                "44"
+              ],
+              "metal": "хром с примесью железа",
+              "appearance": "тёмно-серо-стальной",
+              "weight_g": 2.8,
+              "diameter_mm": null,
+              "magnetic": true,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №102, лот 582 — 20 копеек 1956 года, №223 / А7",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=0&material=0&nominal=137&num=20&orderdirection=DESC&ordername=2&p=0&page=30&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Клеймо А7 и номер экземпляра 44; хром с примесью железа, магнитный, 2,80 г. Ушаков—Федорин №223, R-2."
+            }
+          ]
+        },
+        {
+          "id": "uf-237-A21",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "237",
+            "rarity": "R-2"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-20k-uf-237-A21-au126-lot480",
+              "marks": [
+                "А21"
+              ],
+              "metal": "медно-никелевый сплав",
+              "appearance": "серо-стальной",
+              "weight_g": 3.52,
+              "diameter_mm": null,
+              "magnetic": false,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №126, лот 480 — 20 копеек 1956 года, №237 / А21",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=0&material=0&nominal=137&num=20&orderdirection=DESC&ordername=2&p=0&page=30&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Клеймо А21 справа от герба; медно-никелевый сплав серо-стального цвета, 3,52 г. Ушаков—Федорин №237, R-2."
             }
           ]
         }
