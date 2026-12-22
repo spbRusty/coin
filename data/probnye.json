@@ -3142,6 +3142,36 @@
               "note": "«Редкие монеты» №21, лот 953: аукцион отмечает, что экземпляр в таком сплаве не описан в каталоге; штемпель отнесён к №54 (R-3). Не смешивать с ранее учтённым железо-хромо-никелевым экземпляром."
             }
           ]
+        },
+        {
+          "id": "uf-55-1953",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "55",
+            "rarity": "R-3"
+          },
+          "design": "Пробные 2 копейки 1953 года: аверс типа I с круговой надписью вокруг герба СССР.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1953-2k-uf-55-au4-lot637",
+              "marks": [],
+              "metal": "алюминиево-марганцевый сплав",
+              "appearance": "белый",
+              "weight_g": 0.63,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Редкие монеты», аукцион №4, лоты 636–637",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n4.html?list_page=22"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "«Редкие монеты» №4, лот 637; аверс типа I; R-3."
+            }
+          ]
         }
       ]
     },
@@ -3225,6 +3255,24 @@
               "imageRights": "not_cleared",
               "recordType": "auction",
               "note": "«Редкие монеты» №21, лот 952; R-3."
+            },
+            {
+              "id": "auction-1953-3k-uf-67-au110-lot738",
+              "marks": [],
+              "metal": "медно-цинково-никелевый сплав",
+              "appearance": "светло-жёлтый",
+              "weight_g": 3.25,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №110, лот 738",
+                "url": "https://numismat.ru/au.shtml?au=110&b=0&descr=&f=0&lottype=0&material=0&nominal=0&num=44&orderdirection=ASC&ordername=5&p=0&page=3&per=270"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "«Монеты и Медали» №110, лот 738; аверс типа II, реверс типа II; R-3."
             }
           ]
         },
@@ -3303,6 +3351,42 @@
               "imageRights": "not_cleared",
               "recordType": "auction",
               "note": "«Редкие монеты» №6, лот 751."
+            },
+            {
+              "id": "auction-1953-3k-uf-68-au11-lot788",
+              "marks": [],
+              "metal": "медно-цинково-никелевый сплав",
+              "appearance": "серо-голубой",
+              "weight_g": 3.25,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Редкие монеты», аукцион №11, лот 788",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n11/sssr/788_3_kopeiki.html"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "«Редкие монеты» №11, лот 788; аверс типа I, реверс типа II; R-2."
+            },
+            {
+              "id": "auction-1953-3k-uf-68-au15-lot603",
+              "marks": [],
+              "metal": "медно-цинково-никелевый сплав",
+              "appearance": "серо-голубой",
+              "weight_g": 3.25,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Редкие монеты», аукцион №15, лот 603",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n15.html?list_page=21"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "«Редкие монеты» №15, лот 603; аверс типа I, реверс типа II; R-2."
             }
           ]
         }
@@ -4047,6 +4131,24 @@
               "imageRights": "not_cleared",
               "recordType": "auction",
               "note": "«Монеты и Медали», №88, лот 569: на аверсе вручную нанесена цифра «3» справа от герба."
+            },
+            {
+              "id": "auction-1953-20k-uf-129-au4-lot636",
+              "marks": [],
+              "metal": "медно-цинково-никелевый сплав",
+              "appearance": "светло-жёлтый",
+              "weight_g": 3.59,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Редкие монеты», аукцион №4, лоты 636–637",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n4.html?list_page=22"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "«Редкие монеты» №4, лот 636; аверс типа II с однострочной надписью «СССР»; R-2."
             }
           ]
         },
@@ -4143,6 +4245,24 @@
               "imageRights": "not_cleared",
               "recordType": "auction",
               "note": "«Монеты и Медали», №88, лот 570; дополнительное аукционное свидетельство №118."
+            },
+            {
+              "id": "auction-1953-20k-uf-118-au43-lot1037",
+              "marks": [],
+              "metal": "магниевый сплав с примесью марганца",
+              "appearance": "не указан",
+              "weight_g": 0.71,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "рубчатый",
+              "source": {
+                "title": "«Редкие монеты», аукцион №43, лот 1037",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n43.html?list_page=35"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "«Редкие монеты» №43, лот 1037; технологическая проба, испытания в агрессивных средах; R-2."
             }
           ]
         },
