@@ -46069,8 +46069,28 @@
       "ty": "regular",
       "v": [],
       "i": "assets/placeholder.svg"
+    },
+    {
+      "id": "5k2024mmd1",
+      "t": "5 копеек 2024 года ММД",
+      "y": 2024,
+      "d": "5 копеек",
+      "p": "rf",
+      "ty": "regular",
+      "v": [],
+      "i": "assets/placeholder.svg"
+    },
+    {
+      "id": "5k2024spmd1",
+      "t": "5 копеек 2024 года СПМД",
+      "y": 2024,
+      "d": "5 копеек",
+      "p": "rf",
+      "ty": "regular",
+      "v": [],
+      "i": "assets/placeholder.svg"
     }
   ],
-  "total": 4147,
+  "total": 4149,
   "variantsTotal": 2769
 }
