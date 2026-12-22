@@ -4282,6 +4282,36 @@
               "note": "«Редкие монеты» №34, лот 876; R-4."
             }
           ]
+        },
+        {
+          "id": "uf-138-1953",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "138",
+            "rarity": "R-5"
+          },
+          "design": "Пробные 50 копеек 1953 года: аверс типа I с круговой надписью; реверс типа IV с полувенком из двух колосьев и декоративной ракушкой.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1953-50k-uf-138-au123-lot331",
+              "marks": [],
+              "metal": "железо-хромо-никелевый сплав",
+              "appearance": "серо-стальной",
+              "weight_g": 7.78,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "гладкий",
+              "source": {
+                "title": "«Монеты и Медали», аукцион №123, лот 331",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=0&nominal=0&num=50&orderdirection=DESC&ordername=2&p=0&page=191&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аверс типа I; реверс типа IV; гладкий гурт; Ушаков—Федорин №138 (R-5)."
+            }
+          ]
         }
       ]
     },
