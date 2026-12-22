@@ -207,6 +207,23 @@
         delete state.items[oldId1991Five];
         try { window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
       }
+      // Объединение старой карточки 10 рублей 1991 «ГКЧП» с основной записью вариантов ЛМД/ММД.
+      var oldId1991TenRuble = '1febee01f6';
+      var newId1991TenRuble = 'c3dd4c9983';
+      if (state.items && state.items[oldId1991TenRuble]) {
+        var oldEntry1991TenRuble = state.items[oldId1991TenRuble];
+        var currentEntry1991TenRuble = state.items[newId1991TenRuble];
+        if (!currentEntry1991TenRuble) state.items[newId1991TenRuble] = oldEntry1991TenRuble;
+        else {
+          currentEntry1991TenRuble.comment = currentEntry1991TenRuble.comment || oldEntry1991TenRuble.comment || '';
+          currentEntry1991TenRuble.variants = currentEntry1991TenRuble.variants || {};
+          Object.keys(oldEntry1991TenRuble.variants || {}).forEach(function (key) {
+            if (!currentEntry1991TenRuble.variants[key]) currentEntry1991TenRuble.variants[key] = oldEntry1991TenRuble.variants[key];
+          });
+        }
+        delete state.items[oldId1991TenRuble];
+        try { window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+      }
       return state;
     } catch (e) {
       return emptyState();
