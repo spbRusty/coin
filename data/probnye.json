@@ -3176,6 +3176,24 @@
               "imageRights": "not_cleared",
               "recordType": "auction",
               "note": "«Монеты и Медали» №68, лот 313; R-3."
+            },
+            {
+              "id": "auction-1953-2k-uf-57-mm139-lot423",
+              "marks": [],
+              "metal": "медно-цинково-никелевый сплав",
+              "appearance": null,
+              "weight_g": 1.77,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №139, лот 423 — пробные 2 копейки 1953 года",
+                "url": "https://www.numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=0&material=45&nominal=0&num=20&orderdirection=DESC&ordername=2&p=0&page=224&per=270"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "УФ №57 (R-3), аверс типа I и реверс типа II; масса 1,77 г. Сопоставить с экземпляром №68, лот 313 (1,88 г): разница массы может указывать на другой экземпляр, но фото-сверка не выполнена."
             }
           ]
         },
@@ -3549,6 +3567,24 @@
               "imageRights": "not_cleared",
               "recordType": "auction",
               "note": "Тот же тип и масса 2,70 г повторно описаны в каталоге аукциона №131, лот 443. Пока не считаю второе описание отдельным экземпляром: совпадают атрибуция, металл и масса; возможный повторный проход требует сверки фотографий."
+            },
+            {
+              "id": "auction-1953-3k-uf-63-mm68-lot310",
+              "marks": [],
+              "metal": "железо-хромо-никелевый сплав",
+              "appearance": null,
+              "weight_g": 2.85,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №68, лот 310 — пробные 3 копейки 1953 года",
+                "url": "https://www.numismat.ru/au.shtml?au=68&b=0&descr=&f=0&lottype=0&material=0&nominal=0&num=44&orderdirection=ASC&ordername=1&p=0&page=3&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "УФ №63 (R-3), аверс и реверс типа II. Масса 2,85 г; отличается от экземпляра №129, лот 491 (2,70 г), поэтому внесён как отдельное аукционное свидетельство."
             }
           ]
         }
@@ -3762,6 +3798,36 @@
               "imageRights": "not_cleared",
               "recordType": "auction",
               "note": "«Редкие монеты» №21, лот 951; R-4."
+            }
+          ]
+        },
+        {
+          "id": "uf-76-1953",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "76",
+            "rarity": "R-3"
+          },
+          "design": "Аверс: тип I — круговая надпись вокруг герба СССР. Реверс: тип II — дата под серпом и молотом, широкая цифра 5. Медно-цинково-никелевый сплав светло-жёлтого цвета; гурт рубчатый.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1953-5k-uf-76-mm89-lot601",
+              "marks": [],
+              "metal": "медно-цинково-никелевый сплав",
+              "appearance": null,
+              "weight_g": 5.44,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №89, лот 601 — пробные 5 копеек 1953 года",
+                "url": "https://numismat.ru/au.shtml?au=89&b=0&descr=&f=0&lottype=0&material=0&nominal=0&num=12&orderdirection=ASC&ordername=5&p=0&page=51&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "УФ №76 (R-3); светло-жёлтый медно-цинково-никелевый сплав, 5,44 г, рубчатый гурт."
             }
           ]
         }
