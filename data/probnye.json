@@ -9887,6 +9887,66 @@
               "note": "Дополнительный номер; аукцион называет вариант неопубликованным в нумизматической литературе на момент описания."
             }
           ]
+        },
+        {
+          "id": "uf-362",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "362",
+            "rarity": "R-5"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-3r-uf-362-unmarked",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": "светло-серый",
+              "weight_g": 14.67,
+              "diameter_mm": null,
+              "magnetic": false,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №136, лот 436",
+                "url": "https://www.numismat.ru/au.shtml?au=136&b=0&descr=&f=0&lottype=0&material=0&nominal=0&num=10&orderdirection=ASC&ordername=5&p=0&page=44&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "Без клейма номера сплава; реверс с увеличенным размером герба. Аукцион указывает Ушаков—Федорин №362, R-5."
+            }
+          ]
+        },
+        {
+          "id": "uf-368-star",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "368*",
+            "rarity": "R-5"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-3r-uf-368-star-13",
+              "marks": [
+                "13"
+              ],
+              "metal": "медно-цинковый сплав с примесью никеля",
+              "appearance": "светло-жёлтый",
+              "weight_g": 14.82,
+              "diameter_mm": null,
+              "magnetic": false,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №97, лот 468",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=0&nominal=155&num=12&orderdirection=ASC&ordername=3&p=0&page=11&per=270"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "Надчекан номера сплава 13 без буквенного индекса А; Ушаков—Федорин №368*, дополнительное примечание, R-5."
+            }
+          ]
         }
       ]
     },
@@ -9984,6 +10044,65 @@
               },
               "image": null,
               "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-387-star",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "387*",
+            "rarity": "R-5"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-5r-uf-387-star-13",
+              "marks": [
+                "13"
+              ],
+              "metal": "медно-цинковый сплав с примесью никеля",
+              "appearance": "светло-жёлтый",
+              "weight_g": 17.09,
+              "diameter_mm": null,
+              "magnetic": false,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №97, лот 467",
+                "url": "https://www.numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=0&material=45&nominal=0&num=44&orderdirection=ASC&ordername=4&p=0&page=87&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "Надчекан номера сплава 13 без буквенного индекса А; Ушаков—Федорин №387*, дополнительное примечание, R-5."
+            }
+          ]
+        },
+        {
+          "id": "uncat-1956-5r-large-format",
+          "catalogue": {
+            "name": "Без номера Ушакова—Федорина",
+            "number": "крупноформатный вариант"
+          },
+          "design": null,
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1956-5r-large-format-auction115",
+              "marks": [],
+              "metal": "алюминий",
+              "appearance": "серебристый",
+              "weight_g": 6.92,
+              "diameter_mm": 37,
+              "magnetic": false,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №115, лот 498",
+                "url": "https://www.numismat.ru/au.shtml?au=115&b=0&descr=&f=0&lottype=0&material=0&nominal=0&num=10&orderdirection=ASC&ordername=5&p=0&page=50&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "Крупноформатная пробная монета с толстым кружком; оригинальные рисунки обеих сторон, цифры даты раздвинуты. Аукцион указывает отсутствие номеров Ушакова—Федорина и Федорина VI."
             }
           ]
         }
