@@ -5054,6 +5054,24 @@
               "imageRights": "not_cleared",
               "recordType": "auction",
               "note": "«Монеты и Медали», №107, лот 610."
+            },
+            {
+              "id": "auction-1953-50k-uf-136-mm149-lot82",
+              "marks": [],
+              "metal": "медно-цинково-никелевый сплав",
+              "appearance": null,
+              "weight_g": 8.21,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №149, лот 82",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=0&material=0&nominal=145&num=44&orderdirection=DESC&ordername=4&p=0&page=24&per=270"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Отдельный лот №149/82, масса 8,21 г. В том же аукционе отдельно выставлен лот №81 (8,43 г); это разные лоты. Лот №82 добавлен как отдельный аукционный экземпляр; данные по внешнему виду и гурту не указаны."
             }
           ]
         },
