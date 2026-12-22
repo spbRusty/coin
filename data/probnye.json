@@ -2869,6 +2869,24 @@
               "imageRights": "not_cleared",
               "recordType": "auction",
               "note": "Аукцион №40, лот 984."
+            },
+            {
+              "id": "auction-1953-1k-uf-44-au21-lot954",
+              "marks": [],
+              "metal": "железо-хромо-никелевый сплав",
+              "appearance": "не указан",
+              "weight_g": 0.95,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Редкие монеты», аукцион №21, лоты 945–954",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n21.html?list_page=32"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "«Редкие монеты» №21, лот 954; R-3."
             }
           ]
         },
@@ -3104,6 +3122,24 @@
               "imageRights": "not_cleared",
               "recordType": "auction",
               "note": "«Монеты и Медали» №68, лот 312; R-3."
+            },
+            {
+              "id": "auction-1953-2k-uf-54-au21-lot953",
+              "marks": [],
+              "metal": "медно-цинково-никелевый сплав",
+              "appearance": "не указан",
+              "weight_g": 2.07,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Редкие монеты», аукцион №21, лоты 945–954",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n21.html?list_page=32"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "«Редкие монеты» №21, лот 953: аукцион отмечает, что экземпляр в таком сплаве не описан в каталоге; штемпель отнесён к №54 (R-3). Не смешивать с ранее учтённым железо-хромо-никелевым экземпляром."
             }
           ]
         }
@@ -3171,6 +3207,24 @@
               "imageRights": "not_cleared",
               "recordType": "auction",
               "note": "Аукционный комплект из восьми пробных номиналов; №67 (R-3)."
+            },
+            {
+              "id": "auction-1953-3k-uf-67-au21-lot952",
+              "marks": [],
+              "metal": "медно-цинково-никелевый сплав",
+              "appearance": "светло-жёлтый",
+              "weight_g": 3.26,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Редкие монеты», аукцион №21, лоты 945–954",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n21.html?list_page=32"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "«Редкие монеты» №21, лот 952; R-3."
             }
           ]
         },
@@ -3416,6 +3470,36 @@
               "note": "«Монеты и Медали», №65, лот 398."
             }
           ]
+        },
+        {
+          "id": "uf-73-1953",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "73",
+            "rarity": "R-4"
+          },
+          "design": "Пробные 5 копеек 1953 года; вариант Ушаков—Федорин №73.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1953-5k-uf-73-au21-lot951",
+              "marks": [],
+              "metal": "железо-хромо-никелевый сплав",
+              "appearance": "не указан",
+              "weight_g": 4.52,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Редкие монеты», аукцион №21, лоты 945–954",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n21.html?list_page=32"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "«Редкие монеты» №21, лот 951; R-4."
+            }
+          ]
         }
       ]
     },
@@ -3487,6 +3571,24 @@
               "imageRights": "not_cleared",
               "recordType": "auction",
               "note": "«Монеты и Медали» №65, лот 396; аверс типа I, реверс типа IIб с датой в картуше."
+            },
+            {
+              "id": "auction-1953-10k-uf-86-au34-lot877",
+              "marks": [],
+              "metal": "алюминиево-марганцевый сплав",
+              "appearance": "не указан",
+              "weight_g": 0.48,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "рубчатый",
+              "source": {
+                "title": "«Редкие монеты», аукцион №21, лоты 945–954",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n21.html?list_page=32"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "«Редкие монеты» №34, лот 877; R-4."
             }
           ]
         },
@@ -3678,6 +3780,24 @@
               "imageRights": "not_cleared",
               "recordType": "auction",
               "note": "Аукцион указывает №111 (R-2); масса ранее внесённого экземпляра SovMint — 2,55 г."
+            },
+            {
+              "id": "auction-1953-15k-uf-111-au21-lot949",
+              "marks": [],
+              "metal": "медно-цинково-никелевый сплав",
+              "appearance": "светло-жёлтый",
+              "weight_g": 2.66,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Редкие монеты», аукцион №21, лоты 945–954",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n21.html?list_page=32"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "«Редкие монеты» №21, лот 949; R-2."
             }
           ]
         },
@@ -3957,6 +4077,24 @@
               "imageRights": "not_cleared",
               "recordType": "auction",
               "note": "Аукцион №40, лот 975."
+            },
+            {
+              "id": "auction-1953-20k-uf-130-au21-lot948",
+              "marks": [],
+              "metal": "медно-цинково-никелевый сплав",
+              "appearance": "серо-голубой",
+              "weight_g": 3.61,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Редкие монеты», аукцион №21, лоты 945–954",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n21.html?list_page=32"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "«Редкие монеты» №21, лот 948; R-2."
             }
           ]
         },
@@ -4035,6 +4173,66 @@
               "imageRights": "not_cleared",
               "recordType": "auction",
               "note": "«Монеты и Медали», комплект №435."
+            }
+          ]
+        },
+        {
+          "id": "uf-124-1953",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "124",
+            "rarity": "R-3"
+          },
+          "design": "Пробные 20 копеек 1953 года; вокруг герба СССР проходит двойная мелкоперегородчатая линия.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1953-20k-uf-124-au21-lot946",
+              "marks": [],
+              "metal": "алюминиево-марганцевый сплав",
+              "appearance": "не указан",
+              "weight_g": 1.12,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Редкие монеты», аукцион №21, лоты 945–954",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n21.html?list_page=32"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "«Редкие монеты» №21, лот 946; аверс с двойной мелкоперегородчатой линией вокруг герба; R-3."
+            }
+          ]
+        },
+        {
+          "id": "uf-125-1953",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "125",
+            "rarity": "R-3"
+          },
+          "design": "Пробные 20 копеек 1953 года; вокруг герба СССР проходит двойная мелкоперегородчатая линия.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1953-20k-uf-125-au21-lot947",
+              "marks": [],
+              "metal": "медно-цинково-никелевый сплав",
+              "appearance": "жёлтый",
+              "weight_g": 3.59,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Редкие монеты», аукцион №21, лоты 945–954",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n21.html?list_page=32"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "«Редкие монеты» №21, лот 947; аверс с двойной мелкоперегородчатой линией вокруг герба; R-3."
             }
           ]
         }
@@ -4310,6 +4508,36 @@
               "imageRights": "not_cleared",
               "recordType": "auction",
               "note": "Аверс типа I; реверс типа IV; гладкий гурт; Ушаков—Федорин №138 (R-5)."
+            }
+          ]
+        },
+        {
+          "id": "uf-145-1953",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "145",
+            "rarity": "R-4"
+          },
+          "design": "Пробные 50 копеек 1953 года; вариант Ушаков—Федорин №145.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1953-50k-uf-145-au21-lot945",
+              "marks": [],
+              "metal": "медно-цинково-никелевый сплав",
+              "appearance": "серо-голубой",
+              "weight_g": 8.66,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Редкие монеты», аукцион №21, лоты 945–954",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n21.html?list_page=32"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "«Редкие монеты» №21, лот 945; R-4."
             }
           ]
         }
