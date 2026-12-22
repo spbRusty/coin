@@ -4235,6 +4235,23 @@
               "image": null,
               "imageRights": "not_cleared",
               "note": "Редкая пробная монета без клейма номера сплава; источник указывает Федорин №147, Р-4."
+            },
+            {
+              "id": "auction-1956-10k-uf-147-auction83",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": 1.66,
+              "diameter_mm": null,
+              "magnetic": false,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №83, лот 633",
+                "url": "https://www.numismat.ru/au.shtml?au=83&b=0&descr=&f=0&lottype=0&material=0&nominal=0&num=12&orderdirection=ASC&ordername=1&p=0&page=18&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "note": "Второй документированный экземпляр того же Федорин №147 без клейма; аукционная масса 1,66 г против 1,73 г у экземпляра аукциона №129."
             }
           ]
         },
