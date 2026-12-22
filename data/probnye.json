@@ -4405,6 +4405,24 @@
               },
               "image": null,
               "imageRights": "not_cleared"
+            },
+            {
+              "id": "auction-1953-20k-uf-119-mm83-lot629",
+              "marks": [],
+              "metal": "алюминиево-марганцевый сплав",
+              "appearance": null,
+              "weight_g": 1.02,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №83, лот 629 — пробные 20 копеек 1953 года",
+                "url": "https://www.numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=0&material=45&nominal=137&num=20&orderdirection=DESC&ordername=2&p=0&page=32&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "УФ №119 (R-4); аверс типа I с круговой надписью, реверс типа IIб с датой в картуше и мелкоштриховым ободком; алюминиево-марганцевый сплав, 1,02 г. Старт 700 000 руб., оценка 700 000–800 000 руб.; итог продажи в карточке не указан. Не смешивать с записью SovMint массой 0,59 г."
             }
           ]
         },
