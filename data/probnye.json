@@ -4097,25 +4097,7 @@
               "image": null,
               "imageRights": "not_cleared",
               "recordType": "auction",
-              "note": "«Монеты и Медали», №103, лот 680."
-            },
-            {
-              "id": "auction-1953-15k-uf-109-mm118-lot420",
-              "marks": [],
-              "metal": "медно-цинково-никелевый сплав",
-              "appearance": "не указан",
-              "weight_g": 2.7,
-              "diameter_mm": null,
-              "magnetic": null,
-              "edge": null,
-              "source": {
-                "title": "«Монеты и Медали», аукцион №118, лот 420",
-                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=45&nominal=0&num=12&orderdirection=ASC&ordername=3&p=0&page=731&per=0"
-              },
-              "image": null,
-              "imageRights": "not_cleared",
-              "recordType": "auction",
-              "note": "УФ №109 (R-3); аверс типа I, реверс типа IV."
+              "note": "«Монеты и Медали», №103, лот 680. Повторное описание того же сочетания и той же массы 2,70 г опубликовано в «Монеты и Медали» №118, лот 420; отдельно не учитывается как новый экземпляр."
             }
           ]
         },
@@ -4305,7 +4287,7 @@
               "edge": null,
               "source": {
                 "title": "«Монеты и Медали», аукцион №65, лот 395",
-                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=0&material=45&nominal=0&num=28&orderdirection=ASC&ordername=4&p=0&page=53&per=0"
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=45&nominal=0&num=12&orderdirection=ASC&ordername=3&p=0&page=717&per=0"
               },
               "image": null,
               "imageRights": "not_cleared",
@@ -4627,25 +4609,7 @@
               "image": null,
               "imageRights": "not_cleared",
               "recordType": "auction",
-              "note": "Аукционный комплект из восьми пробных номиналов; №144 (R-4)."
-            },
-            {
-              "id": "auction-1953-50k-uf-144-mm123-lot333",
-              "marks": [],
-              "metal": "медно-цинково-никелевый сплав",
-              "appearance": "светло-жёлтый",
-              "weight_g": 8.5,
-              "diameter_mm": null,
-              "magnetic": null,
-              "edge": "гладкий",
-              "source": {
-                "title": "«Монеты и Медали», аукцион №123, лоты 332–333",
-                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=45&nominal=0&num=20&orderdirection=DESC&ordername=3&p=0&page=1&per=0"
-              },
-              "image": null,
-              "imageRights": "not_cleared",
-              "recordType": "auction",
-              "note": "УФ №144 (R-4); аверс типа II, реверс типа IV."
+              "note": "Аукционный комплект из восьми пробных номиналов; №144 (R-4). В «Монеты и Медали» №123, лот 333 опубликовано совпадающее описание того же варианта и массы 8,50 г; отдельным экземпляром не считается."
             }
           ]
         },
