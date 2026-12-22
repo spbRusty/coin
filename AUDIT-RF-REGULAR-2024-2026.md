@@ -181,3 +181,10 @@ ANUMIS выделяет три отдельные позиции: обычная
 ANUMIS включает отдельные позиции 1 рубля 2018 ММД и 2 рублей 2018 ММД с пометкой «немагнитная», без текущей аукционной оценки. Архив монет приводит исторический проход 1 рубля — 8 748 ₽ AU (28.02.2019), масса 3,10 г, диаметр 21 мм; для 2 рублей — 13 999 ₽ MS (14.04.2022). По материалу 2 рублей источники расходятся: Raritetus пишет об остатках нейзильберовых заготовок, архив — о стали. В карточках это отмечено как спорная атрибуция; такие экземпляры требуют проверки и не должны смешиваться с обычной ходячкой.
 
 Источники: https://www.numizmatix.ru/collector/russia/regular/ ; https://www.arhivmonet.ru/cennik/2018/russia1-2018-1_rubl_-mmd-nemagnitnaya-St-AU.htm ; https://www.arhivmonet.ru/cennik/2018/russia1-2018-2_rubly-mmd-nemagnitnaya-St-MS.htm ; https://www.raritetus.ru/texts/2-rublja-2018-goda/ .
+
+
+## Дополнение: редкие исполнения 2016 года
+
+В таблице ANUMIS есть отдельные позиции 1 рубля 2016 ММД немагнитного и 5 рублей 2016 ММД немагнитных; для 2 рублей 2016 СПМД указана пробная чеканка без цены. Добавлены сведения в карточки. 1 рубль: ANUMIS XF около 6 130 ₽, Архив монет — проход 8 832 ₽ MS (22.08.2024); источники спорят о материале и параметрах (сталь 3,10 г/21 мм против медно-никелевого сплава 3,21 г/20,5 мм). 5 рублей: Архив монет указывает 6,45 г, но цена ANUMIS отсутствует. 2 рубля СПМД — пробный чекан, не поступавший в обращение, без подтверждённой оценки.
+
+Источники: https://www.numizmatix.ru/collector/russia/regular/ ; https://www.arhivmonet.ru/cennik/2016/russia1-2016-1_rubl_-mmd-nemagnitnaya-St-MS.htm ; https://albonumismatico.com/21224-1-rubl-2016-mmd-nemagitnyj ; https://www.arhivmonet.ru/cennik/2016/russia1-2016-5_rublej-mmd-nemagnitnaya-St-MS.htm ; https://www.arhivmonet.ru/cennik/2016/russia1-2016-2_rubly-spmd-probnyy_chekan-St-MS.htm .
