@@ -273,7 +273,7 @@
         var fix = corrections[coin.id];
         if (fix) { coin.v = fix.v; if (fix.ty) coin.ty = fix.ty; coin.s = fix.s; coin.h = (coin.t + ' СССР регулярные ' + fix.h).toLowerCase(); }
       });
-      var retiredIds = { '69c981c96b': true, 'e483af45f8': true, '4a704edccb': true, '1fd96fd82f': true, 'b7a7867f58': true, '558fd81a15': true, '268d68e4e1': true, '8b071f28ac': true, 'd90f282794': true, '9609c9455c': true, 'cd70137030': true, '7ef07c5b46': true, 'adfe7880fa': true, '53241f8656': true, 'befd205a76': true, 'b8f80f2587': true };
+      var retiredIds = { '69c981c96b': true, 'e483af45f8': true, '4a704edccb': true, '1fd96fd82f': true, 'b7a7867f58': true, '558fd81a15': true, '268d68e4e1': true, '8b071f28ac': true, 'd90f282794': true, '9609c9455c': true, 'cd70137030': true, '7ef07c5b46': true, 'adfe7880fa': true, '53241f8656': true, 'befd205a76': true, 'b8f80f2587': true, '5127d0e5da': true, '70a1062570': true, 'e8802307e3': true, '1830b13f1e': true, '1febee01f6': true };
       var list = data.coins.filter(function (c) { return c.ty !== 'redirect' && !retiredIds[c.id]; });
       if (period) list = list.filter(function (c) { return c.p === period; });
       if (type) list = list.filter(function (c) { return c.ty === type; });
