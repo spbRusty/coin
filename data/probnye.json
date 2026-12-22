@@ -4091,6 +4091,24 @@
               "imageRights": "not_cleared",
               "recordType": "auction",
               "note": "УФ №95 (R-2); аверс типа II, реверс типа IV."
+            },
+            {
+              "id": "auction-1953-10k-uf-95-mm68-lot307",
+              "marks": [],
+              "metal": "медно-цинково-никелевый сплав",
+              "appearance": null,
+              "weight_g": 1.61,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №68, лот 307",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=0&nominal=130&num=12&orderdirection=ASC&ordername=3&p=0&page=276&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "УФ №95 (R-2); аверс типа II, реверс типа IV, масса 1,61 г."
             }
           ]
         }
@@ -4367,6 +4385,24 @@
               },
               "image": null,
               "imageRights": "not_cleared"
+            },
+            {
+              "id": "auction-1953-20k-uf-128-mm62-lot395",
+              "marks": [],
+              "metal": "алюминиевый сплав",
+              "appearance": null,
+              "weight_g": 1.08,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №62, лот 395",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=0&nominal=137&num=12&orderdirection=DESC&ordername=3&p=0&page=10&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "УФ №128 (R-2); аверс без круговой надписи, реверс с полувенком из двух колосьев; алюминиевый сплав, 1,08 г."
             }
           ]
         },
