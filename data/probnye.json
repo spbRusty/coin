@@ -3537,6 +3537,24 @@
               "imageRights": "not_cleared",
               "recordType": "auction",
               "note": "«Редкие монеты» №15, лот 603; аверс типа I, реверс типа II; R-2."
+            },
+            {
+              "id": "auction-1953-3k-uf-68-mm68-lot311",
+              "marks": [],
+              "metal": "медно-цинково-никелевый сплав",
+              "appearance": null,
+              "weight_g": 3.28,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №68, лот 311 — пробные 3 копейки 1953 года",
+                "url": "https://www.numismat.ru/au.shtml?au=68&b=0&descr=&f=0&lottype=0&material=0&nominal=0&num=44&orderdirection=ASC&ordername=1&p=0&page=3&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "УФ №68 (R-2); аверс типа I с круговой надписью, реверс типа II; масса 3,28 г. «Монеты и Медали», №68, лот 311."
             }
           ]
         },
