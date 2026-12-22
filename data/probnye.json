@@ -5551,7 +5551,7 @@
               "metal": "медь",
               "appearance": null,
               "weight_g": 3.45,
-              "diameter_mm": 21,
+              "diameter_mm": null,
               "magnetic": false,
               "edge": "гладкий",
               "source": {
@@ -5583,7 +5583,7 @@
               "metal": "медно-цинковый сплав",
               "appearance": null,
               "weight_g": 3.13,
-              "diameter_mm": 21,
+              "diameter_mm": null,
               "magnetic": false,
               "edge": "гладкий",
               "source": {
@@ -5616,7 +5616,7 @@
               "metal": "железо, плакированное медно-никелевым сплавом",
               "appearance": null,
               "weight_g": 3.13,
-              "diameter_mm": 21,
+              "diameter_mm": null,
               "magnetic": true,
               "edge": "гладкий",
               "source": {
@@ -5649,7 +5649,7 @@
               "metal": "медно-цинково-никелевый сплав",
               "appearance": null,
               "weight_g": 3.52,
-              "diameter_mm": 21,
+              "diameter_mm": null,
               "magnetic": false,
               "edge": "гладкий",
               "source": {
@@ -6757,7 +6757,7 @@
               "metal": "нержавеющая сталь",
               "appearance": "белая",
               "weight_g": 4,
-              "diameter_mm": 28,
+              "diameter_mm": null,
               "magnetic": true,
               "edge": "гладкий",
               "source": {
