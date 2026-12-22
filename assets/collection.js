@@ -190,6 +190,23 @@
         delete state.items[oldId1991Ruble];
         try { window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
       }
+      // Объединение старой карточки 5 рублей 1991 «ГКЧП» с основной записью ЛМД/ММД.
+      var oldId1991Five = '1830b13f1e';
+      var newId1991Five = '8a2d9742f3';
+      if (state.items && state.items[oldId1991Five]) {
+        var oldEntry1991Five = state.items[oldId1991Five];
+        var currentEntry1991Five = state.items[newId1991Five];
+        if (!currentEntry1991Five) state.items[newId1991Five] = oldEntry1991Five;
+        else {
+          currentEntry1991Five.comment = currentEntry1991Five.comment || oldEntry1991Five.comment || '';
+          currentEntry1991Five.variants = currentEntry1991Five.variants || {};
+          Object.keys(oldEntry1991Five.variants || {}).forEach(function (key) {
+            if (!currentEntry1991Five.variants[key]) currentEntry1991Five.variants[key] = oldEntry1991Five.variants[key];
+          });
+        }
+        delete state.items[oldId1991Five];
+        try { window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+      }
       return state;
     } catch (e) {
       return emptyState();
