@@ -4386,6 +4386,23 @@
               "imageRights": "not_cleared",
               "recordType": "auction",
               "note": "«Монеты и Медали», комплект №435."
+            },
+            {
+              "id": "auction-1953-15k-uf-101-mm153-lot333",
+              "marks": [],
+              "metal": "медно-цинково-никелевый сплав",
+              "weight_g": 2.71,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "рубчатый",
+              "source": {
+                "title": "«Монеты и Медали», аукцион №153, лот 333",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=0&nominal=134&num=20&orderdirection=DESC&ordername=2&p=0&page=26&per=270"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аукцион №153, лот 333. Масса 2,71 г; отдельное аукционное описание от комплекта №435/435 (2,72 г), фото-сверка не выполнена."
             }
           ]
         },
@@ -4446,6 +4463,23 @@
               "imageRights": "not_cleared",
               "recordType": "auction",
               "note": "«Монеты и Медали», №68, лот 306."
+            },
+            {
+              "id": "auction-1953-15k-uf-112-mm149-lot85",
+              "marks": [],
+              "metal": "медно-цинково-никелевый сплав",
+              "weight_g": 2.76,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "рубчатый",
+              "source": {
+                "title": "«Монеты и Медали», аукцион №149, лот 85",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=45&nominal=0&num=28&orderdirection=DESC&ordername=2&p=0&page=163&per=270"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Аукцион №149, лот 85. Масса 2,76 г; отдельный экземпляр от №68/306 (2,32 г)."
             }
           ]
         }
