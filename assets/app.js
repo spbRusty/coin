@@ -317,7 +317,8 @@
       list.forEach(function (c) {
         var card = document.createElement('article');
         card.className = 'coin-card';
-        var img = c.i ? '<img src="' + prefix + c.i + '" alt="' + escHtml(c.t) + '" loading="lazy">' : '<img src="' + prefix + 'assets/placeholder.svg" alt="Нет фотографии" loading="lazy">';
+        var imageSrc = c.i ? (/^https?:\/\//i.test(c.i) ? c.i : prefix + c.i) : prefix + 'assets/placeholder.svg';
+        var img = '<img src="' + escHtml(imageSrc) + '" alt="' + escHtml(c.t) + '" loading="lazy">';
         var badges = '';
         if (c.ty && c.ty !== 'regular' && typeBadgeNames[c.ty]) {
           badges += '<span class="badge badge-type badge-type-' + c.ty + '">' + typeBadgeNames[c.ty] + '</span>';
