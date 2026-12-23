@@ -9892,6 +9892,166 @@
       "note": "Сверка с Федориным (издание 2004, приложение): достоверно известны клейма А1, А2, А3, А4, А6, А7, А8, А9, А10, А11, А13, А14, А15, А16, А17, А18, А20, А21, А22, А23, А26, А28, А29, А30, А35, А45, А47, А48, А49, А54, 58, 59 и экземпляры без клейма. В структурированном массиве prototypes сейчас представлены только варианты, для которых найдены отдельные каталожные номера и предметные описания; это не исчерпывающий перечень всех известных клейм. Не добавлять недостающие позиции как отдельные прототипы без надёжной привязки к каталогу. В этой проверке добавлены предметно подтверждённые номера №252 (А2), №253 (А3), №256 (А6), №260 (А10), №270 (А20) и №275 (А28). Для №257 / А7 добавлен второй аукционный экземпляр 3,45 г рядом с ранее записанным 3,43 г; это два измерения/прохода одного каталожного варианта, не два прототипа. Дополнительно внесены №258 (А8), №261 (А11), №262 (А12), №266 (А16), №272 (А22) и №281, прим. (клеймо 36 без индекса А). Для №252 зафиксирован второй аукционный экземпляр 4,81 г рядом с 4,87 г; для №281 сохранено именно обозначение 36, не смешивать с А36. Также добавлены №250 без надчекана номера сплава, №254 / А4, №263* с клеймом 13 без индекса А и №277 / А30. Для №262 / А12 добавлено независимое аукционное подтверждение с уточнением положения клейма I. Добавлен №289 / клеймо 56 и цифра 2: немагнитная нержавеющая сталь, 4,20 г, гладкий гурт. Подтверждение — аукцион №123, лот 341. Добавлен отдельный №252а / клеймо «2» без индекса А: магнитный никелевый сплав, 5,09 г, гладкий гурт, диаметр 24 мм. Это самостоятельный R-5 вариант и не объединяется с №252 / А2. По №279 / А34 выявлено существенное расхождение между аукционными описаниями: один источник указывает 4,70 г и немагнитный сплав, аукцион №123, лот 340 — 4,63 г и магнитный серо-стальной сплав. Записи сохранены как отдельные описания экземпляров; требуется визуальная и предметная сверка. Исправление 22.12.2026: аукционный лот №123, лот 340 с массой 4,63 г относится к №278 / А33, а не №279 / А34. Запись ошибочно добавленная к №279 удалена; противоречие по №279 не подтверждается этим лотом."
     },
     {
+      "id": "sssr-1958-1k",
+      "year": 1958,
+      "denomination": "1 копейка",
+      "title": "Пробные и невыпущенные 1 копейка 1958 года",
+      "status": "documented",
+      "note": "",
+      "prototypes": [
+        {
+          "id": "uf-398-R1",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "398",
+            "rarity": "R-1"
+          },
+          "design": "1 копейка 1958 года, пробная; алюминиевая бронза.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1958-1k-uf-398-au9-lot389",
+              "marks": [],
+              "metal": "алюминиевая бронза",
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Редкие монеты», аукцион №9, лот 389 — 1 копейка 1958 года, УФ №398",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n9/sssr.html?list_page=13"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Итог торгов — 65 000 руб."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1958-2k",
+      "year": 1958,
+      "denomination": "2 копейки",
+      "title": "Пробные и невыпущенные 2 копейки 1958 года",
+      "status": "documented",
+      "note": "",
+      "prototypes": [
+        {
+          "id": "uf-399-R1",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "399",
+            "rarity": "R-1"
+          },
+          "design": "2 копейки 1958 года, пробные; алюминиевая бронза.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1958-2k-uf-399-au9-lot388",
+              "marks": [],
+              "metal": "алюминиевая бронза",
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Редкие монеты», аукцион №9, лот 388 — 2 копейки 1958 года, УФ №399",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n9/sssr.html?list_page=13"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Итог торгов — 65 000 руб."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1958-3k",
+      "year": 1958,
+      "denomination": "3 копейки",
+      "title": "Пробные и невыпущенные 3 копейки 1958 года",
+      "status": "documented",
+      "note": "",
+      "prototypes": [
+        {
+          "id": "uf-400-R",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "400",
+            "rarity": "R"
+          },
+          "design": "3 копейки 1958 года, пробные; алюминиевая бронза.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1958-3k-uf-400-au9-lot387",
+              "marks": [],
+              "metal": "алюминиевая бронза",
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Редкие монеты», аукцион №9, лот 387 — 3 копейки 1958 года, УФ №400",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n9/sssr.html?list_page=13"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Итог торгов — 52 000 руб."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1958-5k",
+      "year": 1958,
+      "denomination": "5 копеек",
+      "title": "Пробные и невыпущенные 5 копеек 1958 года",
+      "status": "documented",
+      "note": "",
+      "prototypes": [
+        {
+          "id": "uf-401-R3",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "401",
+            "rarity": "R-3"
+          },
+          "design": "5 копеек 1958 года, невыпущенная в обращение; медно-цинковый сплав.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1958-5k-uf-401-au65-lot405",
+              "marks": [],
+              "metal": "медно-цинковый сплав",
+              "appearance": null,
+              "weight_g": 3.12,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №65, лот 405 — 5 копеек 1958 года, УФ №401",
+                "url": "https://numismat.ru/au.shtml?au=65&b=0&descr=&f=0&lottype=0&material=0&nominal=0&num=12&orderdirection=DESC&ordername=5&p=0&page=2&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Итог торгов — 310 000 руб. Другие проходы: №62/401 — 4,95 г; №97/492 — 4,87 г; №110/748 — 4,89 г; №И-3/655 — 4,72 г. Из-за большой разницы массы они оставлены кандидатами на фотосверку."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "sssr-1958-10-kopeek",
       "year": 1958,
       "denomination": "10 копеек",
@@ -9937,7 +10097,7 @@
             "rarity": "Р"
           },
           "design": "Аверс: левый конец ленты не доходит до земного шара.",
-          "status": "provisional",
+          "status": "documented",
           "specimens": [
             {
               "id": "rarecoins-1958-10k-lot385",
@@ -9955,6 +10115,66 @@
               "image": null,
               "imageRights": "not_cleared",
               "note": "Аукцион обозначает экземпляр как пробный, но не уточняет форму звезды. Не отождествлять автоматически с прототипом Ф-101 / Ф-93."
+            }
+          ]
+        },
+        {
+          "id": "uf-402-R3",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "402",
+            "rarity": "R-3"
+          },
+          "design": "10 копеек 1958 года: аверс 1.12, левый конец ленты касается земного шара; на реверсе верхняя ракушка венка раздвоена.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1958-10k-uf-402-au170-lot202",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": 1.65,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», интернет-аукцион №170, лот 202 — 10 копеек 1958 года, УФ №402 (вариант)",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=0&nominal=0&num=12&orderdirection=DESC&ordername=2&p=0&page=692&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Итог торгов — 107 000 руб. В источнике обозначено как вариант УФ №402."
+            }
+          ]
+        },
+        {
+          "id": "uf-403a-R1",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "403а",
+            "rarity": "R-1"
+          },
+          "design": "10 копеек 1958 года: аверс 1.12, левый конец ленты касается земного шара; верхняя ракушка венка круглая.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1958-10k-uf-403a-au106-lot513",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": 1.62,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №106, лот 513 — 10 копеек 1958 года, УФ №403а",
+                "url": "https://numismat.ru/au.shtml?au=106&b=0&descr=&f=0&lottype=0&material=0&nominal=0&num=12&orderdirection=ASC&ordername=2&p=0&page=44&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Итог торгов — 60 000 руб. Проход №117/629 (1,72 г) добавлен как кандидат на фотосверку; отдельный specimen не создавался."
             }
           ]
         }
@@ -10055,6 +10275,66 @@
               "recordType": "catalogue_reference"
             }
           ]
+        },
+        {
+          "id": "uf-405-R4",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "405",
+            "rarity": "R-4"
+          },
+          "design": "15 копеек 1958 года: большая гранёная звезда, правая гребёнка с уступом, остров Мадагаскар.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1958-15k-uf-405-auI49-lot990",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": "серый",
+              "weight_g": 2.52,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», интернет-аукцион №И-49, лот 990 — 15 копеек 1958 года, УФ №405",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=45&nominal=0&num=28&orderdirection=DESC&ordername=2&p=0&page=178&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Итог торгов — 957 100 руб. Комбинация признаков отличается от F-75 и F-77; не объединять без фотосверки."
+            }
+          ]
+        },
+        {
+          "id": "uf-406-R3",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "406",
+            "rarity": "R-3"
+          },
+          "design": "15 копеек 1958 года, невыпущенная в обращение; Федорин №130.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1958-15k-uf-406-au62-lot399",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": "серый",
+              "weight_g": 2.58,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №62, лот 399 — 15 копеек 1958 года, УФ №406",
+                "url": "https://numismat.ru/au.shtml?au=62&b=0&descr=&f=0&lottype=0&material=0&nominal=0&num=12&orderdirection=ASC&ordername=5&p=0&page=40&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Итог торгов — 360 000 руб."
+            }
+          ]
         }
       ]
     },
@@ -10104,7 +10384,7 @@
             "rarity": "Р2"
           },
           "design": "Аверс: справа от герба на поле нацарапана цифра «11». Форма звезды в аукционном описании не уточнена.",
-          "status": "provisional",
+          "status": "documented",
           "specimens": [
             {
               "id": "rarecoins-1958-20k-lot384",
@@ -10124,6 +10404,36 @@
               "image": null,
               "imageRights": "not_cleared",
               "note": "Аукцион называет монету пробной. Плоская звезда в описании не подтверждена, поэтому экземпляр не объединён с прототипом Ф-55 / Ф-77."
+            }
+          ]
+        },
+        {
+          "id": "uf-407-R5",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "407",
+            "rarity": "R-5"
+          },
+          "design": "20 копеек 1958 года: аверс штемпелем 1.1 от 3 копеек 1937 года, большая разрезная звезда, 15 витков ленты; реверс Ф-77.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "catalogue-1958-20k-uf-407-arhivmonet",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Arhivmonet — 20 копеек 1958 года, пробные, варианты УФ №407/408",
+                "url": "https://www.arhivmonet.ru/cennik/1958/sssr1-1958-20_kopeek-probnye_probnye_venok_16_lent-Ni-AU.htm"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Каталожная ссылка, не отдельное взвешивание: справочник приводит типовую массу около 3,4 г, диаметр 21,8 мм и рубчатый гурт; на странице указан аукционный проход 15.02.2012. Не смешивать с отдельным вариантом УФ №408 с царапиной «11»."
             }
           ]
         }
@@ -10162,6 +10472,290 @@
               },
               "image": null,
               "imageRights": "not_cleared"
+            }
+          ]
+        },
+        {
+          "id": "uf-410-R3",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "410",
+            "rarity": "R-3"
+          },
+          "design": "50 копеек 1958 года, невыпущенная в обращение монета; Федорин №24.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1958-50k-uf-410-au164-lot491",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": 4.41,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №164, лот 491 — 50 копеек 1958 года, УФ №410",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=45&nominal=0&num=44&orderdirection=DESC&ordername=2&p=0&page=91&per=270"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Итог торгов — 800 000 руб. №62/397 (4,49 г) — кандидат на фотосверку, не добавлен как второй экземпляр."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1958-1r",
+      "year": 1958,
+      "denomination": "1 рубль",
+      "title": "Пробные и невыпущенные 1 рубль 1958 года",
+      "status": "documented",
+      "note": "",
+      "prototypes": [
+        {
+          "id": "uf-411-R3",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "411",
+            "rarity": "R-3"
+          },
+          "design": "1 рубль 1958 года, невыпущенная в обращение монета; медно-никелевый сплав.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1958-1r-uf-411-au65-lot402",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": 7.45,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №65, лот 402 — 1 рубль 1958 года, УФ №411",
+                "url": "https://numismat.ru/au.shtml?au=65&b=0&descr=&f=0&lottype=0&material=0&nominal=0&num=12&orderdirection=DESC&ordername=5&p=0&page=2&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Итог торгов — 370 000 руб. Проходы №106/509 (7,44 г) и №118/429 (7,62 г) оставлены кандидатами на фотосверку."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1958-2r",
+      "year": 1958,
+      "denomination": "2 рубля",
+      "title": "Пробные и невыпущенные 2 рубля 1958 года",
+      "status": "documented",
+      "note": "",
+      "prototypes": [
+        {
+          "id": "uf-412-R1",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "412",
+            "rarity": "R-1"
+          },
+          "design": "2 рубля 1958 года, невыпущенная в обращение; аверс с увеличенным размером герба.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1958-2r-uf-412-au9-lot383",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Редкие монеты», аукцион №9, лот 383 — 2 рубля 1958 года, УФ №412",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n9/sssr.html?list_page=13"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Итог торгов — 97 500 руб."
+            }
+          ]
+        },
+        {
+          "id": "uf-413-R1",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "413",
+            "rarity": "R-1"
+          },
+          "design": "2 рубля 1958 года, невыпущенная в обращение; аверс с уменьшенным размером герба.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1958-2r-uf-413-au65-lot401",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": 9.63,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №65, лот 401 — 2 рубля 1958 года, УФ №413",
+                "url": "https://numismat.ru/au.shtml?au=65&b=0&descr=&f=0&lottype=0&material=0&nominal=0&num=12&orderdirection=DESC&ordername=5&p=0&page=2&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Итог торгов — 160 000 руб."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1958-3r",
+      "year": 1958,
+      "denomination": "3 рубля",
+      "title": "Пробные и невыпущенные 3 рубля 1958 года",
+      "status": "documented",
+      "note": "",
+      "prototypes": [
+        {
+          "id": "uf-414-R5",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "414",
+            "rarity": "R-5"
+          },
+          "design": "3 рубля 1958 года с клеймом номера сплава «10» без буквы А; алюминиево-медный сплав с марганцем.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1958-3r-uf-414-10-au97-lot490",
+              "marks": [
+                "10"
+              ],
+              "metal": "алюминиево-медный сплав с примесью марганца",
+              "appearance": "белый",
+              "weight_g": 4.77,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №97, лот 490 — 3 рубля 1958 года, УФ №414 без буквы А",
+                "url": "https://numismat.ru/au.shtml?au=97&b=0&descr=&f=0&lottype=0&material=0&nominal=0&num=12&orderdirection=DESC&ordername=5&p=0&page=21&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Итог торгов — 3 500 000 руб.; белый сплав. Не объединять с вариантом с клеймом А10."
+            }
+          ]
+        },
+        {
+          "id": "uf-416-R5",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "416",
+            "rarity": "R-5"
+          },
+          "design": "3 рубля 1958 года с клеймом номера сплава 59; бронзовый сплав.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1958-3r-uf-416-au71-lot396",
+              "marks": [
+                "59"
+              ],
+              "metal": "бронзовый сплав",
+              "appearance": "золотисто-жёлтый",
+              "weight_g": 14.05,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №71, лот 396 — 3 рубля 1958 года, УФ №416",
+                "url": "https://numismat.ru/au.shtml?au=71&b=0&descr=&f=0&lottype=0&material=0&nominal=0&num=12&orderdirection=ASC&ordername=5&p=0&page=33&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Итог торгов — 1 600 000 руб. В описании указан предыдущий проход №43/495; повторную продажу считать одним физическим экземпляром."
+            }
+          ]
+        },
+        {
+          "id": "uf-417a-R5",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "417а",
+            "rarity": "R-5"
+          },
+          "design": "3 рубля 1958 года, невыпущенная в обращение; аверс 1.2 с увеличенным гербом, медно-никелевый сплав.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1958-3r-uf-417a-au149-lot94",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": "серый",
+              "weight_g": 13.15,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №149, лот 94 — 3 рубля 1958 года, УФ №417а",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=0&material=45&nominal=0&num=44&orderdirection=DESC&ordername=2&p=0&page=241&per=270"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Итог торгов — 570 000 руб."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sssr-1958-5r",
+      "year": 1958,
+      "denomination": "5 рублей",
+      "title": "Пробные и невыпущенные 5 рублей 1958 года",
+      "status": "documented",
+      "note": "",
+      "prototypes": [
+        {
+          "id": "uf-418-R1",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "418",
+            "rarity": "R-1"
+          },
+          "design": "5 рублей 1958 года, невыпущенная в обращение монета; медно-никелевый сплав.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1958-5r-uf-418-au9-lot382",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "«Редкие монеты», аукцион №9, лот 382 — 5 рублей 1958 года, УФ №418",
+                "url": "https://rarecoins.ru/aukciony/aukcion-n9/sssr.html?list_page=13"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Итог торгов — 97 500 руб. Проход №70/484 (16,45 г) — кандидат на фотосверку; отдельный specimen не создавался."
             }
           ]
         }
