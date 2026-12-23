@@ -10959,6 +10959,36 @@
               "note": "Каталожное описание, с. 346. Отдельные измерения физического экземпляра не приведены."
             }
           ]
+        },
+        {
+          "id": "uf-426-R5",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "426",
+            "rarity": "R-5"
+          },
+          "design": "1 копейка 1961 года, штемпель 1.11: уменьшенные цифры даты; медно-цинковый сплав.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "catalogue-1961-1k-uf426",
+              "marks": [],
+              "metal": "медно-цинковый сплав",
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Numismatics-KS — 1 копейка 1961 года, пробная У-Ф №426",
+                "url": "https://numismatics-ks.com/coins/1-kopejka-1961-goda/"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Фото реконструировано в источнике; подтверждённого физического экземпляра или аукционного прохода не найдено."
+            }
+          ]
         }
       ]
     },
@@ -11104,6 +11134,36 @@
               "note": "Каталожное описание, с. 345. Металл, диаметр, масса и гуртовка соответствуют стандартным тиражным монетам; отдельные измерения не приведены."
             }
           ]
+        },
+        {
+          "id": "uf-427-R5",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "427",
+            "rarity": "R-5"
+          },
+          "design": "2 копейки 1961 года, штемпель 1.11: уменьшенные цифры даты; медно-цинковый сплав.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "catalogue-1961-2k-uf427",
+              "marks": [],
+              "metal": "медно-цинковый сплав",
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Numismatics-KS — 2 копейки 1961 года, пробная У-Ф №427",
+                "url": "https://numismatics-ks.com/coins/2-kopejki-1961-goda-czena/"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Фото реконструировано в источнике; подтверждённого физического экземпляра или аукционного прохода не найдено."
+            }
+          ]
         }
       ]
     },
@@ -11141,6 +11201,36 @@
               "imageRights": "not_cleared",
               "recordType": "catalogue_reference",
               "note": "Каталожное описание, с. 342. Металл, диаметр, масса и гуртовка соответствуют стандартным тиражным монетам; отдельные измерения не приведены."
+            }
+          ]
+        },
+        {
+          "id": "uf-428-R5",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "428",
+            "rarity": "R-5"
+          },
+          "design": "3 копейки 1961 года, штемпель 1: уменьшенные цифры даты; медно-цинковый сплав.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "catalogue-1961-3k-uf428",
+              "marks": [],
+              "metal": "медно-цинковый сплав",
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Numismatics-KS — 3 копейки 1961 года, пробная У-Ф №428",
+                "url": "https://numismatics-ks.com/coins/3-kopejki-1961-goda-czena/"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Фото реконструировано в источнике; подтверждённого физического экземпляра или аукционного прохода не найдено."
             }
           ]
         }
@@ -11213,6 +11303,96 @@
               "note": "Каталожное описание, с. 337. Аверс указан как тиражный штемпель 1 Ф-92."
             }
           ]
+        },
+        {
+          "id": "uf-429-R5",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "429",
+            "rarity": "R-5"
+          },
+          "design": "10 копеек 1961 года, штемпель 1.11: уменьшенные цифры даты, венок без разрыва; медно-никелевый сплав.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "catalogue-1961-10k-uf429",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": 1.63,
+              "diameter_mm": 17.27,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Numismatics-KS — 10 копеек 1961 года, пробная У-Ф №429",
+                "url": "https://numismatics-ks.com/coins/10-kopeek-1961-goda-czena/"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "В источнике приведена реконструкция изображения, а не фото проверенного экземпляра; аукционный проход не найден."
+            }
+          ]
+        },
+        {
+          "id": "uf-430-R5",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "430",
+            "rarity": "R-5"
+          },
+          "design": "10 копеек 1961 года, штемпель 1.11: уменьшенные цифры даты, венок без разрыва; медно-никелевый сплав.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "catalogue-1961-10k-uf430",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": 1.7,
+              "diameter_mm": 17.5,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Numismatics-KS — 10 копеек 1961 года, пробная У-Ф №430",
+                "url": "https://numismatics-ks.com/coins/10-kopeek-1961-goda-czena/"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "В источнике приведена реконструкция изображения, а не фото проверенного экземпляра; аукционный проход не найден."
+            }
+          ]
+        },
+        {
+          "id": "uf-431-R5",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "431",
+            "rarity": "R-5"
+          },
+          "design": "10 копеек 1961 года, штемпель 1.11: уменьшенные цифры даты, венок с разрывом; медно-никелевый сплав.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "catalogue-1961-10k-uf431",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": 17.27,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Numismatics-KS — 10 копеек 1961 года, пробная У-Ф №431",
+                "url": "https://numismatics-ks.com/coins/10-kopeek-1961-goda-czena/"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "В источнике приведена реконструкция изображения, а не фото проверенного экземпляра; аукционный проход не найден."
+            }
+          ]
         }
       ]
     },
@@ -11281,6 +11461,126 @@
               "imageRights": "not_cleared",
               "recordType": "catalogue_reference",
               "note": "Каталожное описание, с. 333. Аверс указан как тиражный штемпель 1 Ф-95."
+            }
+          ]
+        },
+        {
+          "id": "uf-432-R5",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "432",
+            "rarity": "R-5"
+          },
+          "design": "15 копеек 1961 года, штемпель 1: уменьшенные цифры даты, венок без разрыва.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "catalogue-1961-15k-uf432",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": 2.5,
+              "diameter_mm": 19.56,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Numismatics-KS — 15 копеек 1961 года, пробная У-Ф №432",
+                "url": "https://numismatics-ks.com/coins/15-kopeek-1961-goda-czena/"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Изображение реконструировано в источнике; подтверждённого физического экземпляра или аукционного прохода не найдено."
+            }
+          ]
+        },
+        {
+          "id": "uf-433-R5",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "433",
+            "rarity": "R-5"
+          },
+          "design": "15 копеек 1961 года, штемпель 1: уменьшенные цифры даты, венок без разрыва.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "catalogue-1961-15k-uf433",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": 2.5,
+              "diameter_mm": 20,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Numismatics-KS — 15 копеек 1961 года, пробная У-Ф №433",
+                "url": "https://numismatics-ks.com/coins/15-kopeek-1961-goda-czena/"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Изображение реконструировано в источнике; подтверждённого физического экземпляра или аукционного прохода не найдено."
+            }
+          ]
+        },
+        {
+          "id": "uf-434-R5",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "434",
+            "rarity": "R-5"
+          },
+          "design": "15 копеек 1961 года, штемпель 1: уменьшенные цифры даты, венок с разрывом.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "catalogue-1961-15k-uf434",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": 19.56,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Numismatics-KS — 15 копеек 1961 года, пробная У-Ф №434",
+                "url": "https://numismatics-ks.com/coins/15-kopeek-1961-goda-czena/"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Изображение реконструировано в источнике; подтверждённого физического экземпляра или аукционного прохода не найдено."
+            }
+          ]
+        },
+        {
+          "id": "uf-529-R5",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "529",
+            "rarity": "R-5"
+          },
+          "design": "15 копеек 1961 года, штемпель 1: крупные цифры даты, венок с разрывом.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "catalogue-1961-15k-uf529",
+              "marks": [],
+              "metal": "латунь",
+              "appearance": null,
+              "weight_g": 2.2,
+              "diameter_mm": 19.56,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Numismatics-KS — 15 копеек 1961 года, пробная У-Ф №529",
+                "url": "https://numismatics-ks.com/coins/15-kopeek-1961-goda-czena/"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "Изображение реконструировано в источнике; подтверждённого физического экземпляра или аукционного прохода не найдено."
             }
           ]
         }
@@ -11381,6 +11681,67 @@
               "imageRights": "not_cleared",
               "recordType": "auction",
               "note": "Итог торгов — 500 000 руб. Отдельный вариант, не смешивать с Ф-59 и Ф-60, где различаются размеры цифр даты."
+            }
+          ],
+          "note": " Numismatics-KS приводит типовую массу 3,57 г, тогда как аукцион №118/436 зафиксировал 3,29 г. Расхождение оставлено открытым; до сравнения фотографий второй specimen не создавался."
+        },
+        {
+          "id": "uf-436-R5",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "436",
+            "rarity": "R-5"
+          },
+          "design": "20 копеек 1961 года, штемпель 1.1: уменьшенные цифры даты, венок без разрыва.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "catalogue-1961-20k-uf436",
+              "marks": [],
+              "metal": "медно-цинковый сплав",
+              "appearance": null,
+              "weight_g": 3.1,
+              "diameter_mm": 21.8,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Numismatics-KS — 20 копеек 1961 года, пробная У-Ф №436",
+                "url": "https://numismatics-ks.com/coins/20-kopeek-1961-goda-czena/"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "В источнике приведена реконструкция, а не фото проверенного экземпляра; аукционный проход не найден."
+            }
+          ]
+        },
+        {
+          "id": "uf-437-R5",
+          "catalogue": {
+            "name": "Ушаков—Федорин",
+            "number": "437",
+            "rarity": "R-5"
+          },
+          "design": "20 копеек 1961 года, штемпель 1.1: уменьшенные цифры даты, венок с разрывом.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "catalogue-1961-20k-uf437",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": null,
+              "weight_g": 3.25,
+              "diameter_mm": 21.8,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Numismatics-KS — 20 копеек 1961 года, пробная У-Ф №437",
+                "url": "https://numismatics-ks.com/coins/20-kopeek-1961-goda-czena/"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "catalogue_reference",
+              "note": "В источнике приведена реконструкция, а не фото проверенного экземпляра; аукционный проход не найден."
             }
           ]
         }
@@ -11609,6 +11970,32 @@
               "imageRights": "not_cleared",
               "recordType": "catalogue_reference",
               "note": "Каталожная фиксация музейного экземпляра. Источник не приводит массу, диаметр и гурт."
+            }
+          ]
+        },
+        {
+          "id": "uncat-1962-1r-original-combination",
+          "catalogue": null,
+          "design": "Пробный 1 рубль 1962 года с оригинальным неутверждённым сочетанием аверса и реверса; гуртовая надпись «СОЮЗ СОВЕТСКИХ СОЦИАЛИСТИЧЕСКИХ РЕСПУБЛИК ★». Аналог по аверсу — Ушаков—Федорин №437а, но для полного сочетания отдельный номер не указан.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "auction-1962-1r-original-combination-au100-lot734",
+              "marks": [],
+              "metal": "медно-никелевый сплав",
+              "appearance": "белый",
+              "weight_g": 13.38,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": "гуртовая надпись «СОЮЗ СОВЕТСКИХ СОЦИАЛИСТИЧЕСКИХ РЕСПУБЛИК ★»",
+              "source": {
+                "title": "«Монеты и Медали», аукцион №100, лот 734 — пробный 1 рубль 1962 года с оригинальным сочетанием штемпелей",
+                "url": "https://numismat.ru/au.shtml?au=100&b=0&descr=&f=0&lottype=0&material=0&nominal=0&num=12&orderdirection=DESC&ordername=3&p=0&per=0"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "13,38 г; итог торгов — 8 800 000 руб. В описании сказано, что сочетание штемпелей ранее не публиковалось. У-Ф №437а указан только как аналог по аверсу, поэтому полный экземпляр оставлен без собственного номера."
             }
           ]
         }
