@@ -16223,7 +16223,7 @@
           "id": "rf-1995-100r-aluminium-rifled-prototype",
           "catalogue": {
             "name": "Ушаков—Федорин, дополнительное приложение",
-            "number": "808",
+            "number": "не указан",
             "rarity": "Р-5"
           },
           "design": "Пробная монета ЛМД номиналом 100 рублей, дата 1995. Исполнение: алюминий; рубчатый (чеканка в рифлёном кольце).",
@@ -16235,7 +16235,7 @@
               "metal": "алюминий",
               "appearance": null,
               "weight_g": 0.75,
-              "diameter_mm": 18.1,
+              "diameter_mm": null,
               "magnetic": null,
               "edge": "рубчатый (чеканка в рифлёном кольце)",
               "source": {
@@ -16275,7 +16275,7 @@
               "metal": "плакированный алюминий",
               "appearance": null,
               "weight_g": 1.15,
-              "diameter_mm": 18,
+              "diameter_mm": null,
               "magnetic": null,
               "edge": "гладкий (чеканка в гладком кольце)",
               "source": {
@@ -16315,8 +16315,8 @@
               "metal": "сталь, плакированная медно-никелевым сплавом",
               "appearance": null,
               "weight_g": 2.26,
-              "diameter_mm": 18.1,
-              "magnetic": null,
+              "diameter_mm": null,
+              "magnetic": true,
               "edge": "гладкий (чеканка в гладком кольце)",
               "source": {
                 "title": "Аукцион «Монеты и Медали» №83, лот 661 — 100 рублей 1995 года, магнитная сталь с медно-никелевой плакировкой",
@@ -16343,7 +16343,7 @@
           "id": "rf-1995-500r-brass-smooth-prototype",
           "catalogue": {
             "name": "Ушаков—Федорин, дополнительное приложение",
-            "number": "811",
+            "number": "не указан",
             "rarity": "Р-5"
           },
           "design": "Пробная монета ЛМД номиналом 500 рублей, дата 1995. Исполнение: латунь; гладкий (чеканка в гладком кольце).",
@@ -16355,7 +16355,7 @@
               "metal": "латунь",
               "appearance": null,
               "weight_g": 4.23,
-              "diameter_mm": 23.2,
+              "diameter_mm": null,
               "magnetic": null,
               "edge": "гладкий (чеканка в гладком кольце)",
               "source": {
@@ -16395,7 +16395,7 @@
               "metal": "латунь",
               "appearance": null,
               "weight_g": 4,
-              "diameter_mm": 23.2,
+              "diameter_mm": null,
               "magnetic": null,
               "edge": "рубчатый (чеканка в рифлёном кольце)",
               "source": {
@@ -16423,7 +16423,7 @@
           "id": "rf-1995-1000r-brass-smooth-prototype",
           "catalogue": {
             "name": "Ушаков—Федорин, дополнительное приложение",
-            "number": "813",
+            "number": "не указан",
             "rarity": "Р-5"
           },
           "design": "Пробная монета ЛМД номиналом 1000 рублей, дата 1995. Исполнение: латунь; гладкий (чеканка в гладком кольце).",
@@ -16435,7 +16435,7 @@
               "metal": "латунь",
               "appearance": null,
               "weight_g": 6.3,
-              "diameter_mm": 26,
+              "diameter_mm": null,
               "magnetic": null,
               "edge": "гладкий (чеканка в гладком кольце)",
               "source": {
@@ -16475,7 +16475,7 @@
               "metal": "латунь",
               "appearance": null,
               "weight_g": 6.31,
-              "diameter_mm": 26,
+              "diameter_mm": null,
               "magnetic": null,
               "edge": "рубчатый (чеканка в рифлёном кольце)",
               "source": {
@@ -16515,7 +16515,7 @@
               "metal": "биметалл: кольцо из медно-никелевого сплава, вставка из латуни",
               "appearance": null,
               "weight_g": 6.6,
-              "diameter_mm": 25.9,
+              "diameter_mm": null,
               "magnetic": null,
               "edge": "гладкий (чеканка в гладком кольце)",
               "source": {
