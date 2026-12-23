@@ -18612,6 +18612,465 @@
           "note": "Серия включена в профильные перечни пробных/не выпущенных в обращение монет. Отсутствующие индивидуальные параметры оставлены неизвестными."
         }
       ]
+    },
+    {
+      "id": "rf-2012-model-coins-gallery",
+      "year": 2012,
+      "denomination": "2 и 5 рублей",
+      "title": "Образцовые памятные монеты 2012 года ММД",
+      "note": "Галерея Escande «Образцовые монеты России» показывает демонстрационные образцы памятных выпусков 2012 года. Это образцы улучшенного качества, предназначенные для отбора и представления комиссии, а не отдельные новые типы регулярного обращения. Названия выпусков внесены по подписи в галерее; индивидуальные масса, диаметр, металл и гурт не опубликованы.",
+      "status": "documented",
+      "prototypes": [
+        {
+          "id": "rf-2012-2r-kutuzov-model",
+          "catalogue": {
+            "name": "Escande — галерея «Образцовые монеты России»",
+            "number": "образец",
+            "rarity": "демонстрационный образец"
+          },
+          "design": "2 рубля 2012 ММД — М. И. Кутузов",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "rf-2012-2r-kutuzov-model-gallery",
+              "marks": [
+                "ММД"
+              ],
+              "metal": null,
+              "appearance": "Образец улучшенного качества чеканки",
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Escande — «Образцовые монеты России», галерея образцовых монет",
+                "url": "https://www.escande.ru/gallery/model"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "published_gallery",
+              "note": "Наличие образца подтверждается подписью в галерее; индивидуальная метрология и детали гурта не указаны."
+            }
+          ],
+          "note": "Образец для утверждения/представления выпуска; не самостоятельная разновидность тиражной монеты."
+        },
+        {
+          "id": "rf-2012-2r-barklay-model",
+          "catalogue": {
+            "name": "Escande — галерея «Образцовые монеты России»",
+            "number": "образец",
+            "rarity": "демонстрационный образец"
+          },
+          "design": "2 рубля 2012 ММД — М. Б. Барклай де Толли",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "rf-2012-2r-barklay-model-gallery",
+              "marks": [
+                "ММД"
+              ],
+              "metal": null,
+              "appearance": "Образец улучшенного качества чеканки",
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Escande — «Образцовые монеты России», галерея образцовых монет",
+                "url": "https://www.escande.ru/gallery/model"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "published_gallery",
+              "note": "Наличие образца подтверждается подписью в галерее; индивидуальная метрология и детали гурта не указаны."
+            }
+          ],
+          "note": "Образец для утверждения/представления выпуска; не самостоятельная разновидность тиражной монеты."
+        },
+        {
+          "id": "rf-2012-2r-bagration-model",
+          "catalogue": {
+            "name": "Escande — галерея «Образцовые монеты России»",
+            "number": "образец",
+            "rarity": "демонстрационный образец"
+          },
+          "design": "2 рубля 2012 ММД — П. И. Багратион",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "rf-2012-2r-bagration-model-gallery",
+              "marks": [
+                "ММД"
+              ],
+              "metal": null,
+              "appearance": "Образец улучшенного качества чеканки",
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Escande — «Образцовые монеты России», галерея образцовых монет",
+                "url": "https://www.escande.ru/gallery/model"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "published_gallery",
+              "note": "Наличие образца подтверждается подписью в галерее; индивидуальная метрология и детали гурта не указаны."
+            }
+          ],
+          "note": "Образец для утверждения/представления выпуска; не самостоятельная разновидность тиражной монеты."
+        },
+        {
+          "id": "rf-2012-2r-davydov-model",
+          "catalogue": {
+            "name": "Escande — галерея «Образцовые монеты России»",
+            "number": "образец",
+            "rarity": "демонстрационный образец"
+          },
+          "design": "2 рубля 2012 ММД — Д. В. Давыдов",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "rf-2012-2r-davydov-model-gallery",
+              "marks": [
+                "ММД"
+              ],
+              "metal": null,
+              "appearance": "Образец улучшенного качества чеканки",
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Escande — «Образцовые монеты России», галерея образцовых монет",
+                "url": "https://www.escande.ru/gallery/model"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "published_gallery",
+              "note": "Наличие образца подтверждается подписью в галерее; индивидуальная метрология и детали гурта не указаны."
+            }
+          ],
+          "note": "Образец для утверждения/представления выпуска; не самостоятельная разновидность тиражной монеты."
+        },
+        {
+          "id": "rf-2012-2r-dohturov-model",
+          "catalogue": {
+            "name": "Escande — галерея «Образцовые монеты России»",
+            "number": "образец",
+            "rarity": "демонстрационный образец"
+          },
+          "design": "2 рубля 2012 ММД — Д. С. Дохтуров",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "rf-2012-2r-dohturov-model-gallery",
+              "marks": [
+                "ММД"
+              ],
+              "metal": null,
+              "appearance": "Образец улучшенного качества чеканки",
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Escande — «Образцовые монеты России», галерея образцовых монет",
+                "url": "https://www.escande.ru/gallery/model"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "published_gallery",
+              "note": "Наличие образца подтверждается подписью в галерее; индивидуальная метрология и детали гурта не указаны."
+            }
+          ],
+          "note": "Образец для утверждения/представления выпуска; не самостоятельная разновидность тиражной монеты."
+        },
+        {
+          "id": "rf-2012-2r-alexander-i-model",
+          "catalogue": {
+            "name": "Escande — галерея «Образцовые монеты России»",
+            "number": "образец",
+            "rarity": "демонстрационный образец"
+          },
+          "design": "2 рубля 2012 ММД — император Александр I",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "rf-2012-2r-alexander-i-model-gallery",
+              "marks": [
+                "ММД"
+              ],
+              "metal": null,
+              "appearance": "Образец улучшенного качества чеканки",
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Escande — «Образцовые монеты России», галерея образцовых монет",
+                "url": "https://www.escande.ru/gallery/model"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "published_gallery",
+              "note": "Наличие образца подтверждается подписью в галерее; индивидуальная метрология и детали гурта не указаны."
+            }
+          ],
+          "note": "Образец для утверждения/представления выпуска; не самостоятельная разновидность тиражной монеты."
+        },
+        {
+          "id": "rf-2012-5r-smolensk-model",
+          "catalogue": {
+            "name": "Escande — галерея «Образцовые монеты России»",
+            "number": "образец",
+            "rarity": "демонстрационный образец"
+          },
+          "design": "5 рублей 2012 ММД — Смоленское сражение",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "rf-2012-5r-smolensk-model-gallery",
+              "marks": [
+                "ММД"
+              ],
+              "metal": null,
+              "appearance": "Образец улучшенного качества чеканки",
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Escande — «Образцовые монеты России», галерея образцовых монет",
+                "url": "https://www.escande.ru/gallery/model"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "published_gallery",
+              "note": "Наличие образца подтверждается подписью в галерее; индивидуальная метрология и детали гурта не указаны."
+            }
+          ],
+          "note": "Образец для утверждения/представления выпуска; не самостоятельная разновидность тиражной монеты."
+        },
+        {
+          "id": "rf-2012-5r-borodino-model",
+          "catalogue": {
+            "name": "Escande — галерея «Образцовые монеты России»",
+            "number": "образец",
+            "rarity": "демонстрационный образец"
+          },
+          "design": "5 рублей 2012 ММД — Бородинское сражение",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "rf-2012-5r-borodino-model-gallery",
+              "marks": [
+                "ММД"
+              ],
+              "metal": null,
+              "appearance": "Образец улучшенного качества чеканки",
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Escande — «Образцовые монеты России», галерея образцовых монет",
+                "url": "https://www.escande.ru/gallery/model"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "published_gallery",
+              "note": "Наличие образца подтверждается подписью в галерее; индивидуальная метрология и детали гурта не указаны."
+            }
+          ],
+          "note": "Образец для утверждения/представления выпуска; не самостоятельная разновидность тиражной монеты."
+        },
+        {
+          "id": "rf-2012-5r-maloyaroslavets-model",
+          "catalogue": {
+            "name": "Escande — галерея «Образцовые монеты России»",
+            "number": "образец",
+            "rarity": "демонстрационный образец"
+          },
+          "design": "5 рублей 2012 ММД — Малоярославецкое сражение",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "rf-2012-5r-maloyaroslavets-model-gallery",
+              "marks": [
+                "ММД"
+              ],
+              "metal": null,
+              "appearance": "Образец улучшенного качества чеканки",
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Escande — «Образцовые монеты России», галерея образцовых монет",
+                "url": "https://www.escande.ru/gallery/model"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "published_gallery",
+              "note": "Наличие образца подтверждается подписью в галерее; индивидуальная метрология и детали гурта не указаны."
+            }
+          ],
+          "note": "Образец для утверждения/представления выпуска; не самостоятельная разновидность тиражной монеты."
+        },
+        {
+          "id": "rf-2012-5r-tarutino-model",
+          "catalogue": {
+            "name": "Escande — галерея «Образцовые монеты России»",
+            "number": "образец",
+            "rarity": "демонстрационный образец"
+          },
+          "design": "5 рублей 2012 ММД — Тарутинское сражение",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "rf-2012-5r-tarutino-model-gallery",
+              "marks": [
+                "ММД"
+              ],
+              "metal": null,
+              "appearance": "Образец улучшенного качества чеканки",
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Escande — «Образцовые монеты России», галерея образцовых монет",
+                "url": "https://www.escande.ru/gallery/model"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "published_gallery",
+              "note": "Наличие образца подтверждается подписью в галерее; индивидуальная метрология и детали гурта не указаны."
+            }
+          ],
+          "note": "Образец для утверждения/представления выпуска; не самостоятельная разновидность тиражной монеты."
+        }
+      ]
+    },
+    {
+      "id": "rf-2013-model-coins-gallery",
+      "year": 2013,
+      "denomination": "2 и 5 рублей",
+      "title": "Образцовые памятные монеты 2013 года ММД",
+      "note": "Галерея Escande содержит образцовые экземпляры памятных монет 2 и 5 рублей 2013 года ММД. Для этих двух позиций в подписи галереи не указано конкретное наименование выпуска; оно не реконструировалось по догадке. Индивидуальные параметры не опубликованы.",
+      "status": "documented",
+      "prototypes": [
+        {
+          "id": "rf-2013-2r-mmd-model",
+          "catalogue": {
+            "name": "Escande — галерея «Образцовые монеты России»",
+            "number": "образец",
+            "rarity": "демонстрационный образец"
+          },
+          "design": "Образцовая памятная монета 2 рубля 2013 года ММД",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "rf-2013-2r-mmd-model-gallery",
+              "marks": [
+                "ММД"
+              ],
+              "metal": null,
+              "appearance": "Образец улучшенного качества чеканки",
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Escande — «Образцовые монеты России», галерея образцовых монет",
+                "url": "https://www.escande.ru/gallery/model"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "published_gallery",
+              "note": "Наличие образца подтверждается подписью в галерее; индивидуальная метрология и детали гурта не указаны."
+            }
+          ],
+          "note": "Образец для утверждения/представления выпуска; не самостоятельная разновидность тиражной монеты."
+        },
+        {
+          "id": "rf-2013-5r-mmd-model",
+          "catalogue": {
+            "name": "Escande — галерея «Образцовые монеты России»",
+            "number": "образец",
+            "rarity": "демонстрационный образец"
+          },
+          "design": "Образцовая памятная монета 5 рублей 2013 года ММД",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "rf-2013-5r-mmd-model-gallery",
+              "marks": [
+                "ММД"
+              ],
+              "metal": null,
+              "appearance": "Образец улучшенного качества чеканки",
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Escande — «Образцовые монеты России», галерея образцовых монет",
+                "url": "https://www.escande.ru/gallery/model"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "published_gallery",
+              "note": "Наличие образца подтверждается подписью в галерее; индивидуальная метрология и детали гурта не указаны."
+            }
+          ],
+          "note": "Образец для утверждения/представления выпуска; не самостоятельная разновидность тиражной монеты."
+        }
+      ]
+    },
+    {
+      "id": "rf-2020-25r-medical-workers-model",
+      "year": 2020,
+      "denomination": "25 рублей",
+      "title": "Образцовая монета 25 рублей 2020 года «Труд медицинских работников»",
+      "note": "Галерея Escande «Образцовые монеты России» показывает образец выпуска 25 рублей 2020 года «Труд медицинских работников». Образцы улучшенного качества чеканятся для отбора и представления комиссии Банка России; это не отдельный тиражный тип монеты. Индивидуальные параметры показанного образца в подписи галереи не приведены.",
+      "status": "documented",
+      "prototypes": [
+        {
+          "id": "rf-2020-25r-medical-workers-model",
+          "catalogue": {
+            "name": "Escande — галерея «Образцовые монеты России»",
+            "number": "образец",
+            "rarity": "демонстрационный образец"
+          },
+          "design": "Образцовая монета 25 рублей 2020 года «Труд медицинских работников»",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "rf-2020-25r-medical-workers-model-gallery",
+              "marks": [
+                "ММД"
+              ],
+              "metal": null,
+              "appearance": "Образец улучшенного качества чеканки",
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Escande — «Образцовые монеты России», галерея образцовых монет",
+                "url": "https://www.escande.ru/gallery/model"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "published_gallery",
+              "note": "Наличие образца подтверждается подписью в галерее; индивидуальная метрология и детали гурта не указаны."
+            }
+          ],
+          "note": "Образец для утверждения/представления выпуска; не самостоятельная разновидность тиражной монеты."
+        }
+      ]
     }
   ]
 }
