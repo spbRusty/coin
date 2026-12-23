@@ -10,7 +10,7 @@
 from __future__ import annotations
 
 import json
-from collections import Counter, defaultdict
+from collections import Counter
 from pathlib import Path
 
 
@@ -46,6 +46,7 @@ def main():
     extra_ids_list = [item.get("id") for item in extra_records]
     search_ids = set(search_ids_list)
     extra_ids = set(extra_ids_list)
+    combined_search_ids = search_ids | extra_ids
 
     tree_paths = {
         path.relative_to(ROOT).as_posix()
@@ -102,6 +103,10 @@ def main():
     pages_without_catalog = sorted(page_ids - catalog_ids)
     search_without_catalog = sorted(search_ids - catalog_ids)
     catalog_missing_from_search = sorted(catalog_ids - search_ids)
+    combined_outside_catalog = sorted(combined_search_ids - catalog_ids)
+    combined_outside_catalog_without_page = sorted(
+        set(combined_outside_catalog) - page_ids
+    )
 
     result = {
         "catalog": {
@@ -139,12 +144,18 @@ def main():
             "extra_unique_ids": len(extra_ids),
             "extra_ids_not_in_catalog": len(extra_ids - catalog_ids),
             "extra_ids_not_in_main": len(extra_ids - search_ids),
+            "combined_unique_ids": len(combined_search_ids),
+            "active_catalog_ids_missing_from_combined": len(catalog_ids - combined_search_ids),
+            "combined_ids_not_in_catalog": len(combined_outside_catalog),
+            "combined_ids_not_in_catalog_without_page": len(combined_outside_catalog_without_page),
         },
         "details": {
             "active_pages_missing": active_pages_missing,
             "pages_without_catalog_card": pages_without_catalog,
             "main_search_ids_not_in_catalog": search_without_catalog,
             "catalog_ids_missing_from_main_search": catalog_missing_from_search,
+            "combined_ids_not_in_catalog": combined_outside_catalog,
+            "combined_ids_not_in_catalog_without_page": combined_outside_catalog_without_page,
             "missing_image_ids": missing_image_ids,
             "placeholder_image_ids": placeholder_ids,
             "missing_local_images": missing_local_images,
