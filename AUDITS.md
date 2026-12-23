@@ -13796,3 +13796,1308 @@ SovMint показывает две основные разновидности 
 ## Следующий участок
 
 1965–1967 годы.
+
+
+---
+
+# Исходный отчёт: AUDIT-GALLERY-SSSR-1965-1967.md
+
+# Индексация галерей СССР: 1965–1967
+
+Дата проверки: 23.12.2026  
+Репозиторий: `spbRusty/coin`  
+Исходный каталог: `data/catalog.json`
+
+## Методика
+
+В выборку включены все карточки каталога с периодом `sssr` и годом 1965–1967. Для каждой страницы `coin/<id>/index.html` проверены атрибуты `src`, `data-src` и `href`; учитывались только пути с расширениями изображений (WebP, JPEG, PNG, GIF, AVIF). Локальные пути нормализованы относительно страницы. Повторные ссылки на один файл внутри одной карточки учитывались один раз. Обычные ссылки на страницы внешних источников не считались изображениями.
+
+## Итоги
+
+- Карточек: 37 (1965 — 11; 1966 — 10; 1967 — 16).
+- Страниц карточек: 37; отсутствующих: 0.
+- Вхождений локальных изображений после дедупликации внутри карточек: 158.
+- Уникальных локальных файлов: 130.
+- Повторных использований сверх первого: 28.
+- Файлов изображений, отсутствующих в дереве репозитория: 0.
+- Внешних URL непосредственно на файлы изображений в проверенных атрибутах не выявлено.
+- Каталог: 4173 карточки, 2838 вариантов; фактическое число записей: 4173.
+
+## Перечень карточек
+
+### 20 копеек 1965 года — `3636032669`
+- Страница: `coin/3636032669/index.html`
+- Изображений: 3
+- Файлы: `images/8f4485449da7c0c2.webp`, `images/e5e2f45581a48e21.webp`, `images/79bdad8da500a14d.webp`
+
+### 1 копейка 1965 года — `a3b44a2c15`
+- Страница: `coin/a3b44a2c15/index.html`
+- Изображений: 3
+- Файлы: `images/ba26c089169261ff.webp`, `images/9aed287830fd7a80.webp`, `images/b7d1116e25237cb2.webp`
+
+### 1 рубль 1965 года — `901aa59d59`
+- Страница: `coin/901aa59d59/index.html`
+- Изображений: 4
+- Файлы: `images/01196d5d17464fbb.webp`, `images/ddc6c62e2594c213.webp`, `images/dabeb862effda00d.webp`, `images/f30a40fd3c283d28.webp`
+
+### 1 рубль 1965 года, 20 лет Победы — `bed6cc318e`
+- Страница: `coin/bed6cc318e/index.html`
+- Изображений: 6
+- Файлы: `images/9a67492ac1519cea.webp`, `images/810e966fe8a9f880.webp`, `images/a9bbd133d17ff750.webp`, `images/4001b9ba23ff9a35.webp`, `images/279d146bf131a829.webp`, `images/6e75d4c7202ffddb.webp`
+
+### 10 копеек 1965 года — `1652a60b1d`
+- Страница: `coin/1652a60b1d/index.html`
+- Изображений: 3
+- Файлы: `images/dceab8cb46389981.webp`, `images/85e25090d7e3a878.webp`, `images/2733fc8ba57da7d1.webp`
+
+### 15 копеек 1965 года — `c493fb143f`
+- Страница: `coin/c493fb143f/index.html`
+- Изображений: 3
+- Файлы: `images/29901efef1897ecc.webp`, `images/7d5c4e75cd3fe3c9.webp`, `images/9f046e6717b1d4b4.webp`
+
+### 2 копейки 1965 года — `32c0003d97`
+- Страница: `coin/32c0003d97/index.html`
+- Изображений: 3
+- Файлы: `images/f42b1366cc992d47.webp`, `images/ab3f0d71227f0ee5.webp`, `images/69d3bba2cd93caf4.webp`
+
+### 3 копейки 1965 года — `31d547a32b`
+- Страница: `coin/31d547a32b/index.html`
+- Изображений: 5
+- Файлы: `images/5d6e75a122b4856a.webp`, `images/c217d016a3d91d32.webp`, `images/b2c3c375e25e6e28.webp`, `images/a08ddf7a5cfdf91c.webp`, `images/706a2acdc925b493.webp`
+
+### 5 копеек 1965 года — `210caf22a8`
+- Страница: `coin/210caf22a8/index.html`
+- Изображений: 3
+- Файлы: `images/1be22d64d6fbd8af.webp`, `images/27400e5f61c7b12e.webp`, `images/68cbc38d911c2a2d.webp`
+
+### 50 копеек 1965 года — `ae3c2851fb`
+- Страница: `coin/ae3c2851fb/index.html`
+- Изображений: 3
+- Файлы: `images/1d9b0936af82d4bc.webp`, `images/b1bd5b408b8cc040.webp`, `images/26b03afa0d721fe1.webp`
+
+### Набор монет СССР 1965 года — `46ef9c28db`
+- Страница: `coin/46ef9c28db/index.html`
+- Изображений: 10
+- Файлы: `images/5fb2321bea775ab0.webp`, `images/44edde76b9f1048d.webp`, `images/7f77631d3e0b175a.webp`, `images/31071449f02586d1.webp`, `images/a961a74a0ac68514.webp`, `images/412a8d14f0025ab5.webp`, `images/3740cd10e9ae4faa.webp`, `images/11eb356c4377b1cf.webp`, `images/5a13c143936ae3fb.webp`, `images/1047c4ad61f5cb3a.webp`
+
+### 1 копейка 1966 года — `d6c36db722`
+- Страница: `coin/d6c36db722/index.html`
+- Изображений: 7
+- Файлы: `images/ba26c089169261ff.webp`, `images/703bc7d55ef1c126.webp`, `images/0ef21b31bcd2baad.webp`, `images/cb5d6422c1beacd6.webp`, `images/cb2f1f8a4b6ddb13.webp`, `images/29cbb979da6dabce.webp`, `images/5abc74768da4d47e.webp`
+
+### 1 рубль 1966 года — `e6bbb581ca`
+- Страница: `coin/e6bbb581ca/index.html`
+- Изображений: 3
+- Файлы: `images/01196d5d17464fbb.webp`, `images/0aa92be03b29288c.webp`, `images/3d5f748fd261cae8.webp`
+
+### 10 копеек 1966 года — `4b955e294d`
+- Страница: `coin/4b955e294d/index.html`
+- Изображений: 3
+- Файлы: `images/dceab8cb46389981.webp`, `images/669e22bb50b652fa.webp`, `images/5349a5874180bc50.webp`
+
+### 15 копеек 1966 года — `b85dc08f6a`
+- Страница: `coin/b85dc08f6a/index.html`
+- Изображений: 3
+- Файлы: `images/29901efef1897ecc.webp`, `images/4239f48bb698fda5.webp`, `images/d2f8ed9a0fe617c9.webp`
+
+### 2 копейки 1966 года — `84812ace71`
+- Страница: `coin/84812ace71/index.html`
+- Изображений: 5
+- Файлы: `images/f42b1366cc992d47.webp`, `images/cb8a368c9d42e877.webp`, `images/ef19cd24126dc537.webp`, `images/66f97591baa8e9d6.webp`, `images/c5889d569eda1ceb.webp`
+
+### 20 копеек 1966 года — `f8544df64d`
+- Страница: `coin/f8544df64d/index.html`
+- Изображений: 3
+- Файлы: `images/8f4485449da7c0c2.webp`, `images/fafb2899d4b0c1d5.webp`, `images/c662c8f2101c951e.webp`
+
+### 3 копейки 1966 года — `5a645b34f0`
+- Страница: `coin/5a645b34f0/index.html`
+- Изображений: 7
+- Файлы: `images/5d6e75a122b4856a.webp`, `images/aa3ad0cf1f5d3281.webp`, `images/1e6717d7869b9978.webp`, `images/b2c3c375e25e6e28.webp`, `images/62876edbf42c4fe1.webp`, `images/a08ddf7a5cfdf91c.webp`, `images/2747b3f1e089a53c.webp`
+
+### 5 копеек 1966 года — `18b0007261`
+- Страница: `coin/18b0007261/index.html`
+- Изображений: 3
+- Файлы: `images/1be22d64d6fbd8af.webp`, `images/6e54b8fefa3ee4f1.webp`, `images/1692ad5212ed86d0.webp`
+
+### 50 копеек 1966 года — `763aba3713`
+- Страница: `coin/763aba3713/index.html`
+- Изображений: 3
+- Файлы: `images/1d9b0936af82d4bc.webp`, `images/bc816e6ad66748ea.webp`, `images/aaa35776d5e11f16.webp`
+
+### Набор монет СССР 1966 года — `9390c658de`
+- Страница: `coin/9390c658de/index.html`
+- Изображений: 10
+- Файлы: `images/e8faf0ae751ceb22.webp`, `images/af7c04cc086d73a2.webp`, `images/70e4bf1f29c2d21c.webp`, `images/d4c1c5b1bb5292a1.webp`, `images/e463f522de2449dd.webp`, `images/d138b0fba1ee4079.webp`, `images/13de533ea3a699af.webp`, `images/40f87786f3e6d829.webp`, `images/5f0be4f6d280da94.webp`, `images/d8923ab35e06f1e9.webp`
+
+### 1 копейка 1967 года — `ceb19930ff`
+- Страница: `coin/ceb19930ff/index.html`
+- Изображений: 8
+- Файлы: `images/ba26c089169261ff.webp`, `images/bc5697b5d55e32e5.webp`, `images/0ef21b31bcd2baad.webp`, `images/cb5d6422c1beacd6.webp`, `images/cb2f1f8a4b6ddb13.webp`, `images/29cbb979da6dabce.webp`, `images/c3ab8f5322a314e4.webp`, `images/4973f682dcf3ca4f.webp`
+
+### 1 рубль 1967 50 лет Советской власти — `803caa1d08`
+- Страница: `coin/803caa1d08/index.html`
+- Изображений: 1
+- Файлы: `images/91aab5ee3a8e1701.webp`
+
+### 1 рубль 1967 года — `ee57d67eaa`
+- Страница: `coin/ee57d67eaa/index.html`
+- Изображений: 4
+- Файлы: `images/01196d5d17464fbb.webp`, `images/e595e9ba75e982c4.webp`, `images/5dd3376ccd1c9f74.webp`, `images/c522849ee2401821.webp`
+
+### 10 копеек 1967 50 лет Советской власти — `ee30ac527a`
+- Страница: `coin/ee30ac527a/index.html`
+- Изображений: 1
+- Файлы: `images/012ea010e5a87ff2.webp`
+
+### 10 копеек 1967 года — `67cf41e52b`
+- Страница: `coin/67cf41e52b/index.html`
+- Изображений: 3
+- Файлы: `images/dceab8cb46389981.webp`, `images/62cd3bb621a520be.webp`, `images/566e5f466289b803.webp`
+
+### 15 копеек 1967 50 лет Советской власти — `36a8f5541b`
+- Страница: `coin/36a8f5541b/index.html`
+- Изображений: 1
+- Файлы: `images/13cffc38db109e77.webp`
+
+### 15 копеек 1967 года — `58b8eba6cf`
+- Страница: `coin/58b8eba6cf/index.html`
+- Изображений: 3
+- Файлы: `images/29901efef1897ecc.webp`, `images/bcc1f1afdb40fb5a.webp`, `images/dcb29abe372f770f.webp`
+
+### 2 копейки 1967 года — `5fc96f3a99`
+- Страница: `coin/5fc96f3a99/index.html`
+- Изображений: 7
+- Файлы: `images/f42b1366cc992d47.webp`, `images/bc1f2a7439c053b4.webp`, `images/ef19cd24126dc537.webp`, `images/b2c42cace8daa6f9.webp`, `images/66f97591baa8e9d6.webp`, `images/4728474484001cd5.webp`, `images/58f7b0699e0b7b7d.webp`
+
+### 20 копеек 1967 50 лет Советской власти — `85253cefd2`
+- Страница: `coin/85253cefd2/index.html`
+- Изображений: 1
+- Файлы: `images/ba8247d01f70ca02.webp`
+
+### 20 копеек 1967 года — `cfbac60dff`
+- Страница: `coin/cfbac60dff/index.html`
+- Изображений: 3
+- Файлы: `images/8f4485449da7c0c2.webp`, `images/dde6143d09ff4928.webp`, `images/f2d42066ff447a75.webp`
+
+### 3 копейки 1967 года — `81df812767`
+- Страница: `coin/81df812767/index.html`
+- Изображений: 7
+- Файлы: `images/1e6717d7869b9978.webp`, `images/8e34edd74ff4fc6e.webp`, `images/d744d77f670bb587.webp`, `images/b2c3c375e25e6e28.webp`, `images/8d32713bf3a843f2.webp`, `images/a08ddf7a5cfdf91c.webp`, `images/63a27e0ce68f4e5b.webp`
+
+### 5 копеек 1967 года — `75ae4503ba`
+- Страница: `coin/75ae4503ba/index.html`
+- Изображений: 3
+- Файлы: `images/1be22d64d6fbd8af.webp`, `images/5a7f6f1536398d8a.webp`, `images/01bd49e842905d73.webp`
+
+### 50 копеек 1967 50 лет Советской власти — `57c6efbdaf`
+- Страница: `coin/57c6efbdaf/index.html`
+- Изображений: 1
+- Файлы: `images/de8c4d865009aea1.webp`
+
+### 50 копеек 1967 года — `1e0d158d2b`
+- Страница: `coin/1e0d158d2b/index.html`
+- Изображений: 6
+- Файлы: `images/1d9b0936af82d4bc.webp`, `images/8f8eb1a4a3000faa.webp`, `images/76446995edfc2cff.webp`, `images/172b630f7525410c.webp`, `images/52c6029edebd92e5.webp`, `images/e3170dc8cb17ddb0.webp`
+
+### Набор монет СССР 1967 года — `7338490033`
+- Страница: `coin/7338490033/index.html`
+- Изображений: 10
+- Файлы: `images/ec4dd458826fa0d7.webp`, `images/94d56c23e9b7f217.webp`, `images/489a63f874a005e0.webp`, `images/9069a9ef746fd1dd.webp`, `images/21ffc9c468d50606.webp`, `images/d2b1ea142119067c.webp`, `images/05ea36c60cd1b485.webp`, `images/a13123519e2ac90c.webp`, `images/06f7f14ac7f533fb.webp`, `images/82016b207df2f9b5.webp`
+
+### Набор юбилейных монет СССР 1967 года — `1a1c15cd8e`
+- Страница: `coin/1a1c15cd8e/index.html`
+- Изображений: 6
+- Файлы: `images/1fd8f27359d6c427.webp`, `images/9d7c7e7ff4541e67.webp`, `images/da8f64bd15aa9c5c.webp`, `images/91b066d3f782b0bd.webp`, `images/6d12f2fbf40b09af.webp`, `images/8ff178cdebda811e.webp`
+
+## Повторно используемые файлы
+
+- `images/8f4485449da7c0c2.webp` — 3 карточки
+- `images/ba26c089169261ff.webp` — 3 карточки
+- `images/01196d5d17464fbb.webp` — 3 карточки
+- `images/dceab8cb46389981.webp` — 3 карточки
+- `images/29901efef1897ecc.webp` — 3 карточки
+- `images/f42b1366cc992d47.webp` — 3 карточки
+- `images/b2c3c375e25e6e28.webp` — 3 карточки
+- `images/a08ddf7a5cfdf91c.webp` — 3 карточки
+- `images/1be22d64d6fbd8af.webp` — 3 карточки
+- `images/1d9b0936af82d4bc.webp` — 3 карточки
+- `images/5d6e75a122b4856a.webp` — 2 карточки
+- `images/0ef21b31bcd2baad.webp` — 2 карточки
+- `images/cb5d6422c1beacd6.webp` — 2 карточки
+- `images/cb2f1f8a4b6ddb13.webp` — 2 карточки
+- `images/29cbb979da6dabce.webp` — 2 карточки
+- `images/ef19cd24126dc537.webp` — 2 карточки
+- `images/66f97591baa8e9d6.webp` — 2 карточки
+- `images/1e6717d7869b9978.webp` — 2 карточки
+
+## Отсутствующие страницы и изображения
+
+- Страницы: не обнаружены.
+- Файлы: не обнаружены.
+
+## Ограничения
+
+Это технический индекс ссылок, а не визуальная атрибуция. Повторное использование файла может быть оправдано одинаковым типовым снимком, но требует отдельной визуальной проверки. Индекс не доказывает, что изображение соответствует конкретному штемпелю или разновидности. Каталог и основные изображения не изменялись.
+
+
+---
+
+# Исходный отчёт: AUDIT-GALLERY-SSSR-1968-1970.md
+
+# Индексация галерей СССР: 1968–1970
+
+Дата проверки: 23.12.2026  
+Репозиторий: `spbRusty/coin`  
+Исходный каталог: `data/catalog.json`
+
+## Методика
+
+Проверены все карточки каталога с периодом `sssr` и годом 1968–1970. Для каждой страницы `coin/<id>/index.html` извлечены пути изображений из `src`, `data-src` и `href`; учитывались только расширения WebP, JPEG, PNG, GIF и AVIF. Локальные пути нормализованы относительно страницы. Повторные ссылки на один файл внутри одной карточки учитывались один раз. Обычные ссылки на страницы внешних источников не считались изображениями.
+
+## Итоги
+
+- Карточек: 31 (1968 — 10; 1969 — 10; 1970 — 11).
+- Страниц карточек: 31; отсутствующих: 0.
+- Вхождений локальных изображений после дедупликации внутри карточек: 130.
+- Уникальных локальных файлов: 108.
+- Повторных использований сверх первого: 22.
+- Файлов изображений, отсутствующих в дереве репозитория: 0.
+- Внешних URL непосредственно на файлы изображений не выявлено.
+- Каталог: 4173 карточки, 2838 вариантов; фактическое число записей: 4173.
+
+## Перечень карточек
+
+### 1 копейка 1968 года — `7dc5c01e4e`
+- Страница: `coin/7dc5c01e4e/index.html`
+- Изображений: 5
+- Файлы: `images/ba26c089169261ff.webp`, `images/0bbe870adc843da9.webp`, `images/cb5d6422c1beacd6.webp`, `images/29cbb979da6dabce.webp`, `images/2fe8d0d7d0cfba1d.webp`
+
+### 1 рубль 1968 года — `9cc65162e9`
+- Страница: `coin/9cc65162e9/index.html`
+- Изображений: 3
+- Файлы: `images/01196d5d17464fbb.webp`, `images/dae9144bc37a1f4d.webp`, `images/4ad5869b106188e6.webp`
+
+### 10 копеек 1968 года — `f269c40a90`
+- Страница: `coin/f269c40a90/index.html`
+- Изображений: 3
+- Файлы: `images/dceab8cb46389981.webp`, `images/dae786e6a231fdd9.webp`, `images/a297a3227702cf64.webp`
+
+### 15 копеек 1968 года — `f1c41db307`
+- Страница: `coin/f1c41db307/index.html`
+- Изображений: 3
+- Файлы: `images/29901efef1897ecc.webp`, `images/c6611f67c5fbe23f.webp`, `images/88a7da5eb230fd3f.webp`
+
+### 2 копейки 1968 года — `4f0550c4d0`
+- Страница: `coin/4f0550c4d0/index.html`
+- Изображений: 7
+- Файлы: `images/f42b1366cc992d47.webp`, `images/b6125e3456a49d94.webp`, `images/ef19cd24126dc537.webp`, `images/b2c42cace8daa6f9.webp`, `images/66f97591baa8e9d6.webp`, `images/4728474484001cd5.webp`, `images/ef6cebf7f2ab1d2b.webp`
+
+### 20 копеек 1968 года — `929f54a55f`
+- Страница: `coin/929f54a55f/index.html`
+- Изображений: 3
+- Файлы: `images/8f4485449da7c0c2.webp`, `images/befce465f72c42f0.webp`, `images/43b4990182298453.webp`
+
+### 3 копейки 1968 года — `2386cd5e6b`
+- Страница: `coin/2386cd5e6b/index.html`
+- Изображений: 5
+- Файлы: `images/1e6717d7869b9978.webp`, `images/f82b9c0d294bcdac.webp`, `images/d744d77f670bb587.webp`, `images/8d32713bf3a843f2.webp`, `images/34bad54d12f1b1be.webp`
+
+### 5 копеек 1968 года — `67bc5ebd42`
+- Страница: `coin/67bc5ebd42/index.html`
+- Изображений: 3
+- Файлы: `images/1be22d64d6fbd8af.webp`, `images/89a5deeb81aec0dd.webp`, `images/53f06a8a9cbc13eb.webp`
+
+### 50 копеек 1968 года — `a3cac59081`
+- Страница: `coin/a3cac59081/index.html`
+- Изображений: 3
+- Файлы: `images/1d9b0936af82d4bc.webp`, `images/8cb998305ec9eea4.webp`, `images/fb3b6d4fa2abd3b8.webp`
+
+### Набор монет СССР 1968 года — `86aa0dc90a`
+- Страница: `coin/86aa0dc90a/index.html`
+- Изображений: 10
+- Файлы: `images/25f4ad13a207b063.webp`, `images/52d2099895987366.webp`, `images/2a5cba6d0218b6eb.webp`, `images/c6cd98466ec1b76b.webp`, `images/44b91d9d20dccadd.webp`, `images/f895ccfd4723e38e.webp`, `images/ea8a83725075b580.webp`, `images/81d26acf46ff93b1.webp`, `images/761f7686dd3ec87e.webp`, `images/d78b954663d96d89.webp`
+
+### 1 копейка 1969 года — `c722d77a73`
+- Страница: `coin/c722d77a73/index.html`
+- Изображений: 3
+- Файлы: `images/cb5d6422c1beacd6.webp`, `images/71a214d7a4aff189.webp`, `images/010274621a2eb9bb.webp`
+
+### 1 рубль 1969 года — `d1995c2e9f`
+- Страница: `coin/d1995c2e9f/index.html`
+- Изображений: 3
+- Файлы: `images/01196d5d17464fbb.webp`, `images/de4d7158ccfb8685.webp`, `images/c5a6cd7024fab731.webp`
+
+### 10 копеек 1969 года — `5bd612c513`
+- Страница: `coin/5bd612c513/index.html`
+- Изображений: 3
+- Файлы: `images/dceab8cb46389981.webp`, `images/bd6ba56d6eaef25b.webp`, `images/f28e969c657e6f24.webp`
+
+### 15 копеек 1969 года — `a26fbac9c1`
+- Страница: `coin/a26fbac9c1/index.html`
+- Изображений: 3
+- Файлы: `images/b7bde63ede18d427.webp`, `images/c020575211e975c1.webp`, `images/0e9f19808abef9fc.webp`
+
+### 2 копейки 1969 года — `c9f0cd2562`
+- Страница: `coin/c9f0cd2562/index.html`
+- Изображений: 5
+- Файлы: `images/ef19cd24126dc537.webp`, `images/e84516af841faaa9.webp`, `images/b2c42cace8daa6f9.webp`, `images/4728474484001cd5.webp`, `images/b20881da4764223e.webp`
+
+### 20 копеек 1969 года — `7d0384ebfb`
+- Страница: `coin/7d0384ebfb/index.html`
+- Изображений: 3
+- Файлы: `images/8f4485449da7c0c2.webp`, `images/89eb54d19cb17b62.webp`, `images/837953cc956b12f8.webp`
+
+### 3 копейки 1969 года — `c3aec7faed`
+- Страница: `coin/c3aec7faed/index.html`
+- Изображений: 3
+- Файлы: `images/d744d77f670bb587.webp`, `images/abbb21c625d3b9f7.webp`, `images/9967c6b29104831d.webp`
+
+### 5 копеек 1969 года — `9768d91f59`
+- Страница: `coin/9768d91f59/index.html`
+- Изображений: 3
+- Файлы: `images/1be22d64d6fbd8af.webp`, `images/091e0c1687b1870d.webp`, `images/230ec5790e49583a.webp`
+
+### 50 копеек 1969 года — `1608224e74`
+- Страница: `coin/1608224e74/index.html`
+- Изображений: 3
+- Файлы: `images/1d9b0936af82d4bc.webp`, `images/8dda371fe2d23bcb.webp`, `images/8ba1dcdd6dd367fb.webp`
+
+### Набор монет СССР 1969 года — `32a7d4084a`
+- Страница: `coin/32a7d4084a/index.html`
+- Изображений: 10
+- Файлы: `images/d7041422f89476e2.webp`, `images/dd401efa3cce5dd0.webp`, `images/e56e3bf9091fa312.webp`, `images/99bc1a3e74ac0f81.webp`, `images/f4235d2622cae558.webp`, `images/46b8c107cef84b64.webp`, `images/df9eaad25a961097.webp`, `images/4529c7f4a15cbbe4.webp`, `images/69d77c7dbfe1cd40.webp`, `images/3ed38a6373af90cc.webp`
+
+### 1 копейка 1970 года — `b34ef2449a`
+- Страница: `coin/b34ef2449a/index.html`
+- Изображений: 3
+- Файлы: `images/cb5d6422c1beacd6.webp`, `images/43bd6f758bd4c3ed.webp`, `images/2c0cd80ee716ede0.webp`
+
+### 1 рубль 1970 года — `b93daab4c1`
+- Страница: `coin/b93daab4c1/index.html`
+- Изображений: 4
+- Файлы: `images/01196d5d17464fbb.webp`, `images/3fb4ecd1c8c8c9c7.webp`, `images/f5caf9c69c1ebf22.webp`, `images/7cf5473a74afa72d.webp`
+
+### 1 рубль 1970 года, 100-летие Ленина — `59d622fe4f`
+- Страница: `coin/59d622fe4f/index.html`
+- Изображений: 4
+- Файлы: `images/68fce62baf4825d5.webp`, `images/77e1ca6a382b4c5a.webp`, `images/4036cc4602023382.webp`, `images/d431ec630c9f3f0a.webp`
+
+### 10 копеек 1970 года — `8dcab77654`
+- Страница: `coin/8dcab77654/index.html`
+- Изображений: 3
+- Файлы: `images/dceab8cb46389981.webp`, `images/fa9f9e712271ddb7.webp`, `images/4bc2f9f34ae1f77b.webp`
+
+### 15 копеек 1970 года — `974ac9be31`
+- Страница: `coin/974ac9be31/index.html`
+- Изображений: 5
+- Файлы: `images/29901efef1897ecc.webp`, `images/ce56e271b8d80bcb.webp`, `images/b7bde63ede18d427.webp`, `images/e6bd8566d6b846a5.webp`, `images/38174d9d88d50914.webp`
+
+### 2 копейки 1970 года — `9ba555d27f`
+- Страница: `coin/9ba555d27f/index.html`
+- Изображений: 5
+- Файлы: `images/ef19cd24126dc537.webp`, `images/ef30571732833d1c.webp`, `images/b2c42cace8daa6f9.webp`, `images/4728474484001cd5.webp`, `images/7454437753ff6a03.webp`
+
+### 20 копеек 1970 года — `3a3a9ddfc4`
+- Страница: `coin/3a3a9ddfc4/index.html`
+- Изображений: 3
+- Файлы: `images/8f4485449da7c0c2.webp`, `images/bedb1f544b9c2818.webp`, `images/49607f685f575e2f.webp`
+
+### 3 копейки 1970 года — `1e79400d4d`
+- Страница: `coin/1e79400d4d/index.html`
+- Изображений: 3
+- Файлы: `images/d744d77f670bb587.webp`, `images/be1f13c5cb65b90c.webp`, `images/16dba3975db8ff2b.webp`
+
+### 5 копеек 1970 года — `dfebdce6fe`
+- Страница: `coin/dfebdce6fe/index.html`
+- Изображений: 3
+- Файлы: `images/1be22d64d6fbd8af.webp`, `images/cc044d3f2b9ae122.webp`, `images/d1fd20310e6d2771.webp`
+
+### 50 копеек 1970 года — `8241bd77dc`
+- Страница: `coin/8241bd77dc/index.html`
+- Изображений: 3
+- Файлы: `images/1d9b0936af82d4bc.webp`, `images/13ef53549c080a03.webp`, `images/767687a9974c8520.webp`
+
+### Набор монет СССР 1970 года — `cc1d5464c8`
+- Страница: `coin/cc1d5464c8/index.html`
+- Изображений: 10
+- Файлы: `images/96eb453b3f109e83.webp`, `images/d240df4eb823a382.webp`, `images/5654485f9340e0dc.webp`, `images/8c3d09ecc99f3680.webp`, `images/0c486db55aedc6ab.webp`, `images/e97fd706d3853445.webp`, `images/2c67a33c906b3c65.webp`, `images/1ff98d85bd23e3f0.webp`, `images/18c304daef0de7b0.webp`, `images/292455f3592f49e6.webp`
+
+## Повторно используемые файлы
+
+- `images/cb5d6422c1beacd6.webp` — 3 карточки
+- `images/01196d5d17464fbb.webp` — 3 карточки
+- `images/dceab8cb46389981.webp` — 3 карточки
+- `images/ef19cd24126dc537.webp` — 3 карточки
+- `images/b2c42cace8daa6f9.webp` — 3 карточки
+- `images/4728474484001cd5.webp` — 3 карточки
+- `images/8f4485449da7c0c2.webp` — 3 карточки
+- `images/d744d77f670bb587.webp` — 3 карточки
+- `images/1be22d64d6fbd8af.webp` — 3 карточки
+- `images/1d9b0936af82d4bc.webp` — 3 карточки
+- `images/29901efef1897ecc.webp` — 2 карточки
+- `images/b7bde63ede18d427.webp` — 2 карточки
+
+## Отсутствующие страницы и изображения
+
+- Страницы: не обнаружены.
+- Файлы: не обнаружены.
+
+## Ограничения
+
+Это технический индекс ссылок, а не визуальная атрибуция. Повторное использование файла может быть оправдано типовым снимком, но требует отдельной визуальной проверки. Индекс не доказывает соответствие фотографии конкретному штемпелю или разновидности. Каталог и основные фото не изменялись.
+
+
+---
+
+# Исходный отчёт: AUDIT-GALLERY-SSSR-1971-1973.md
+
+# Индексация галерей СССР: 1971–1973
+
+Дата проверки: 23.12.2026  
+Репозиторий: `spbRusty/coin`  
+Исходный каталог: `data/catalog.json`
+
+## Методика
+
+Проверены все карточки каталога с периодом `sssr` и годом 1971–1973. Для каждой страницы `coin/<id>/index.html` извлечены пути изображений из атрибутов `src`, `data-src` и `href`; учитывались расширения WebP, JPEG, PNG, GIF и AVIF. Локальные пути нормализованы относительно страницы. Повторные ссылки на один файл внутри карточки учитывались один раз. Ссылки на внешние страницы источников не считались изображениями.
+
+## Итоги
+
+- Карточек: 30 (1971 — 10; 1972 — 10; 1973 — 10).
+- Страниц карточек: 30; отсутствующих: 0.
+- Вхождений локальных изображений после дедупликации внутри карточек: 138.
+- Уникальных локальных файлов: 113.
+- Повторных использований сверх первого: 25.
+- Файлов, отсутствующих в дереве репозитория: 0.
+- Внешних URL непосредственно на файлы изображений не обнаружено.
+- Каталог: 4173 карточки, 2838 вариантов; фактическое число записей: 4173.
+
+## Перечень карточек
+
+### 1 копейка 1971 года — `68be4c55ce`
+- Страница: `coin/68be4c55ce/index.html`
+- Изображений: 5
+- Файлы: `images/cb5d6422c1beacd6.webp`, `images/3429517d163a2630.webp`, `images/f47050a8b33b8752.webp`, `images/731d5b6b407a171d.webp`, `images/d649c3fb744101f5.webp`
+
+### 1 рубль 1971 года — `e909480ccd`
+- Страница: `coin/e909480ccd/index.html`
+- Изображений: 3
+- Файлы: `images/01196d5d17464fbb.webp`, `images/2c90cd2759b0e514.webp`, `images/38486917ceab087a.webp`
+
+### 10 копеек 1971 года — `28792256bd`
+- Страница: `coin/28792256bd/index.html`
+- Изображений: 3
+- Файлы: `images/dceab8cb46389981.webp`, `images/7fc43cb691910e5f.webp`, `images/471a06138c83f7f3.webp`
+
+### 15 копеек 1971 года — `78611e83ba`
+- Страница: `coin/78611e83ba/index.html`
+- Изображений: 3
+- Файлы: `images/29901efef1897ecc.webp`, `images/0e563417b60cfcf3.webp`, `images/da12b444a48f92c5.webp`
+
+### 2 копейки 1971 года — `5a805dbc31`
+- Страница: `coin/5a805dbc31/index.html`
+- Изображений: 5
+- Файлы: `images/f42b1366cc992d47.webp`, `images/cbe3566a030237a0.webp`, `images/b2c42cace8daa6f9.webp`, `images/4728474484001cd5.webp`, `images/0ad6e696f11aa6e4.webp`
+
+### 20 копеек 1971 года — `ecdf14fd77`
+- Страница: `coin/ecdf14fd77/index.html`
+- Изображений: 3
+- Файлы: `images/8f4485449da7c0c2.webp`, `images/a06da82edd5f71f6.webp`, `images/7b1eed8bee4a1eeb.webp`
+
+### 3 копейки 1971 года — `64c2bb436e`
+- Страница: `coin/64c2bb436e/index.html`
+- Изображений: 5
+- Файлы: `images/d744d77f670bb587.webp`, `images/81c107e152d3c51f.webp`, `images/5294cb3d9686c7d8.webp`, `images/9ba9fc6f712d4eb4.webp`, `images/3ddb64da67039e1f.webp`
+
+### 5 копеек 1971 года — `42820b4f18`
+- Страница: `coin/42820b4f18/index.html`
+- Изображений: 3
+- Файлы: `images/1be22d64d6fbd8af.webp`, `images/3fd5b361ee9de363.webp`, `images/6ce5c9bcaae9f324.webp`
+
+### 50 копеек 1971 года — `7aa20b5998`
+- Страница: `coin/7aa20b5998/index.html`
+- Изображений: 3
+- Файлы: `images/1d9b0936af82d4bc.webp`, `images/75d96f1e1b77ca30.webp`, `images/664e0a5c587b30af.webp`
+
+### Набор монет СССР 1971 года — `330846ada3`
+- Страница: `coin/330846ada3/index.html`
+- Изображений: 10
+- Файлы: `images/039566e547f1569c.webp`, `images/1eb0a277692c1956.webp`, `images/b37ffb5bd77df02d.webp`, `images/75d144872f4eb26e.webp`, `images/8c6bc40300954ab6.webp`, `images/dd71f1e2776df4c1.webp`, `images/5e98be7dedcb7e62.webp`, `images/e55a5917c02abd47.webp`, `images/786d32b659fdbea4.webp`, `images/22eeaac6d573edb0.webp`
+
+### 1 копейка 1972 года — `6a659aff00`
+- Страница: `coin/6a659aff00/index.html`
+- Изображений: 3
+- Файлы: `images/cb5d6422c1beacd6.webp`, `images/8576174c0a48808d.webp`, `images/351e18e5e62e2c70.webp`
+
+### 1 рубль 1972 года — `06f0f00bb4`
+- Страница: `coin/06f0f00bb4/index.html`
+- Изображений: 3
+- Файлы: `images/01196d5d17464fbb.webp`, `images/122ba23566be6e91.webp`, `images/4733e2b5b2dee8dd.webp`
+
+### 10 копеек 1972 года — `6397496656`
+- Страница: `coin/6397496656/index.html`
+- Изображений: 3
+- Файлы: `images/dceab8cb46389981.webp`, `images/1dfdce4c85c8d30b.webp`, `images/08a2ee43320c9b51.webp`
+
+### 15 копеек 1972 года — `0da579db14`
+- Страница: `coin/0da579db14/index.html`
+- Изображений: 3
+- Файлы: `images/4529d97fb51e3d7d.webp`, `images/5374459014e7e44a.webp`, `images/ae6b2320aea0d6c4.webp`
+
+### 2 копейки 1972 года — `94b0a4e160`
+- Страница: `coin/94b0a4e160/index.html`
+- Изображений: 5
+- Файлы: `images/f42b1366cc992d47.webp`, `images/70edbdd7c52b1b5b.webp`, `images/51e7823bb1035afd.webp`, `images/6ea97dc3d5c319f3.webp`, `images/4c76de89b2fa0339.webp`
+
+### 20 копеек 1972 года — `0d02f61992`
+- Страница: `coin/0d02f61992/index.html`
+- Изображений: 3
+- Файлы: `images/8f4485449da7c0c2.webp`, `images/1d46c8a74b09005f.webp`, `images/f19475a0488a74b1.webp`
+
+### 3 копейки 1972 года — `6c749caf1e`
+- Страница: `coin/6c749caf1e/index.html`
+- Изображений: 6
+- Файлы: `images/d744d77f670bb587.webp`, `images/6883a2e74ca0cd30.webp`, `images/5294cb3d9686c7d8.webp`, `images/9ba9fc6f712d4eb4.webp`, `images/e5391d282cab4e7b.webp`, `images/a752f2956b91e399.webp`
+
+### 5 копеек 1972 года — `1ee99a256b`
+- Страница: `coin/1ee99a256b/index.html`
+- Изображений: 3
+- Файлы: `images/1be22d64d6fbd8af.webp`, `images/cafc6caddf0c7097.webp`, `images/a7e78ac8c549441c.webp`
+
+### 50 копеек 1972 года — `ea56cd5615`
+- Страница: `coin/ea56cd5615/index.html`
+- Изображений: 5
+- Файлы: `images/1d9b0936af82d4bc.webp`, `images/6fb4b34bba72a7f2.webp`, `images/135d32e8b62b7f28.webp`, `images/9c608e554bf0cd3e.webp`, `images/ed4d2f6e1d520c59.webp`
+
+### Набор монет СССР 1972 года — `c02f087823`
+- Страница: `coin/c02f087823/index.html`
+- Изображений: 10
+- Файлы: `images/458f82084e4acb28.webp`, `images/f84ec79aa4a3b4ce.webp`, `images/999de13239e62bbe.webp`, `images/b12dd77cc877e51f.webp`, `images/3a3279ccbd202682.webp`, `images/4b55e013c3aea80b.webp`, `images/baaca4f5d5b1083b.webp`, `images/298eda62bd7422d4.webp`, `images/dd61ae96559a7a5b.webp`, `images/dd4cb16dc5832930.webp`
+
+### 1 копейка 1973 года — `eb8f8be205`
+- Страница: `coin/eb8f8be205/index.html`
+- Изображений: 5
+- Файлы: `images/cb5d6422c1beacd6.webp`, `images/ff4b07095f70049e.webp`, `images/d81da80f9512aa26.webp`, `images/6215e8c287437250.webp`, `images/9761bf38be3afd56.webp`
+
+### 1 рубль 1973 года — `e7f004f8e8`
+- Страница: `coin/e7f004f8e8/index.html`
+- Изображений: 3
+- Файлы: `images/01196d5d17464fbb.webp`, `images/03c6d7c4db47ac4a.webp`, `images/5cc4b1ae6d5ce1a7.webp`
+
+### 10 копеек 1973 года — `7a72b3ae86`
+- Страница: `coin/7a72b3ae86/index.html`
+- Изображений: 3
+- Файлы: `images/dceab8cb46389981.webp`, `images/865a1b25d6db4e19.webp`, `images/9bb714712575f651.webp`
+
+### 15 копеек 1973 года — `654614127e`
+- Страница: `coin/654614127e/index.html`
+- Изображений: 3
+- Файлы: `images/4529d97fb51e3d7d.webp`, `images/4cae7ab4ab88b56b.webp`, `images/f588124fa12ba3a9.webp`
+
+### 2 копейки 1973 года — `f1793b1425`
+- Страница: `coin/f1793b1425/index.html`
+- Изображений: 7
+- Файлы: `images/f42b1366cc992d47.webp`, `images/90d37caa6f56e301.webp`, `images/51e7823bb1035afd.webp`, `images/ca37cc13a19ad680.webp`, `images/6ea97dc3d5c319f3.webp`, `images/5ba70a8c1ff43064.webp`, `images/1f928e8a6d904544.webp`
+
+### 20 копеек 1973 года — `c53345c541`
+- Страница: `coin/c53345c541/index.html`
+- Изображений: 5
+- Файлы: `images/8f4485449da7c0c2.webp`, `images/271aa33a2ed68a21.webp`, `images/758c5772a9c43d0f.webp`, `images/5e1f72601735a625.webp`, `images/7792cf44bf95458b.webp`
+
+### 3 копейки 1973 года — `f7399d9241`
+- Страница: `coin/f7399d9241/index.html`
+- Изображений: 7
+- Файлы: `images/d744d77f670bb587.webp`, `images/6aa01c4de6acad25.webp`, `images/5294cb3d9686c7d8.webp`, `images/5c54d11d223e841e.webp`, `images/9ba9fc6f712d4eb4.webp`, `images/15c9bb4ba73f43c0.webp`, `images/b2ce7c272b68f689.webp`
+
+### 5 копеек 1973 года — `34ff526008`
+- Страница: `coin/34ff526008/index.html`
+- Изображений: 3
+- Файлы: `images/1be22d64d6fbd8af.webp`, `images/a6bb3479149cc31a.webp`, `images/fcc52226adb35fd7.webp`
+
+### 50 копеек 1973 года — `a8f77e39ab`
+- Страница: `coin/a8f77e39ab/index.html`
+- Изображений: 5
+- Файлы: `images/1d9b0936af82d4bc.webp`, `images/8de913cc67517313.webp`, `images/135d32e8b62b7f28.webp`, `images/9c608e554bf0cd3e.webp`, `images/4d125a09d38836aa.webp`
+
+### Набор монет СССР 1973 года — `9602fa12af`
+- Страница: `coin/9602fa12af/index.html`
+- Изображений: 10
+- Файлы: `images/fa932f773c738667.webp`, `images/ceff333d40bca48a.webp`, `images/8055d49e5ed5df45.webp`, `images/23fd5670b1835423.webp`, `images/13bf36dcc7d5a4bd.webp`, `images/fc5dec23c183d52d.webp`, `images/63aad7dad8c6f9e6.webp`, `images/dafef862c37e2cfd.webp`, `images/4a2f5842c8898218.webp`, `images/93714733f3fad099.webp`
+
+## Повторно используемые файлы
+
+- `images/cb5d6422c1beacd6.webp` — 3 карточки
+- `images/01196d5d17464fbb.webp` — 3 карточки
+- `images/dceab8cb46389981.webp` — 3 карточки
+- `images/f42b1366cc992d47.webp` — 3 карточки
+- `images/8f4485449da7c0c2.webp` — 3 карточки
+- `images/d744d77f670bb587.webp` — 3 карточки
+- `images/5294cb3d9686c7d8.webp` — 3 карточки
+- `images/9ba9fc6f712d4eb4.webp` — 3 карточки
+- `images/1be22d64d6fbd8af.webp` — 3 карточки
+- `images/1d9b0936af82d4bc.webp` — 3 карточки
+- `images/4529d97fb51e3d7d.webp` — 2 карточки
+- `images/51e7823bb1035afd.webp` — 2 карточки
+- `images/6ea97dc3d5c319f3.webp` — 2 карточки
+- `images/135d32e8b62b7f28.webp` — 2 карточки
+- `images/9c608e554bf0cd3e.webp` — 2 карточки
+
+## Отсутствующие страницы и изображения
+
+- Страницы: не обнаружены.
+- Файлы: не обнаружены.
+
+## Ограничения
+
+Это технический индекс ссылок, а не визуальная атрибуция. Повторное использование может быть корректным типовым снимком, но требует отдельной визуальной проверки. Индекс не доказывает соответствие фотографии конкретному штемпелю или разновидности. Каталог и основные фото не менялись.
+
+
+---
+
+# Исходный отчёт: AUDIT-GALLERY-SSSR-1974-1976.md
+
+# Индексация галерей СССР: 1974–1976
+
+Дата проверки: 23.12.2026  
+Базовый commit: `ae5d4bc3a2060ac3d6742cd24281be7926453b02`
+
+## Результат
+
+Проверены все 35 карточек за 1974–1976 годы. Все HTML-страницы найдены.
+
+- Извлечено 170 вхождений ссылок на локальные изображения после удаления повторов внутри одной страницы.
+- По годам: 1974 — 60 вхождений и 51 уникальный путь; 1975 — 54 вхождения и 45 уникальных путей; 1976 — 56 вхождений и 56 уникальных путей.
+- В 1974 году 9 изображений повторно используются между мягким и жёстким наборами.
+- В 1975 году те же 9 изображений повторно используются между мягким и жёстким наборами.
+- В 1976 году повторов между карточками этого участка не обнаружено.
+- Все извлечённые локальные файлы присутствуют в Git-дереве репозитория.
+- Прямых внешних URL изображений в проверенных атрибутах не обнаружено.
+
+Числа уникальных путей приведены отдельно по каждому году. Межгодовые повторения одних и тех же фотографий не суммировались в общий показатель уникальных файлов.
+
+## Карточки и число изображений
+
+### 1974 — 11 карточек
+
+| ID | Карточка | Изображений |
+|---|---|---:|
+| dc43705714 | 1 копейка | 6 |
+| 14d2adbb97 | 1 рубль | 3 |
+| 94a40e638d | 10 копеек | 3 |
+| f388cffc6d | 15 копеек | 3 |
+| 7dbdc8293e | 2 копейки | 7 |
+| 3b7ef8f321 | 20 копеек | 5 |
+| c47ed92656 | 3 копейки | 5 |
+| 2784440af6 | 5 копеек | 3 |
+| 705839f0a8 | 50 копеек | 5 |
+| b7b8713cd5 | Набор, мягкая упаковка | 10 |
+| c5a1491337 | Набор, жёсткая упаковка | 10 |
+
+### 1975 — 13 карточек
+
+| ID | Карточка | Изображений |
+|---|---|---:|
+| 71c20ad2fb | 1 копейка | 6 |
+| de2ee18183 | 1 рубль «30 лет Победы» | 1 |
+| 1d2d43b51a | 1 рубль | 4 |
+| 636ff7a2da | 10 копеек | 3 |
+| 467b89f63c | 15 копеек | 3 |
+| 30e22df9d6 | 2 копейки | 3 |
+| c0372fdc67 | 20 копеек | 3 |
+| 07ec48b602 | 3 копейки | 4 |
+| c3c38667e6 | 5 копеек | 3 |
+| f49657c748 | 50 копеек | 3 |
+| 0c2419cdd4 | Набор, мягкая упаковка | 10 |
+| ee8bf7a91f | Набор, жёсткая упаковка | 10 |
+| 4fc0f36df3 | Червонец «Сеятель» | 1 |
+
+### 1976 — 11 карточек
+
+| ID | Карточка | Изображений |
+|---|---|---:|
+| ce7039c6f3 | 1 копейка | 5 |
+| 1fe2329910 | 1 рубль | 4 |
+| 480cd95758 | 10 копеек | 6 |
+| 19c68a5c5d | 15 копеек | 3 |
+| ded2201765 | 2 копейки | 5 |
+| fe48da61ac | 20 копеек | 3 |
+| 61099ee5ee | 3 копейки | 8 |
+| 07ab6655b2 | 5 копеек | 6 |
+| e8e4be91b4 | 50 копеек | 5 |
+| 538eae5f26 | Набор монет | 10 |
+| 681c0d94a7 | Червонец «Сеятель» | 1 |
+
+## Повторно используемые фотографии наборов
+
+В каждом из двух годов наборные страницы используют общий набор из 9 изображений; различается первое изображение упаковки.
+
+- 1974: `16796d388a6cdaaa.webp`, `04fb702946472260.webp`, `c9fbbf428b2789fa.webp`, `6a779389f914eaa6.webp`, `b5a1bcd99d60e062.webp`, `19ea176cc48f2224.webp`, `88a255abbdfdb906.webp`, `7de3053d6f974372.webp`, `33d7379f36e0475c.webp`.
+- 1975: `2357da89eca9e03b.webp`, `1e98942217fa3242.webp`, `38784151a10e37b5.webp`, `989af4fbde0123b1.webp`, `d2b1692eb0f39333.webp`, `5d8871f4522e9b7b.webp`, `fdaef7bd8d76f8c3.webp`, `7130dc2f6f4d0df3.webp`, `63a9e0a2356127ab.webp`.
+
+## Методика и ограничения
+
+Из HTML извлекались уникальные значения атрибутов `src`, `data-src` и `href`, указывающие на файлы изображений WebP/JPG/JPEG/PNG. Относительные пути нормализовались к каталогу `images/`. Наличие файла сверялось с рекурсивным Git-деревом репозитория.
+
+Это технический индекс ссылок, а не визуальная атрибуция разновидностей. Сам факт присутствия фотографии в галерее не доказывает, что она верно подписана или относится к указанному штемпелю. Основные изображения, каталог и описания разновидностей не менялись.
+
+Наборы, памятный рубль 1975 года и золотые червонцы «Сеятель» учитываются как самостоятельные карточки и не объединяются с регулярной ходячкой.
+
+
+---
+
+# Исходный отчёт: AUDIT-GALLERY-SSSR-1977-1979.md
+
+# Индексация галерей СССР: 1977–1979
+
+Дата проверки: 23.12.2026  
+Базовый commit: `d9e7f2b5a0d99689ce3c3ad800fa88a22a5f0c19`
+
+## Результат
+
+Проверены 68 HTML-страниц карточек: 21 за 1977 год, 23 за 1978 год и 24 за 1979 год. Все страницы существуют.
+
+Извлечено 235 вхождений локальных ссылок на изображения после удаления повторных ссылок внутри одной страницы:
+- 1977 — 72;
+- 1978 — 89;
+- 1979 — 74.
+
+В проверенных атрибутах `src`, `data-src` и `href` прямых внешних URL изображений не обнаружено. На этом этапе проверялось наличие HTML-страниц и количество локальных ссылок; отдельная сверка каждого файла изображения с Git-деревом и глобальная дедупликация между карточками не выполнялись. Поэтому 235 — число вхождений, а не число уникальных файлов.
+
+## Карточки и число изображений
+
+### 1977 — 21 карточка
+
+| ID | Карточка | Изображений |
+|---|---|---:|
+| 072a3d9802 | 1 копейка | 4 |
+| 5e3f42f6e9 | 1 рубль «60 лет Октября» | 1 |
+| 19a56fb3d8 | 1 рубль «Олимпиада-80», эмблема | 4 |
+| 34dc87b75f | 1 рубль регулярного выпуска | 3 |
+| f39d52154d | 10 копеек | 9 |
+| 13179aef9b | 10 рублей «Карта СССР» | 1 |
+| 41526d0807 | 10 рублей «Москва» | 1 |
+| c10e19932b | 100 рублей «Спорт и мир» | 1 |
+| 93c8ebe530 | 15 копеек | 2 |
+| 50bd4c1d1f | 150 рублей «Эмблема Олимпиады» | 1 |
+| bae85919cb | 2 копейки | 5 |
+| 7fd888ad8d | 20 копеек | 6 |
+| 5063a19620 | 3 копейки | 6 |
+| 9e9eb5eb70 | 5 копеек | 9 |
+| 73d14c4b83 | 5 рублей «Киев» | 1 |
+| c1e355e0cd | 5 рублей «Ленинград» | 1 |
+| e0bc16e457 | 5 рублей «Минск» | 1 |
+| 4dfa3b47b2 | 5 рублей «Таллин» | 1 |
+| 0a0c9c676b | 50 копеек | 5 |
+| c93d45ec39 | Набор монет | 10 |
+| 379087ac0e | Червонец «Сеятель» | 1 |
+
+### 1978 — 23 карточки
+
+| ID | Карточка | Изображений |
+|---|---|---:|
+| 3f7df88611 | 1 копейка | 4 |
+| 9be77fd7a5 | 1 рубль «Олимпиада-80», Кремль | 4 |
+| 97f3a88f7d | 1 рубль регулярного выпуска | 3 |
+| bbef1fe7fc | 10 копеек | 14 |
+| e0db0b5fea | 10 рублей «Велоспорт» | 1 |
+| 359e1bae6c | 10 рублей «Гребля» | 1 |
+| a5dcad5be7 | 10 рублей «Догони девушку» | 1 |
+| b8a90a0214 | 10 рублей «Прыжки с шестом» | 1 |
+| dfde45c076 | 100 рублей «Гребной канал» | 1 |
+| d888a81d11 | 100 рублей «Центральный стадион» | 1 |
+| 03ae69679e | 15 копеек | 5 |
+| a7d9ef44a0 | 150 рублей «Дискобол» | 1 |
+| bda53e4081 | 2 копейки | 5 |
+| 02ad73e66c | 20 копеек | 5 |
+| 19ce633692 | 3 копейки | 8 |
+| 342458f409 | 5 копеек | 9 |
+| be77c12008 | 5 рублей «Бег» | 1 |
+| 595d7a3bb0 | 5 рублей «Конный спорт» | 1 |
+| 4d98cc1fa5 | 5 рублей «Плавание» | 1 |
+| abc37929fa | 5 рублей «Прыжки в высоту» | 1 |
+| e35b1e0db0 | 50 копеек | 5 |
+| 56da3a6876 | Набор монет | 10 |
+| 3fd1384023 | Червонец «Сеятель» | 1 |
+
+### 1979 — 24 карточки
+
+| ID | Карточка | Изображений |
+|---|---|---:|
+| 672916a9fa | 1 копейка | 4 |
+| e4ababfc94 | 1 рубль «Олимпиада — Космос» | 1 |
+| 94326935a1 | 1 рубль «Олимпиада — МГУ» | 1 |
+| 36db037f10 | 1 рубль регулярного выпуска | 5 |
+| 09be25cebe | 10 копеек | 6 |
+| c8ab428c5f | 10 рублей «Баскетбол» | 1 |
+| 11ad78501f | 10 рублей «Бокс» | 1 |
+| 3e5442dcea | 10 рублей «Волейбол» | 1 |
+| 5d32fe9ab9 | 10 рублей «Дзюдо» | 1 |
+| 7b3541f15a | 10 рублей «Поднятие гири» | 1 |
+| b386ed8985 | 100 рублей «Велотрек» | 1 |
+| bc2c99308d | 100 рублей «Зал Дружба» | 1 |
+| 5a3a27c976 | 15 копеек | 6 |
+| 52d0d122f7 | 150 рублей «Борцы» | 1 |
+| 66f41d203c | 150 рублей «Колесница» | 1 |
+| 77fee16b6c | 2 копейки | 5 |
+| 9ae64de8fa | 20 копеек | 8 |
+| 85353eb3ef | 3 копейки | 9 |
+| ffb6f85495 | 5 копеек | 6 |
+| 8a88cf937f | 5 рублей «Метание молота» | 1 |
+| e034207f72 | 5 рублей «Штанга» | 1 |
+| 51bfdfb21c | 50 копеек | 5 |
+| ec76b66518 | Набор монет | 10 |
+| bd4e218f15 | Червонец «Сеятель» | 1 |
+
+## Методика и ограничения
+
+Для каждой карточки извлекались уникальные значения атрибутов `src`, `data-src` и `href`, оканчивающиеся на WebP/JPG/JPEG/PNG. Повторные ссылки на одно изображение внутри одной страницы учитывались один раз.
+
+Это техническая инвентаризация ссылок, а не визуальная атрибуция разновидностей. Не проверялись правильность подписей к фотографиям, принадлежность снимков конкретным штемпелям и фактическое наличие каждого файла в Git-дереве. Основные фото и записи каталога не менялись.
+
+Памятные рубли, олимпийские выпуски, памятные монеты крупных номиналов, наборы и червонцы «Сеятель» сохранены как самостоятельные карточки; их не следует смешивать с регулярной ходячкой.
+
+
+---
+
+# Исходный отчёт: AUDIT-GALLERY-SSSR-1980-1982.md
+
+# Индексация галерей СССР: 1980–1982
+
+Дата проверки: 23.12.2026  
+Каталог: 4173 карточки, 2838 вариантов.
+
+## Результат
+
+Проверены 48 HTML-страниц карточек: 23 за 1980 год, 13 за 1981 год и 12 за 1982 год. Все страницы получены из каталога и обработаны.
+
+Извлечено 265 вхождений локальных ссылок на изображения после удаления повторов внутри каждой страницы:
+- 1980 — 99;
+- 1981 — 87;
+- 1982 — 79.
+
+Прямых внешних URL изображений в проверенных атрибутах `src`, `data-src` и `href` не обнаружено.
+
+Важно: в этой партии проверялись HTML-страницы и извлечение ссылок. Фактическое наличие каждого файла в Git-дереве и глобальная дедупликация между разными карточками не проверялись. Поэтому 265 — число вхождений, не число уникальных файлов.
+
+## 1980 — 23 карточки
+
+| ID | Карточка | Изображений |
+|---|---|---:|
+| 68111b4ad7 | 1 копейка | 7 |
+| e0230bcffe | 1 рубль, Моссовет | 1 |
+| bb5ff04ad1 | 1 рубль, Факел | 1 |
+| 106413a2c1 | 1 рубль регулярного выпуска | 5 |
+| 09810301dc | 10 копеек | 8 |
+| a5cc549dfa | 10 рублей, гонки на оленьих упряжках | 1 |
+| 7b717e988f | 10 рублей, перетягивание каната | 1 |
+| cad567f1f7 | 10 рублей, танец орла и хуреш | 1 |
+| 9b4c4b3b9d | 100 рублей, факел | 1 |
+| 3a07632d51 | 15 копеек | 9 |
+| ab01fae788 | 150 рублей, бегуны | 1 |
+| 95c3d3f70a | 2 копейки | 4 |
+| c8f3d2d456 | 20 копеек | 13 |
+| 8e5ab12aca | 3 копейки | 11 |
+| 33a44deb5c | 5 копеек | 4 |
+| fbdee9f6b8 | 5 рублей, гимнастика | 1 |
+| 61866ad547 | 5 рублей, городки | 1 |
+| 9e3e7edc13 | 5 рублей, конная игра «исинди» | 1 |
+| 3a06880e2e | 5 рублей, стрельба из лука | 1 |
+| 58170a10a6 | 50 копеек | 6 |
+| 97df54ce01 | Набор, мягкая упаковка | 10 |
+| 47e16e313d | Набор, жёсткая упаковка | 10 |
+| a5357da8a5 | Червонец «Сеятель» | 1 |
+
+## 1981 — 13 карточек
+
+| ID | Карточка | Изображений |
+|---|---|---:|
+| 419e614bb5 | 1 копейка | 7 |
+| 68296d1278 | 1 рубль, Гагарин | 1 |
+| 541231ea83 | 1 рубль, Дружба | 1 |
+| 9decab0743 | 1 рубль регулярного выпуска | 5 |
+| 676d8c0031 | 10 копеек | 7 |
+| fbc9826ce0 | 15 копеек | 8 |
+| fdbf96ee27 | 2 копейки | 6 |
+| 2eeab2b6ca | 20 копеек | 13 |
+| 6635fb57e4 | 3 копейки | 15 |
+| da9906c6d3 | 5 копеек | 8 |
+| bee56f788f | 50 копеек | 5 |
+| ce3f5f079d | Набор монет | 10 |
+| ed4e1e2d1c | Червонец «Сеятель» | 1 |
+
+## 1982 — 12 карточек
+
+| ID | Карточка | Изображений |
+|---|---|---:|
+| d88305efe3 | 1 копейка | 6 |
+| d33e108a27 | 1 рубль регулярного выпуска | 3 |
+| 8df745d4d4 | 1 рубль, 60 лет СССР | 5 |
+| ab66b8c91f | 10 копеек | 8 |
+| 2d2e0b75c4 | 15 копеек | 5 |
+| 84961671ae | 2 копейки | 7 |
+| f0f290fbda | 20 копеек | 13 |
+| abff746c97 | 3 копейки | 10 |
+| 9572985e7c | 5 копеек | 6 |
+| fe5e7c2469 | 50 копеек | 5 |
+| 7c0cddef09 | Набор монет | 10 |
+| 32660fba95 | Червонец «Сеятель» | 1 |
+
+## Методика и ограничения
+
+Из HTML извлекались уникальные значения атрибутов `src`, `data-src` и `href`, указывающие на WebP/JPG/JPEG/PNG. Относительные локальные пути приводились к виду `images/имя-файла`. Повторные ссылки на один файл внутри одной страницы учитывались один раз.
+
+Это технический индекс ссылок, а не визуальная атрибуция разновидностей. Наличие фотографии в галерее само по себе не доказывает, что снимок правильно подписан или относится к указанному штемпелю. Основные фотографии и записи каталога не менялись.
+
+Олимпийские памятные монеты, тематические выпуски, наборы и червонцы «Сеятель» учитываются как самостоятельные карточки и не смешиваются с регулярной ходячкой.
+
+
+---
+
+# Исходный отчёт: AUDIT-MATRIX-REGULAR-USSR.md
+
+# Матрица аудита обычной ходячки СССР
+
+Срез: 22.12.2026. Источники: `PROGRESS.md`, `AUDIT-2026-12.md`, текущий `data/catalog.json` (main).
+
+## Легенда
+- ✓ — номинал закрыт по реестру аудита.
+- ~ — работы уже выполнялись, но полнота по номиналу не подтверждена; повторно не запускать без точечного основания.
+- ? — нет подтверждения полного аудита номинала.
+- ! — расхождение между реестром и каталогом.
+- — — регулярной карточки этого номинала в текущем каталоге нет; это не доказывает, что выпуск должен существовать.
+- ◐ — первый проход выполнен, но остаются проверки синхронизации, источников или специальных выпусков.
+
+| Год | ½ коп. | 1 коп. | 2 коп. | 3 коп. | 5 коп. | 10 коп. | 15 коп. | 20 коп. | 50 коп. | 1 руб. | 5 руб. | 10 руб. | Червонец | Примечание |
+|---:|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1921 | — | — | — | — | — | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | Закрыто по реестру. |
+| 1922 | — | — | — | — | — | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | Закрыто по реестру. |
+| 1923 | — | — | — | — | — | ✓ | ✓ | ✓ | — | — | — | — | ✓ | Закрыто по реестру. |
+| 1924 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | Закрыто по реестру. |
+| 1925 | ✓ | ✓ | ✓ | — | — | ✓ | ✓ | ✓ | ✓ | — | — | — | — | Закрыто по реестру. |
+| 1926 | — | ✓ | ✓ | ✓ | ✓ | — | — | — | ✓ | — | — | — | — | Закрыто по реестру. |
+| 1927 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | — | Закрыто по реестру. |
+| 1928 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | — | — | Закрыто по реестру. |
+| 1929 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | — | — | Закрыто по реестру. |
+| 1930 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | — | — | Закрыто по реестру. |
+| 1931 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | — | — | Закрыто по реестру. |
+| 1932 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | — | — | Закрыто по реестру. |
+| 1933 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | — | — | Закрыто по реестру. |
+| 1934 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | — | — | Закрыто по реестру. |
+| 1935 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | — | — | Закрыто по реестру. |
+| 1936 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | — | — | Закрыто по реестру. |
+| 1937 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | — | — | Закрыто по реестру. |
+| 1938 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | — | — | Закрыто по реестру. |
+| 1939 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | — | — | Закрыто по реестру. |
+| 1940 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | — | — | Закрыто по реестру. |
+| 1941 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | — | — | Закрыто по реестру. |
+| 1942 | — | — | — | — | — | ✓ | ✓ | ✓ | — | — | — | — | — | Закрыто по реестру. |
+| 1943 | — | — | — | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | — | — | Закрыто по реестру. |
+| 1944 | — | — | — | — | — | ✓ | ✓ | ✓ | — | — | — | — | — | Закрыто по реестру. |
+| 1945 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | — | — | Закрыто по реестру. |
+| 1946 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | — | — | Закрыто по реестру. |
+| 1947 | — | — | — | — | — | — | — | — | — | — | — | — | — | Регулярного выпуска в обращение не было. В `data/catalog.json` отдельно находятся 7 записей типа `other`; в `data/probnye.json` — 7 документированных пробных/демонстрационных позиций 1–20 копеек и предварительное упоминание рубля. Не засчитывать в обычную ходячку; исследование 1947 года вести отдельно с учётом дискуссии об иррегулярном чекане. |
+| 1948 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | — | — | Закрыто по реестру. |
+| 1949 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | — | — | Закрыто по реестру. |
+| 1950 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | — | — | Закрыто по реестру. |
+| 1951 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | — | — | Закрыто по реестру. |
+| 1952 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | — | — | Закрыто по реестру. |
+| 1953 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | — | — | Закрыто по реестру. |
+| 1954 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | — | — | Закрыто по реестру. |
+| 1955 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | — | — | Закрыто 22.12.2026: 7 регулярных номиналов, 11 вариантов; исправлены пропуски в JSON по 10 и 15 копейкам, поиск синхронизирован через search-extra. |
+| 1956 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | — | — | Закрыто 22.12.2026: 7 регулярных номиналов, 11 вариантов; JSON / таблицы / виджеты / счётчики совпадают. Пробные 50 копеек и рубли 1956 года учитываются отдельно. |
+| 1957 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | — | — | Закрыто 22.12.2026: 7 регулярных номиналов, 24 подтверждённых варианта; JSON / таблицы / виджеты / счётчики синхронизированы. Спорная «Аляска» у 10 копеек не считается самостоятельной разновидностью. Годовой экспортный набор из 4 монет учтён отдельно; пробные монеты — в отдельном реестре. |
+| 1961 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | Все девять регулярных номиналов закрыты; годовой набор проверен отдельно, поисковый индекс: 9 монет + 1 набор. |
+| 1962 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | — | — | Семь регулярных номиналов закрыты; годовой набор отдельно (7 монет + жетон ЛМД); поисковый индекс: 7 монет + 1 набор. |
+| 1963 | — | ✓ | ✓ | — | — | — | — | — | — | — | — | — | — | Только 1 и 2 копейки регулярного выпуска; неофициальный двухмонетный комплект отдельно в `other`; официального годового набора нет. |
+| 1964 | — | ✓ | ✓ | — | — | — | — | — | ✓ | ✓ | — | — | — | Четыре регулярных номинала закрыты; официальный годовой набор отдельно (4 монеты + жетон ЛМД); поисковый индекс: 4 монеты + 1 набор. |
+| 1965 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | Все девять регулярных номиналов закрыты; официальный набор отдельно (9 монет + жетон); 10 копеек — 1 обычная + 2 наборные позиции; памятный рубль отдельно. |
+| 1966 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | Все девять регулярных номиналов закрыты; официальный набор отдельно (9 монет + жетон); 2 коп. — 2 позиции Адрианова, 3 коп. — 3 позиции, 10 коп. — 1 обычная + 1 наборная; 20 коп. на заготовке 1967 года отдельно. |
+| 1967 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | Все девять регулярных номиналов закрыты; годовой набор отдельно (9 регулярных монет + жетон ЛМД); 2 и 3 копейки сверены по Адрианову/Федорину; наборный новодел рубля и 15 копеек на юбилейной заготовке отделены. |
+| 1968 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | Все девять регулярных номиналов закрыты; годовой набор отдельно (9 монет + жетон ЛМД, 2 комплектации); Федорин/Адрианов сверены, JSON/таблицы/виджеты/поиск синхронизированы. |
+
+| 1969 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | Все девять регулярных номиналов закрыты; официальный годовой набор отдельно (9 монет + жетон ЛМД); страницы, JSON, таблицы, виджеты и поиск синхронизированы и проверены после публикации. |
+| 1970 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | Закрыто: 9 регулярных номиналов, памятный рубль, годовой набор и отдельные пробные объекты сверены; 11 карточек опубликованы. Поиск проверен браузером: 1/1/11 результатов для запросов «15 копеек 1970» / «2 копейки 1970» / «1970». Расхождения толщины 2 и 15 копеек документированы; №138 для 15 копеек подтверждён аукционом №97 и каталогами. После закрытия внесена точечная правка толщины 50 копеек: 1,7 мм по большинству источников, при 1,5 мм у SovMint/vse-monety. |
+
+## Правило обновления
+После каждой партии обновлять конкретные ячейки, указывать источник подтверждения и дату. Статус нельзя повышать до ✓ только по наличию карточки или общей фразе о проверке периода.
+
+| 1971 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | Закрыто: 9 регулярных номиналов и набор проверены; 10 карточек опубликованы. Поиск проверен браузером: «1971» — 10; «5 копеек 1971» — 1; «Адрианов 215» — 1; «Федорин 150 1971» — 1. Варианты, номера каталогов, поисковые данные и виджеты синхронизированы. Толщины и материал жетона с противоречиями источников раскрыты на страницах; пробных записей за 1971 в реестре нет. |
+
+| 1972 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | Закрыто: 9 регулярных номиналов и набор проверены; 10 карточек опубликованы. Поиск проверен браузером: «1972» — 10; «2 копейки 1972» — 1; «50 копеек 1972» — 1; «Адрианов 216» — 1. Таблицы разновидностей и виджеты синхронизированы; толщины и материал жетона с расхождениями источников раскрыты. Две пробные плакеты 1972 года отделены от монет и не включены в реестр пробных монет. |
+| 1973 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | Закрыто: 9 регулярных номиналов и годовой набор проверены; 10 карточек. Браузерный поиск: «Федорин 152» — 1, «1973» — 10. Таблицы, счётчики и виджеты сверены; исправлены счётчик разновидностей 1 копейки и номер Адрианова №213 в таблице 15 копеек. Подтверждённых пробных монет с датой 1973 не найдено; упоминание штемпеля 1973 в пробе 1979 года не является пробой 1973 года.
+
+| 1974 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | Закрыто: 9 регулярных номиналов + 2 годовых набора (мягкий/жёсткий), 11 карточек. Таблицы, счётчики, виджеты и поиск проверены после публикации. Исправлены метка 50 копеек (1 разновидность), атрибуция наборных 20 копеек (шт. 2.3 от 3 копеек 1971, Федорин №126Н) и подпись спецчекана 2 копеек (шт. 1.13, Федорин №124). Пробных монет с датой 1974 не подтверждено; «белые» 3 копейки — не проба. Памятных монет с датой 1974 не найдено; медали отдельно. Браузер: «1974» — 11, «Федорин 154» — 2, «Федорин 124» — 2, «Федорин 125» — 4, «20 копеек 1974» — 1. Деплой `b5b36fba` — success. |
+
+| 1975 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | Закрыто: 9 регулярных номиналов + памятный рубль «30 лет Победы», 2 годовых набора и инвестиционный червонец «Сеятель» — 13 карточек; отдельно 2 пробных прототипа рубля №453а/453б. Исправлены толщины 15/50 копеек, тип жетона мягкого набора, дата гурта юбилейного рубля и карточка пробного выпуска. Поиск: «1975» — 14 (13+1); «Федорин 453а» — 1 отдельная пробная карточка. 404 устранён. Деплой `ff30cd06` — success. |
+
+| 1976 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | Закрыто: 9 регулярных номиналов + жёсткий годовой набор + инвестиционный червонец — 11 карточек; мягкий набор и пробные монеты не подтверждены. Добавлены варианты 1 рубля №27а и 3 копеек №169; таблицы/счётчики/виджеты согласованы. В наборе: 2 коп. №128, 3 коп. №167/168, 5 коп. №123, 10 коп. №140, 50 коп. №40; тираж 55 000. Поиск: «1976» — 11; «Федорин 27а» — 1; «Федорин 169» — 1; «Федорин 128» — 5; «червонец 1976» — 1. Деплой `79e42d71` — success. |
+| 1977 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | Закрыто по объёму аудита: 9 регулярных номиналов, 10 памятных монет, годовой набор и инвестиционный червонец — 21 карточка; отдельно учтён документированный пробный вариант. Варианты, таблицы, счётчики, ценовые блоки и источники проверены; поисковый индекс программно сверен по логике `assets/app.js`: 22 активных результата (21 карточка + 1 пробная запись), 2 redirect исключены. GitHub Pages deploy `50637323834` — success. Неустранённые расхождения по тиражам «Таллина», «Карты СССР» и «Спорта и мира» оставлены в карточках с альтернативами и ссылками; первичные ведомости не обнаружены. Тождество названий пробного проекта «Флаг» / «Вся власть Советам» не доказано — в каталоге не объединять сверх подтверждённого. |
+
+| 1978 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | Закрыто 21.12.2026: 23 карточки (9 регулярных, 12 памятных, годовой набор, червонец). Ценовые блоки теперь добавлены во все 23 карточки; цены разделены по вариантам, качеству и дворам. Поиск после объединения `search.json` и `search-extra.json` даёт 23 активных результата; старый ID `b8f80f2587` переопределён как redirect на `9be77fd7a5`. Ценовое наполнение всех 23 карточек завершено; во все 12 памятных карточек добавлены также сводные FCoins цены и счётчики проходов по дворам/качеству. Начата сверка тиражей: 10 рублей «Гребля» и «Прыжки с шестом» согласуются при суммировании дворов; «Велоспорт» исправлен; «Бег»/«Плавание» имеют расхождение 10 экземпляров. По 100 рублям и 150 рублям тиражи по дворам/качеству сверены и суммы совпадают с общими значениями. По 10 руб. «Велоспорт» исправлена ошибочная строка; ANUMIS/FCoins дают разную детализацию. В 1 рубле «Кремль» добавлены четыре сочетания штемпелей (два с IV и два с зеркальным VI), навигация исправлена. По 5 руб. «Бег»/«Плавание» остаётся расхождение UNC на 10 монет. Набор 1978: 60 000 по каталогам / 64 500 по Моисеенко; 3 коп. №176 (Н) только в наборах, R-3. Червонец: 1 050 000 по Моисеенко, 1 000 000 по FCoins/Банку России, 350 000/285 000 по альтернативным источникам. Редкие кандидаты: 2 коп. №133, 3 коп. №174 (оценки 50–100 тыс., без проходов), 3 коп. №176 (только наборы), 5 коп. №126 (21 тыс. MS67 PL); 10/100 руб. «Гребной канал» ММД-R. По 5 руб. «Бег»/«Плавание» сохраняются расхождения UNC. По 10 руб. «Гребля»/«Догони девушку» и 100 руб. «Центральный стадион» спорна атрибуция ММД/ЛМД; «Гребной канал» имеет редкий ММД-R. Цены FCoins обновлены по сводным страницам №9/10. Прямые страницы подтвердили разбивку UNC/Proof по дворам для «Гребли» и «Догони девушки»; 509 500 улучшенных рублей «Кремль» источники по-разному называют Proof/Proof-like. По «Догони девушку» детализация Gdenashel требует первичной проверки; финальная сверка карточек и публикация выполнены; год закрыт. Три спорные атрибуции/разбивки оставлены в примечаниях и не блокируют закрытие. |
+| 1979 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | Закрыто: 9 регулярных номиналов, 13 памятных выпусков, годовой набор и инвестиционный червонец; после дополнительной сверки 20 копеек исправлена классификация: №133–135 включены как три варианта. Каталог и коллекционный виджет синхронизированы. |
+| 1980 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | Закрыто: 9 регулярных номиналов, 11 памятных выпусков, 2 годовых набора и инвестиционный червонец; проверены штемпели, перепутки, дворы, тиражи и качество чеканки. |
+| 1981 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | ✓ | Закрыто: 9 регулярных номиналов, 2 памятных рубля, годовой набор и инвестиционный червонец; сверены штемпели, гурты, новоделы 1988 года и тиражи. |
+| 1982 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | ✓ | Закрыто: все 9 регулярных номиналов, памятный рубль «60 лет СССР» (UNC/Proof 1982 и новодел 1988), червонец ЛМД/ММД и жёсткий годовой набор проверены. По набору отмечены расхождения в аукционных номерах отдельных монет; фиксированный состав штемпелей без фото не утверждается. |
+| 1983 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | Закрыто: все 9 регулярных номиналов, три памятных рубля, жёсткий набор ЛМД проверены. Памятные 5/10 руб. и червонец в 1983 году не выпускались. |
+| 1984 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | Закрыто: все 9 регулярных номиналов, три памятных рубля (обычный UNC, стародел Proof 1984, новодел Proof 1988), редкая ошибка даты 1985 на новоделе Пушкина и жёсткий годовой набор ЛМД проверены. У 20 и 50 копеек учтены дополнительные подтипы Адрианова. Тираж набора не подтверждён; аукционные списки штемпелей набора расходятся. |
+| 1985 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | Закрыто: все 9 регулярных номиналов, четыре памятных рубля (Ленин, 40 лет Победы, XII фестиваль, Энгельс) и два годовых набора ЛМД (мягкий/жёсткий). У памятных выпусков разделены обычный чекан, Proof 1985 и новодел Proof 1988; отмечены ошибки даты на новоделах Ленина и Энгельса. У наборов тираж не установлен; штемпельные списки в аукционных описаниях расходятся. |
+| 1986 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | Закрыто: все 9 регулярных номиналов, два памятных рубля («Год мира», «Ломоносов») и два годовых набора ЛМД (мягкий/жёсткий). По наборам подтверждены состав и упаковка; тираж не установлен. Проверены наборные штемпели 10 и 15 копеек, перепутки и гуртовая ошибка 50 копеек. |
+| 1987 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | Закрыто: все 9 регулярных номиналов (1, 2, 3, 5, 10, 15, 20, 50 копеек и 1 рубль). Отдельно проверены памятные рубли «70 лет Октября», «Бородино — барельеф/обелиск», «Циолковский», памятные 3 и 5 рублей серии 70-летия Октября, а также жёсткий годовой набор ЛМД. В журнале отмечены разночтения по тиражам и составу набора. |
+| 1988 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | Закрыто: все 9 регулярных номиналов. Отдельно проверены 11 памятных выпусков (2 памятных рубля, 2 серебряных 3 рубля, 3 пятирублёвки, 25/50/100/150 рублей из драгметаллов) и мягкий/жёсткий годовые наборы. У рубля №43(Н) с гуртом 1989 подлинность не подтверждена; состав штемпелей наборов варьируется. |
+| 1989 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | Закрыто: 9 регулярных номиналов, 16 карточек памятных выпусков (17 исполнений/строк из-за UNC/Proof «Русского балета») и 2 годовых набора. У наборов выявлена ошибка поля номинала «1 копейка»; оставлена отдельной технической задачей. |
+| 1990 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | Закрыто: 9 регулярных номиналов, 21 карточка памятных выпусков (22 исполнения с UNC/Proof «Русского балета») и 2 годовых набора. Наборы проверены: мягкий — 9 монет + жетон ЛМД/ММД; жёсткий — 9 монет + жетон ЛМД и шильдик. Тиражи не установлены; ошибки поля номинала исправлены. Всего 32 карточки, год закрыт. |
+| 1991 | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | — | 1, 2, 3, 5, 10, 15 и 20 копеек проверены. Для 10 копеек нового образца подтверждён единый регулярный выпуск Федорина №177; две карточки «Банк СССР»/«ГКЧП» объединены. Для 50 копеек нового образца подтверждён единый выпуск Федорина №67; дубль «ГКЧП»/«Банк СССР» объединён. Старые 50 копеек 1991 года проверены: Федорин №65 (шт.2Л, ЛМД) и №66 (шт.2М, ММД), 24 мм; буква двора справа от герба. Для 1 рубля нового образца подтверждён единый выпуск Федорина №49; дубль «ГКЧП»/«Банк СССР» объединён. Для 5 рублей подтверждены две разновидности: ЛМД №2 и ММД №3; отдельная карточка «ГКЧП» объединена с основной записью. Для 10 рублей подтверждены четыре исполнения: ЛМД обычные ости №15, ЛМД раздвоенные ости №15*, ММД №16 и дата 1992 ЛМД; дубль «ГКЧП» объединён. Годовые наборы проверены отдельно: мягкий — 9 монет + жетон, исполнения ЛМД и ММД; жёсткий — 9 монет + жетон ЛМД + годовая плашка. Тиражи не установлены. Старый рубль 1991 года проверен: Федорин №47 (шт.3Л, ЛМД, реверс А) и №48 (шт.3М, ММД, реверс Б), 27 мм; у ММД изображение на реверсе крупнее и кант уже. Оба старых типа не объединять с новыми выпусками Госбанка. |
+
+
+---
+
+# Исходный отчёт: AUDIT-PHOTO-2026-12-23.md
+
+# Технический аудит изображений каталога
+
+Дата проверки: 23.12.2026.
+
+## Сводка
+
+- Карточек в каталоге: 4173; поле `total`: 4173.
+- Описаний вариантов: 2838; поле `variantsTotal`: 2838.
+- Файлов в `images/`: 8608.
+- Карточек с основным изображением WebP: 4120.
+- Уникальных путей основных изображений: 3585.
+- Карточек без поля изображения: 12.
+- Карточек с заглушкой `assets/placeholder.svg`: 41.
+- Ссылок на отсутствующие файлы: 0.
+- Статических страниц `coin/<id>/index.html`: 4210; карточек без страницы: 0.
+
+## Карточки без изображения
+
+- `abf7e1b0b7` — 25 пенни 1876 года (imperia, 1876).
+- `ffee5301d6` — 1 пенни 1882 года (imperia, 1882).
+- `68e04a0dca` — 1/4 копейки 1882 года (imperia, 1882).
+- `3c3d21725d` — 3 копейки 1884 года (imperia, 1884).
+- `61893fb2bb` — 1 копейка 1885 года (imperia, 1885).
+- `d76045b2ca` — 1/2 копейки 1886 года (imperia, 1886).
+- `24274ae934` — 1/2 копейки 1887 года (imperia, 1887).
+- `289cf8242f` — 1/4 копейки 1888 года (imperia, 1888).
+- `ab40bb4062` — 2 копейки 1888 года (imperia, 1888).
+- `ff15a91893` — 5 пенни 1888 года (imperia, 1888).
+- `c1a42f845f` — 25 пенни 1894 года (imperia, 1894).
+- `59453924cf` — 25 копеек 1898 года (imperia, 1898).
+
+## Карточки с заглушкой
+
+- `cc6fe89f20` — 2 рубля 2001 года (rf, 2001).
+- `a356061042` — 3 рубля 2017 Церковь Спаса (rf, 2017).
+- `1ab7d25e4a` — 1 копейка 2024 года СПМД (rf, 2024).
+- `1kop2023m1` — 1 копейка 2023 года ММД (rf, 2023).
+- `2r2026mmd1` — 2 рубля 2026 года ММД (rf, 2026).
+- `10r2024mmd1` — 10 рублей 2024 года ММД (rf, 2024).
+- `10r2024spmd1` — 10 рублей 2024 года СПМД (rf, 2024).
+- `1r2024mmd1` — 1 рубль 2024 года ММД (rf, 2024).
+- `1r2024spmd1` — 1 рубль 2024 года СПМД (rf, 2024).
+- `5r2024mmd1` — 5 рублей 2024 года ММД (rf, 2024).
+- `5r2024spmd1` — 5 рублей 2024 года СПМД (rf, 2024).
+- `2r2024mmd1` — 2 рубля 2024 года ММД (rf, 2024).
+- `2r2024spmd1` — 2 рубля 2024 года СПМД (rf, 2024).
+- `50k2024spmd1` — 50 копеек 2024 года СПМД (rf, 2024).
+- `10k2024spmd1` — 10 копеек 2024 года СПМД (rf, 2024).
+- `5k2024mmd1` — 5 копеек 2024 года ММД (rf, 2024).
+- `5k2024spmd1` — 5 копеек 2024 года СПМД (rf, 2024).
+- `1k2025spmd1` — 1 копейка 2025 года СПМД (rf, 2025).
+- `5k2025spmd1` — 5 копеек 2025 года СПМД (rf, 2025).
+- `10k2025spmd1` — 10 копеек 2025 года СПМД (rf, 2025).
+- `50k2025spmd1` — 50 копеек 2025 года СПМД (rf, 2025).
+- `1r2025mmd1` — 1 рубль 2025 года ММД (rf, 2025).
+- `1r2025spmd1` — 1 рубль 2025 года СПМД (rf, 2025).
+- `2r2025mmd1` — 2 рубля 2025 года ММД (rf, 2025).
+- `2r2025spmd1` — 2 рубля 2025 года СПМД (rf, 2025).
+- `5r2025mmd1` — 5 рублей 2025 года ММД (rf, 2025).
+- `5r2025spmd1` — 5 рублей 2025 года СПМД (rf, 2025).
+- `10r2025mmd1` — 10 рублей 2025 года ММД (rf, 2025).
+- `10r2025spmd1` — 10 рублей 2025 года СПМД (rf, 2025).
+- `1k2026spmd1` — 1 копейка 2026 года СПМД (rf, 2026).
+- `5k2026spmd1` — 5 копеек 2026 года СПМД (rf, 2026).
+- `10k2026spmd1` — 10 копеек 2026 года СПМД (rf, 2026).
+- `50k2026spmd1` — 50 копеек 2026 года СПМД (rf, 2026).
+- `1r2026mmd1` — 1 рубль 2026 года ММД (rf, 2026).
+- `1r2026spmd1` — 1 рубль 2026 года СПМД (rf, 2026).
+- `2r2026spmd1` — 2 рубля 2026 года СПМД (rf, 2026).
+- `5r2026mmd1` — 5 рублей 2026 года ММД (rf, 2026).
+- `5r2026spmd1` — 5 рублей 2026 года СПМД (rf, 2026).
+- `10r2026spmd1` — 10 рублей 2026 года СПМД (rf, 2026).
+- `5kop2023m1` — 5 копеек 2023 года ММД (rf, 2023).
+- `50kop2023m1` — 50 копеек 2023 года ММД (rf, 2023).
+
+## Повторное использование основного изображения
+
+Один и тот же путь изображения назначен нескольким карточкам в 137 группах. Это не автоматически ошибка: часть выпусков разных лет может использовать общий типовой снимок. Но такие изображения нельзя считать подтверждением конкретного года/штемпеля без видимой даты и сопоставления.
+
+- `images/01196d5d17464fbb.webp` (18 карточек): 1 рубль 1964 года [6362e62a09]; 1 рубль 1965 года [901aa59d59]; 1 рубль 1966 года [e6bbb581ca]; 1 рубль 1967 года [ee57d67eaa]; 1 рубль 1968 года [9cc65162e9]; 1 рубль 1969 года [d1995c2e9f]; 1 рубль 1970 года [b93daab4c1]; 1 рубль 1971 года [e909480ccd]; 1 рубль 1972 года [06f0f00bb4]; 1 рубль 1973 года [e7f004f8e8]; 1 рубль 1974 года [14d2adbb97]; 1 рубль 1975 года [1d2d43b51a]; 1 рубль 1976 года [1fe2329910]; 1 рубль 1977 года [34dc87b75f]; 1 рубль 1978 года [97f3a88f7d]; 1 рубль 1979 года [36db037f10]; 1 рубль 1980 года [106413a2c1]; 1 рубль 1981 года [9decab0743].
+- `images/2c5d2ef74144559d.webp` (18 карточек): 5 рублей 2014 года Белорусская операция [5a6cb8716d]; 5 рублей 2014 года Берлинская операция [babaa79fde]; 5 рублей 2014 года Битва за Днепр [db73f65ec3]; 5 рублей 2014 года Битва за Кавказ [8659c2728a]; 5 рублей 2014 года Битва за Ленинград [95cc09c566]; 5 рублей 2014 года Битва под Москвой [95b7765755]; 5 рублей 2014 года Будапештская операция [e5e013c1a5]; 5 рублей 2014 года Венская операция [04e8916d96]; 5 рублей 2014 года Висло-Одерская операция [273fba21b6]; 5 рублей 2014 года Восточно-Прусская операция [6c6cbdfd36]; 5 рублей 2014 года Днепровско-Карпатская операция [602f9d503c]; 5 рублей 2014 года Курская битва [7dc83fe0bb]; 5 рублей 2014 года Львовско-Сандомирская операция [d9130e2ab5]; 5 рублей 2014 года Освобождение Карелии и Заполярья [5d60a97755]; 5 рублей 2014 года Пражская операция [075bdc910c]; 5 рублей 2014 года Прибалтийская операция [373b0443d1]; 5 рублей 2014 года Сталинградская битва [925bd90b08]; 5 рублей 2014 года Ясско-Кишиневская операция [2e3ce00b15].
+- `images/2b1ebb0d4f406b70.webp` (17 карточек): 2 рубля 2012 года 200-летие победы в войне 1812 г. [82f66dac04]; 2 рубля 2012 года А.И Кутайсов [25937a5264]; 2 рубля 2012 года А.И. Остерман-Толстой [8888c8924d]; 2 рубля 2012 года А.П. Ермолов [129755ca28]; 2 рубля 2012 года Василиса Кожина [6b8d724cb8]; 2 рубля 2012 года Д.В. Давыдов [600ae1221e]; 2 рубля 2012 года Д.С. Дохтуров [bb743dbd6f]; 2 рубля 2012 года Император Александр 1 [4704660c79]; 2 рубля 2012 года Л.Л. Беннигсен [fcda0b26d2]; 2 рубля 2012 года М.А. Милорадович [2033ed1f5f]; 2 рубля 2012 года М.Б. Барклай де Толли [76d0c671e8]; 2 рубля 2012 года М.И. Кутузов [21c678db87]; 2 рубля 2012 года М.И. Платов [a57fae3d70]; 2 рубля 2012 года Н.А Дурова [928fdc4620]; 2 рубля 2012 года Н.Н. Раевский [6e46a97a31]; 2 рубля 2012 года П.И. Багратион [7258a159a1]; 2 рубля 2012 года П.Х. Витгенштейн [f48dae639e].
+- `images/1be22d64d6fbd8af.webp` (16 карточек): 5 копеек 1962 года [4536e7bb73]; 5 копеек 1965 года [210caf22a8]; 5 копеек 1966 года [18b0007261]; 5 копеек 1967 года [75ae4503ba]; 5 копеек 1968 года [67bc5ebd42]; 5 копеек 1969 года [9768d91f59]; 5 копеек 1970 года [dfebdce6fe]; 5 копеек 1971 года [42820b4f18]; 5 копеек 1972 года [1ee99a256b]; 5 копеек 1973 года [34ff526008]; 5 копеек 1974 года [2784440af6]; 5 копеек 1975 года [c3c38667e6]; 5 копеек 1976 года [07ab6655b2]; 5 копеек 1977 года [9e9eb5eb70]; 5 копеек 1978 года [342458f409]; 5 копеек 1979 года [ffb6f85495].
+- `images/023047d0c65411c7.webp` (15 карточек): 2 копейки 1900 года [d0f157c247]; 2 копейки 1901 года [cdcb05de38]; 2 копейки 1902 года [0f393116d9]; 2 копейки 1903 года [580d5e647e]; 2 копейки 1904 года [b6ef73639d]; 2 копейки 1905 года [a88764d1a9]; 2 копейки 1906 года [6ea016cca0]; 2 копейки 1907 года [f0cc200012]; 2 копейки 1908 года [79a6b0a01c]; 2 копейки 1909 года [60e108d889]; 2 копейки 1910 года [a9e985e213]; 2 копейки 1912 года [bf731b96ca]; 2 копейки 1913 года [fa3437c4d4]; 2 копейки 1914 года [224328e344]; 2 копейки 1915 года [88c13d8bfd].
+- `images/dceab8cb46389981.webp` (15 карточек): 10 копеек 1962 года [307f138874]; 10 копеек 1965 года [1652a60b1d]; 10 копеек 1966 года [4b955e294d]; 10 копеек 1967 года [67cf41e52b]; 10 копеек 1968 года [f269c40a90]; 10 копеек 1969 года [5bd612c513]; 10 копеек 1970 года [8dcab77654]; 10 копеек 1971 года [28792256bd]; 10 копеек 1972 года [6397496656]; 10 копеек 1973 года [7a72b3ae86]; 10 копеек 1974 года [94a40e638d]; 10 копеек 1975 года [636ff7a2da]; 10 копеек 1976 года [480cd95758]; 10 копеек 1977 года [f39d52154d]; 10 копеек 1978 года [bbef1fe7fc].
+- `images/4529d97fb51e3d7d.webp` (15 карточек): 15 копеек 1972 года [0da579db14]; 15 копеек 1973 года [654614127e]; 15 копеек 1974 года [f388cffc6d]; 15 копеек 1975 года [467b89f63c]; 15 копеек 1976 года [19c68a5c5d]; 15 копеек 1977 года [93c8ebe530]; 15 копеек 1978 года [03ae69679e]; 15 копеек 1979 года [5a3a27c976]; 15 копеек 1980 года [3a07632d51]; 15 копеек 1981 года [fbc9826ce0]; 15 копеек 1982 года [2d2e0b75c4]; 15 копеек 1983 года [264859737d]; 15 копеек 1985 года [82846d00ef]; 15 копеек 1986 года [7c5e79da9e]; 15 копеек 1987 года [f797272aba].
+- `images/4265b2e5d42db6f6.webp` (15 карточек): 5 рублей 2016 года 150-летие РИО [6fc6cb4780]; 5 рублей 2016 года Освобожд. Белграда [75fe1872af]; 5 рублей 2016 года Освобожд. Братиславы [f1fe3808c8]; 5 рублей 2016 года Освобожд. Будапешта [f062f7b5b8]; 5 рублей 2016 года Освобожд. Бухареста [301f083a83]; 5 рублей 2016 года Освобожд. Варшавы [abb0024dae]; 5 рублей 2016 года Освобожд. Вильнюса [6183797705]; 5 рублей 2016 года Освобожд. Кишинева [37c110024b]; 5 рублей 2016 года Освобождение Берлина [44798afe30]; 5 рублей 2016 года Освобождение Вены [d9bb6183a6]; 5 рублей 2016 года Освобождение Киева [6bf63c28bf]; 5 рублей 2016 года Освобождение Минска [ca80c2f659]; 5 рублей 2016 года Освобождение Праги [534f82c143]; 5 рублей 2016 года Освобождение Риги [543c8f3350]; 5 рублей 2016 года Освобождение Таллина [66bfa460af].
+- `images/8f4485449da7c0c2.webp` (11 карточек): 20 копеек 1961 года [bea0ef3494]; 20 копеек 1962 года [3f6b7153ac]; 20 копеек 1965 года [3636032669]; 20 копеек 1966 года [f8544df64d]; 20 копеек 1967 года [cfbac60dff]; 20 копеек 1968 года [929f54a55f]; 20 копеек 1969 года [7d0384ebfb]; 20 копеек 1970 года [3a3a9ddfc4]; 20 копеек 1971 года [ecdf14fd77]; 20 копеек 1972 года [0d02f61992]; 20 копеек 1973 года [c53345c541].
+- `images/1d9b0936af82d4bc.webp` (11 карточек): 50 копеек 1964 года [d4ae114089]; 50 копеек 1965 года [ae3c2851fb]; 50 копеек 1966 года [763aba3713]; 50 копеек 1967 года [1e0d158d2b]; 50 копеек 1968 года [a3cac59081]; 50 копеек 1969 года [1608224e74]; 50 копеек 1970 года [8241bd77dc]; 50 копеек 1971 года [7aa20b5998]; 50 копеек 1972 года [ea56cd5615]; 50 копеек 1973 года [a8f77e39ab]; 50 копеек 1974 года [705839f0a8].
+- `images/9c30326b65418c7c.webp` (11 карточек): 2 копейки 1980 года [95c3d3f70a]; 2 копейки 1981 года [fdbf96ee27]; 2 копейки 1982 года [84961671ae]; 2 копейки 1983 года [4e4f024ddf]; 2 копейки 1984 года [998d0b94a0]; 2 копейки 1985 года [b2fc39b8ba]; 2 копейки 1986 года [9fce91f9b5]; 2 копейки 1987 года [8ba7afe884]; 2 копейки 1988 года [bb56d5d4b2]; 2 копейки 1989 года [9dfab7f271]; 2 копейки 1990 года [32ad414868].
+- `images/a626be1b04671342.webp` (11 карточек): 25 рублей 2020 года А.И. Маслов, крейсер «Киров» [b3cc30f7d1]; 25 рублей 2020 года А.И. Судаев, автомат Судаева [c32b229b14]; 25 рублей 2020 года А.Н. Туполев, фронтовой бомбардировщик Ту-2 [030d150a91]; 25 рублей 2020 года А.С. Яковлев, истребитель Як-9 [a26a3e2b1e]; 25 рублей 2020 года Л.Л. Ермаш, катер типа «Д-3» [7c6d7772ce]; 25 рублей 2020 года М.Н. Логинов, 45-мм пушка 53-К [2d87c25f7f]; 25 рублей 2020 года П.М. Горюнов, пулемёт СГ-43 [40a5068dd5]; 25 рублей 2020 года С.А. Лавочкин, истребитель Ла-5 [97da8dfcc7]; 25 рублей 2020 года С.В. Ильюшин, штурмовик Ил-2 [db1474b12f]; 25 рублей 2020 года Ф.В. Токарев, пистолет ТТ [d48b72c2ef]; 25 рублей 2020 года м/ф Крокодил Гена [bffce4a409].
+- `images/d81da80f9512aa26.webp` (10 карточек): 1 копейка 1976 года [ce7039c6f3]; 1 копейка 1977 года [072a3d9802]; 1 копейка 1978 года [3f7df88611]; 1 копейка 1979 года [672916a9fa]; 1 копейка 1980 года [68111b4ad7]; 1 копейка 1981 года [419e614bb5]; 1 копейка 1982 года [d88305efe3]; 1 копейка 1983 года [697c36f11f]; 1 копейка 1984 года [0cbaf54f36]; 1 копейка 1985 года [6fada7108c].
+- `images/5da3d1c362cd9321.webp` (10 карточек): 5 рублей 2012 года Cражение при Березине [98577a8020]; 5 рублей 2012 года Бой при Вязьме [6d416276ca]; 5 рублей 2012 года Бородинское сражение [0395db684c]; 5 рублей 2012 года Взятие Парижа [7a5fefdf9f]; 5 рублей 2012 года Лейпцигское сражение [bb48eb027f]; 5 рублей 2012 года Малоярославецкое сражение [04b572360e]; 5 рублей 2012 года Смоленское сражение [091af61d03]; 5 рублей 2012 года Сражение при Красном [793b329ce3]; 5 рублей 2012 года Сражение у Кульма [0597902421]; 5 рублей 2012 года Тарутинское сражение [8dc4f4075b].
+- `images/939c55da074c8c52.webp` (9 карточек): 1 рубль 1982 года [d33e108a27]; 1 рубль 1983 года [5c576d0f75]; 1 рубль 1984 года [d32254e27f]; 1 рубль 1985 года [fcdab2733b]; 1 рубль 1986 года [2d74cd41a7]; 1 рубль 1987 года [a78f72c236]; 1 рубль 1988 года [385d1cb7ad]; 1 рубль 1989 года [189f02bf71]; 1 рубль 1990 года [0c9aac7886].
+- `images/25a2908fbe4205c3.webp` (9 карточек): 20 копеек 1982 года [f0f290fbda]; 20 копеек 1983 года [4eb8908937]; 20 копеек 1984 года [5c87ae4711]; 20 копеек 1985 года [7e96dfc55b]; 20 копеек 1986 года [24c7992bf4]; 20 копеек 1987 года [ff7350b6fe]; 20 копеек 1988 года [671ab11972]; 20 копеек 1989 года [8f45c5f165]; 20 копеек 1990 года [90ce1a02e8].
+- `images/53e9bd312ad83db0.webp` (9 карточек): 10 рублей 2009 года Древние города России - В. Новгород [c25824bfb4]; 10 рублей 2009 года Древние города России - Выборг [1a4a37565f]; 10 рублей 2009 года Древние города России - Галич [7ca23cb1ba]; 10 рублей 2009 года Древние города России - Калуга [e087334aaa]; 10 рублей 2009 года Еврейская автономная область [f47cbe4f11]; 10 рублей 2009 года Кировская область [b9976d687c]; 10 рублей 2009 года Республика Адыгея [50e13bb9ed]; 10 рублей 2009 года Республика Калмыкия [381f99e311]; 10 рублей 2009 года Республика Коми [727dc477cc].
+- `images/e0d55d38ec4237db.webp` (9 карточек): 10 рублей 2015 Город воинской славы Калач-на-Дону [1587c28809]; 10 рублей 2015 года Город воинской славы - Грозный [42f3ce7add]; 10 рублей 2015 года Город воинской славы - Малоярославец [4eb2f334c3]; 10 рублей 2015 года Город воинской славы - Можайск [3b7320e543]; 10 рублей 2015 года Город воинской славы - Петропавловск-Камчатский [c3aa5f381c]; 10 рублей 2015 года Город воинской славы - Таганрог [3dea4d4cad]; 10 рублей 2015 года Город воинской славы – Ковров [fabd280663]; 10 рублей 2015 года Город воинской славы – Ломоносов [704f7e86be]; 10 рублей 2015 года Город воинской славы – Хабаровск [d5ae98ed20].
+- `images/119727f0fd3b9ebe.webp` (9 карточек): 25 рублей 2019 года Б.М. Малинин, подводная лодка типа «Щука» [831226e5e5]; 25 рублей 2019 года В.Г. Грабин, пушка ЗИС-3 [faba995ae1]; 25 рублей 2019 года В.М. Петляков, самолёт Пе-2 [56ede2518b]; 25 рублей 2019 года Г.С. Шпагин, пистолет-пулемёт Шпагина [0e7d6513e3]; 25 рублей 2019 года Ж.Я. Котин, танк ИС-2 [6a7ab6c6eb]; 25 рублей 2019 года М.И. Кошкин, танк Т-34 [6ed0e272bc]; 25 рублей 2019 года Н.Н. Поликарпов, самолёт По-2 [509705937b]; 25 рублей 2019 года С.Г. Симонов, противотанковое ружьё Симонова [aef45a772b]; 25 рублей 2019 года Ф.Ф. Петров, гаубица М-30 [a077308e2f].
+- `images/29901efef1897ecc.webp` (8 карточек): 15 копеек 1961 года [3b4c9ad676]; 15 копеек 1962 года [00c4eacdc5]; 15 копеек 1965 года [c493fb143f]; 15 копеек 1966 года [b85dc08f6a]; 15 копеек 1967 года [58b8eba6cf]; 15 копеек 1968 года [f1c41db307]; 15 копеек 1970 года [974ac9be31]; 15 копеек 1971 года [78611e83ba].
+- `images/f42b1366cc992d47.webp` (8 карточек): 2 копейки 1965 года [32c0003d97]; 2 копейки 1966 года [84812ace71]; 2 копейки 1967 года [5fc96f3a99]; 2 копейки 1968 года [4f0550c4d0]; 2 копейки 1971 года [5a805dbc31]; 2 копейки 1972 года [94b0a4e160]; 2 копейки 1973 года [f1793b1425]; 2 копейки 1974 года [7dbdc8293e].
+- `images/758c5772a9c43d0f.webp` (8 карточек): 20 копеек 1974 года [3b7ef8f321]; 20 копеек 1975 года [c0372fdc67]; 20 копеек 1976 года [fe48da61ac]; 20 копеек 1977 года [7fd888ad8d]; 20 копеек 1978 года [02ad73e66c]; 20 копеек 1979 года [9ae64de8fa]; 20 копеек 1980 года [c8f3d2d456]; 20 копеек 1981 года [2eeab2b6ca].
+- `images/a82dfa4185b4c55e.webp` (8 карточек): 10 рублей 2011 года Город воинской славы - Белгород [e00d07cbfa]; 10 рублей 2011 года Город воинской славы - Владикавказ [535f6929a8]; 10 рублей 2011 года Город воинской славы - Елец [3a2c08d4e3]; 10 рублей 2011 года Город воинской славы - Ельня [70b5641670]; 10 рублей 2011 года Город воинской славы - Курск [ff53c1be3f]; 10 рублей 2011 года Город воинской славы - Малгобек [9c9e8507bb]; 10 рублей 2011 года Город воинской славы - Орёл [ce650b45f9]; 10 рублей 2011 года Город воинской славы - Ржев [914362332a].
+- `images/dd7c4a661ae379f2.webp` (8 карточек): 10 рублей 2012 года Город воинской славы - Великие Луки [3d3b74cfbf]; 10 рублей 2012 года Город воинской славы - Великий Новгород [cbef10bb55]; 10 рублей 2012 года Город воинской славы - Воронеж [40a6dc7f1b]; 10 рублей 2012 года Город воинской славы - Дмитров [0b5aa24c56]; 10 рублей 2012 года Город воинской славы - Луга [36101436ef]; 10 рублей 2012 года Город воинской славы - Полярный [693674b370]; 10 рублей 2012 года Город воинской славы - Ростов-на-Дону [9235f2cdcc]; 10 рублей 2012 года Город воинской славы - Туапсе [181888c79d].
+- `images/87a7825b064b90b1.webp` (8 карточек): 10 рублей 2013 года Город воинской славы - Архангельск [75983c7c26]; 10 рублей 2013 года Город воинской славы - Брянск [8d96cd6eb1]; 10 рублей 2013 года Город воинской славы - Волоколамск [3fbf010ead]; 10 рублей 2013 года Город воинской славы - Вязьма [f184199c5c]; 10 рублей 2013 года Город воинской славы - Козельск [c7fd4d277e]; 10 рублей 2013 года Город воинской славы - Кронштадт [86428d0a1e]; 10 рублей 2013 года Город воинской славы - Наро-Фоминск [6b4912d348]; 10 рублей 2013 года Город воинской славы - Псков [5f995db98a].
+
+Показаны 25 наиболее крупных групп; всего групп с повторным путём: 137.
+
+## Полные дубликаты файлов
+
+По Git blob SHA обнаружено 13 групп полностью идентичных файлов (27 файлов в группах). Ничего не удалялось.
+
+- `images/2d0d3b8bdc704145.webp`, `images/e43f8484a5574c80.webp`.
+- `images/39d9608422343ee8.webp`, `images/64bb1de7cf5cb185.webp`.
+- `images/3d14d8aadd1cefe0.webp`, `images/dd7c4a661ae379f2.webp`.
+- `images/4d9296fa28f72d52.webp`, `images/996dd6b9aaa0369b.webp`.
+- `images/564d4871513bf67b.webp`, `images/a82dfa4185b4c55e.webp`.
+- `images/56d0b75ec674732c.webp`, `images/e0d3e679fffb4a40.webp`, `images/fe609146dad9beb9.webp`.
+- `images/57a83f43ec795440.webp`, `images/a512f586edd404c8.webp`.
+- `images/6d432ef04ec10ef7.webp`, `images/87a7825b064b90b1.webp`.
+- `images/6f555072aa232717.webp`, `images/8c68b51ed6a83587.webp`.
+- `images/7289c42a314c53d9.webp`, `images/da494fcf6a8753f0.webp`.
+- `images/7426d400bf254a24.webp`, `images/def1189828e4db7f.webp`.
+- `images/ba5ef677dd8644b0.webp`, `images/e7760300d1d1ac7c.webp`.
+- `images/c2e3f42b19ec4295.webp`, `images/fdb61f47177a2230.webp`.
+
+## Изображения вне поля основного фото
+
+В папке images находится 8608 файлов, тогда как каталог ссылается на 3585 уникальных путей основных изображений. Остальные 5023 файлов нельзя автоматически считать мусором: страницы монет могут содержать дополнительные фотографии в галерее, а старые и альтернативные изображения требуют проверки по HTML-страницам. В частности, на странице 10 копеек 2011 года обнаружены семь фотографий галереи, из которых только одна указана как основная в data/catalog.json.
+
+## Решения
+
+- Не удалять повторяющиеся изображения: точное совпадение файла само по себе не доказывает, что ссылка лишняя.
+- Не подставлять случайные фотографии вместо 12 отсутствующих изображений.
+- Не заменять 41 заглушку неподтверждёнными изображениями из сторонних каталогов.
+- Следующий безопасный этап — автоматический обход страниц coin/* для извлечения всех изображений галерей, затем визуальная сверка кандидатов по годам и номиналам.
+
+## Открытые задачи
+
+1. Для 12 карточек без изображения найти фотографии именно соответствующего года/номинала либо оставить честную заглушку.
+2. Для 41 карточки с заглушкой собрать изображения из проверяемых источников и указать источник каждого снимка.
+3. Проверить 137 групп повторно используемых основных изображений: отделить осознанные типовые фото от ошибочного назначения одного снимка разным годам.
+4. Составить полный индекс всех фотографий, используемых в галереях страниц, чтобы отличить дополнительные снимки от действительно неиспользуемых файлов.
+5. После индекса провести визуальную сверку разновидностей СССР и РФ; не считать одно фото монеты доказательством всех штемпельных вариантов.
+
+## Методика и ограничения
+
+- Проверены GitHub recursive tree, `data/catalog.json` и отдельные HTML-страницы карточек.
+- Существование основного файла проверено по дереву репозитория.
+- Полное визуальное сравнение 8 608 изображений в этом проходе не выполнялось.
+- Повторный путь/одинаковый Git blob фиксируется как технический сигнал, а не как доказанная ошибка нумизматической атрибуции.
+
+## Дополнительная проверка статических страниц
+
+- После удаления неподтверждённой карточки 10 копеек 2023 года у каждой карточки каталога есть статическая страница `coin/<id>/index.html`.
+- В репозитории остаётся 37 статических страниц монет, чьи ID отсутствуют в текущем `data/catalog.json`. Это вероятные остаточные страницы предыдущих версий каталога; автоматически не удалялись, поскольку нужно проверить входящие ссылки и назначение этих страниц.
+
+
+---
+
+# Исходный отчёт: AUDIT-PROBNYE-1948-1950-1964-1966.md
+
+# Аудит пробных монет СССР 1948–1950, 1964 и 1966 годов
+
+Дата проверки: 23.12.2026
+
+## 1948 год
+
+В проверенных каталогах отдельный пробный выпуск 1948 года не подтверждён. Упоминания новодельных чеканов и разновидностей штемпелей в основном каталоге не являются доказательством отдельной пробной монеты. Новые записи не создавались.
+
+## 1949 год
+
+В приложении №1 к каталогу А. И. Федорина (2004) прямо перечислены два пробных номинала:
+
+- **10 рублей 1949 года** — изображение и технологические параметры неизвестны (с. 317).
+- **1 рубль 1949 года** — изображение и технологические параметры неизвестны (с. 320).
+
+Обе позиции внесены в data/probnye.json как отдельные прототипы со статусом provisional и вложенными записями типа catalogue_reference. Это фиксация библиографического свидетельства, а не подтверждение доступных физических экземпляров. Масса, диаметр, металл, магнитность, гурт и изображения не заполнены.
+
+Не смешивать с другими монетами 1949 года: встречающиеся в каталогах перепутки и специальные/новодельные чеканы относятся к отдельным категориям и не доказывают существование пробных экземпляров.
+
+## 1950 год
+
+Отдельный пробный выпуск в проверенном массиве источников не выявлен. Новые карточки не создавались.
+
+## 1964 год
+
+Годовой набор улучшенного качества Банка СССР — специальный наборный выпуск, но не доказательство пробной монеты. Отдельные пробные экземпляры 1964 года в проверенном каталоге не выявлены. Не создавать пробные карточки только по факту существования набора.
+
+## 1966 год
+
+В проверенном каталоге Федорина отдельные пробные выпуски 1966 года не выявлены. Обычные штемпельные разновидности остаются в разделе разновидностей монет обращения.
+
+## Итог
+
+| Год | Результат | Действие |
+|---|---|---|
+| 1948 | Пробный выпуск не подтверждён | Без новых записей |
+| 1949 | 1 и 10 рублей перечислены Федориным, параметры неизвестны | Добавлены 2 каталожные ссылки `provisional` |
+| 1950 | Пробный выпуск не подтверждён | Без новых записей |
+| 1964 | Набор улучшенного качества не равен пробной серии | Без новых записей |
+| 1966 | Пробный выпуск не подтверждён | Без новых записей |
+
+## Источник
+
+Федорин А. И. «Монеты страны Советов. 1921–1991» (2004), приложение №1, перечень известных пробных монет, с. 317 и 320: https://djvu.online/file/RFahY5p62w9Bs
+
+
+---
+
+# Исходный отчёт: AUDIT-PROBNYE-1953-1956.md
+
+# Закрытие аудита пробных монет 1953 и 1956 годов
+
+Дата закрытия: 23.12.2026
+
+## 1953 год
+
+**Закрыт.** Итоговая база: **58 прототипов / 106 записей источников**.
+
+- **1 копейка, У-Ф №45:** фотографии «Монеты и Медали» №131/444 и №129/492 совпадают (те же изображения опубликованы под разными путями). Это повторная продажа одного физического экземпляра. В базе оставлен один specimen; проход №131/444 за 201 000 руб. записан в примечании.
+- **3 копейки, У-Ф №67:** фотографии №106/462 и №110/738 совпадают полностью; это один физический экземпляр. Оставлен один specimen №110/738. Проходы №68/545 и №149/89 сохранены как архивные кандидаты, поскольку открытые изображения не позволяют уверенно отделить их от №40/973 и №21/952.
+- **50 копеек, У-Ф №141:** добавлен отдельный specimen №68/302 — 8,54 г, итог 260 000 руб. Сопоставление с №123/332 и №149/83 показывает различия поверхности. Возможное совпадение с №34/876 (8,53 г) не доказано, поэтому объединение не выполнялось.
+
+Остальные возможные повторы по 1953 году (в том числе №54, №57, №73, №75, №101, №109, №112, №118, №120, №124, №128 и №130) сохранены в примечаниях как архивные, но не блокируют закрытие: публичных фотографий/описаний недостаточно для достоверного решения. Новые specimens без доказательств тождества или различия не создавались.
+
+## 1956 год
+
+**Закрыт.** Итоговая база: **147 прототипов / 167 записей источников**.
+
+Закрывающая проверка доступных аукционных архивов выполнена. Семь оставшихся спорных случаев зафиксированы как архивные ограничения, а не открытые задачи:
+
+- 1 рубль, A20 — аукционный проход №1/70 без достаточных параметров для сравнения;
+- 1 копейка, A6 — №103/681 (2,86 г) и №40/989 (2,88 г), тождество не установлено;
+- ненумерованный вариант A26 — №2/470, недостаточно данных для присвоения номера У-Ф;
+- 10 копеек, A10/A7 — противоречие между заголовком аукционного описания и положением клейма;
+- 15 копеек, A29 — проход с дополнительной цифрой «1», отдельная разновидность не подтверждена;
+- 20 копеек, A21 — №126/480 (3,52 г) и №И-56/774 (3,46 г), фотоидентификация не подтверждена;
+- 50 копеек, A7 — тяжёлый серый сплав, проход №2/471 без массы; совпадение с экземплярами 3,43–3,45 г не установлено.
+
+Ни один из этих случаев не был превращён в дополнительный физический specimen без достаточных оснований. Архивный поиск закрыт; возвращаться к этим пунктам имеет смысл только при появлении фотографий лучшего качества или новых первичных описаний.
+
+## Контрольные итоги
+
+| Год | Прототипы | Записи источников | Статус |
+|---|---:|---:|---|
+| 1953 | 58 | 106 | Закрыт |
+| 1956 | 147 | 167 | Закрыт |
