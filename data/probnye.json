@@ -13711,6 +13711,38 @@
       ]
     },
     {
+      "year": 1977,
+      "denomination": "не установлен",
+      "prototypes": [
+        {
+          "id": "goznak-1977-olympic-athletes-rings",
+          "catalogue": null,
+          "design": "Пробная олимпийская монета из драгоценного металла. По официальной фотографии Гознака: на одной стороне — композиция из нескольких спортсменов в разных дисциплинах, на другой — пять олимпийских колец и надпись «СССР». Номинал и точная атрибуция сторон не опубликованы.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "goznak-museum-1977-precious-metal-olympic",
+              "marks": [],
+              "metal": "драгоценный металл (точный металл не указан)",
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Музей Банка России — «Быстрее, выше, сильнее», фотография пробной монеты из драгоценного металла 1977 года (АО «Гознак»)",
+                "url": "https://museum.cbr.ru/articles/bystree-vyshe-silnee/"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "museum_collection",
+              "note": "Официальная публикация прямо датирует изображённую пробную монету 1977 годом и называет её изготовленной из драгоценного металла. Фотография предмета: https://museum.cbr.ru/upload/sprint.editor/0bc/yollc7tcwuz6lr57sgqvj2j97vl5mev3/img-1759992985-9241-319-f6ipxmhnostavnlg2lhbhjwbotqfwcn9.png. Номинал, точный металл/проба, масса, диаметр и гурт в публикации не указаны; эти параметры не реконструировались. Не путать с регулярными олимпийскими монетами 1977 года."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "sssr-1978-3-kopecks-smooth-edge",
       "year": 1978,
       "denomination": "3 копейки",
