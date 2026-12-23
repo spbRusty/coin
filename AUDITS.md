@@ -11869,3 +11869,1930 @@ SovMint показывает две основные разновидности 
 - Извлечение выполнялось по статическому HTML; динамически подгружаемые ресурсы не учитываются.
 - Индекс не оценивает качество, соответствие разновидности, авторство и доступность изображения в браузере.
 - Повторное использование одного файла не считается ошибкой без визуальной проверки.
+
+
+---
+
+# Исходный отчёт: AUDIT-GALLERY-SSSR-1935-1937.md
+
+# Индекс галерей СССР: 1935–1937
+
+Дата проверки: 23.12.2026.
+
+## Методика и сводка
+
+Проверены все страницы карточек СССР за 1935–1937 годы по актуальному `data/catalog.json`. Из HTML извлекались локальные изображения WebP/JPG/JPEG/PNG из атрибутов `src` и `href`; одинаковые пути внутри одной страницы учитывались один раз.
+
+- Проверено страниц: 21.
+- Уникальных локальных изображений: 101.
+- Вхождений локальных изображений на страницах: 107.
+- Повторных использований сверх первого вхождения: 6.
+- Внешних URL изображений: 0 (в извлечённых атрибутах не обнаружены).
+
+Это технический индекс, а не визуальная атрибуция: наличие файла в галерее не подтверждает, что изображение показывает именно описанную разновидность. Основные фото и каталог не изменялись.
+
+## По карточкам
+
+### 1 копейка 1935 — `e82e6ce6ba`
+- `images/f3fd177c43f8dda7.webp`
+- `images/a5d3dc36f42dbdec.webp`
+- `images/2b818b638a32d1ff.webp`
+- `images/b1b0ecda9046bca9.webp`
+
+### 10 копеек 1935 — `c0dff21291`
+- `images/6e600f8e99a4e09c.webp`
+- `images/9c2f362ffae78500.webp`
+- `images/19210caee19cc1ae.webp`
+- `images/81e62247d2461bdf.webp`
+
+### 15 копеек 1935 — `df660b3acb`
+- `images/489fbb08c44d6eed.webp`
+- `images/990c0ee8e3e06743.webp`
+- `images/b71ba1556d83a0bf.webp`
+- `images/8fb8805a9c05eccd.webp`
+- `images/09268e464313a425.webp`
+- `images/939110935b4eff90.webp`
+- `images/475898459209e9e6.webp`
+- `images/b03451e67d00989e.webp`
+- `images/08c05a25f624b44f.webp`
+- `images/a9ac79a774ea0445.webp`
+
+### 2 копейки 1935 — `b8c22346d8`
+- `images/e05fd61ed4afb43e.webp`
+- `images/c603455cc0c443e6.webp`
+- `images/90011adb896329d6.webp`
+- `images/1ee94260415f998c.webp`
+- `images/5bd00a1de9756d69.webp`
+- `images/4bd05a5a091016eb.webp`
+- `images/21496b1d66ab8c8b.webp`
+
+### 20 копеек 1935 — `704d293bda`
+- `images/8244428c79156f79.webp`
+- `images/a96dc95b688cf638.webp`
+- `images/7eb7ee64b3c90b12.webp`
+- `images/617262d1772e4a5c.webp`
+
+### 3 копейки 1935 — `97dec0cce2`
+- `images/fded26cc7f1a8650.webp`
+- `images/128ea8ce39b0aff2.webp`
+- `images/bee0952310bcbb0d.webp`
+- `images/97ab25e0e5ccc3a4.webp`
+
+### 5 копеек 1935 — `5981ea23ea`
+- `images/507c648c60d4492a.webp`
+- `images/c85529fe199b1376.webp`
+- `images/eb3d173a2867933a.webp`
+- `images/29fa26fb3eb9096a.webp`
+- `images/a200a607c66c3b4b.webp`
+- `images/e109aa45fdb9a6f3.webp`
+- `images/1a734e3b710f2265.webp`
+- `images/ba06c55a06e86b98.webp`
+- `images/cd36e6f5a6f87b1b.webp`
+
+### 1 копейка 1936 — `ec10e0d836`
+- `images/ef2ce05a6ebc86c8.webp`
+- `images/f14f6fb4637b9b8e.webp`
+- `images/e32c3235c73f51ab.webp`
+- `images/d6d28ba413d5913d.webp`
+- `images/06698aae71139486.webp`
+
+### 10 копеек 1936 — `eea82c4f59`
+- `images/0432c58f5f0dd50b.webp`
+- `images/1fed96edc939a821.webp`
+
+### 15 копеек 1936 — `d804e876a9`
+- `images/10572de6193660a1.webp`
+- `images/3d584a8969eda59b.webp`
+- `images/b03451e67d00989e.webp`
+- `images/e9ae8bcf676fa2d2.webp`
+
+### 2 копейки 1936 — `832f26855d`
+- `images/e81e528971583afb.webp`
+- `images/819dec40ff4b6ccb.webp`
+- `images/417c208d88c6c16c.webp`
+- `images/7d2b593ec2e67619.webp`
+- `images/21496b1d66ab8c8b.webp`
+- `images/1697c28081be3c16.webp`
+
+### 20 копеек 1936 — `d2088cfce8`
+- `images/541f3164d38ebd3f.webp`
+- `images/2b56bac1ad201b26.webp`
+- `images/6279fa8f852cdbf1.webp`
+- `images/7eb7ee64b3c90b12.webp`
+- `images/0aecafcb6364f68f.webp`
+
+### 3 копейки 1936 — `7941644135`
+- `images/c041820302282593.webp`
+- `images/5aec4e4e72056d37.webp`
+- `images/97ab25e0e5ccc3a4.webp`
+- `images/7a1db5505313bbe1.webp`
+- `images/fb4883bbbbf6c6d6.webp`
+
+### 5 копеек 1936 — `aff7df49c2`
+- `images/c9d9262aa34d8c12.webp`
+- `images/ff60c4d0a0779c72.webp`
+- `images/9e7420a93c091816.webp`
+- `images/ba06c55a06e86b98.webp`
+- `images/cd36e6f5a6f87b1b.webp`
+- `images/893d01311dc1d86a.webp`
+
+### 1 копейка 1937 — `d1cb5395e5`
+- `images/bf4933666a5eba12.webp`
+- `images/4d77efb35ed39ef3.webp`
+- `images/122ef96c82dde74a.webp`
+- `images/5cb13433db02f502.webp`
+- `images/17216e29717e3c3a.webp`
+- `images/8dcccc1a8dde348f.webp`
+
+### 10 копеек 1937 — `2d0fb6ba0c`
+- `images/2c3575634af430cb.webp`
+- `images/ccdf510077b91f05.webp`
+- `images/a60e10daf56afb5d.webp`
+- `images/909a7b0e1e52c665.webp`
+- `images/1e9fc8bc8263c7cc.webp`
+- `images/ac3f64821ef4ac64.webp`
+
+### 15 копеек 1937 — `e67cebc36a`
+- `images/c42dd0e904295242.webp`
+- `images/088774ebfb868aa5.webp`
+- `images/db39ec42d8d78846.webp`
+
+### 2 копейки 1937 — `1a6279ff7d`
+- `images/e5edea59b95c92e4.webp`
+- `images/63be3283dc78a8e7.webp`
+- `images/3557b69c92dc4a98.webp`
+- `images/d02c7799bb68da0b.webp`
+
+### 20 копеек 1937 — `0e2c0f2b89`
+- `images/6c8d72dac693a643.webp`
+- `images/f1743601df5aa51b.webp`
+- `images/07b683956a39d6f2.webp`
+- `images/e02022444ea4b544.webp`
+
+### 3 копейки 1937 — `d9514b7708`
+- `images/8a964cf4f9e802c3.webp`
+- `images/11b0c9bf44518ec2.webp`
+- `images/8b2a6a17bf4fb525.webp`
+- `images/dd9eac60359999ce.webp`
+- `images/2e78855aa32dab11.webp`
+- `images/7a29552bb51c1420.webp`
+- `images/d022bc45f0555194.webp`
+
+### 5 копеек 1937 — `d6f025dae5`
+- `images/1fedaf844583f183.webp`
+- `images/d302402f1872e735.webp`
+
+## Все уникальные локальные изображения
+
+- `images/0432c58f5f0dd50b.webp`
+- `images/06698aae71139486.webp`
+- `images/07b683956a39d6f2.webp`
+- `images/088774ebfb868aa5.webp`
+- `images/08c05a25f624b44f.webp`
+- `images/09268e464313a425.webp`
+- `images/0aecafcb6364f68f.webp`
+- `images/10572de6193660a1.webp`
+- `images/11b0c9bf44518ec2.webp`
+- `images/122ef96c82dde74a.webp`
+- `images/128ea8ce39b0aff2.webp`
+- `images/1697c28081be3c16.webp`
+- `images/17216e29717e3c3a.webp`
+- `images/19210caee19cc1ae.webp`
+- `images/1a734e3b710f2265.webp`
+- `images/1e9fc8bc8263c7cc.webp`
+- `images/1ee94260415f998c.webp`
+- `images/1fed96edc939a821.webp`
+- `images/1fedaf844583f183.webp`
+- `images/21496b1d66ab8c8b.webp` — 2 использования
+- `images/29fa26fb3eb9096a.webp`
+- `images/2b56bac1ad201b26.webp`
+- `images/2b818b638a32d1ff.webp`
+- `images/2c3575634af430cb.webp`
+- `images/2e78855aa32dab11.webp`
+- `images/3557b69c92dc4a98.webp`
+- `images/3d584a8969eda59b.webp`
+- `images/417c208d88c6c16c.webp`
+- `images/475898459209e9e6.webp`
+- `images/489fbb08c44d6eed.webp`
+- `images/4bd05a5a091016eb.webp`
+- `images/4d77efb35ed39ef3.webp`
+- `images/507c648c60d4492a.webp`
+- `images/541f3164d38ebd3f.webp`
+- `images/5aec4e4e72056d37.webp`
+- `images/5bd00a1de9756d69.webp`
+- `images/5cb13433db02f502.webp`
+- `images/617262d1772e4a5c.webp`
+- `images/6279fa8f852cdbf1.webp`
+- `images/63be3283dc78a8e7.webp`
+- `images/6c8d72dac693a643.webp`
+- `images/6e600f8e99a4e09c.webp`
+- `images/7a1db5505313bbe1.webp`
+- `images/7a29552bb51c1420.webp`
+- `images/7d2b593ec2e67619.webp`
+- `images/7eb7ee64b3c90b12.webp` — 2 использования
+- `images/819dec40ff4b6ccb.webp`
+- `images/81e62247d2461bdf.webp`
+- `images/8244428c79156f79.webp`
+- `images/893d01311dc1d86a.webp`
+- `images/8a964cf4f9e802c3.webp`
+- `images/8b2a6a17bf4fb525.webp`
+- `images/8dcccc1a8dde348f.webp`
+- `images/8fb8805a9c05eccd.webp`
+- `images/90011adb896329d6.webp`
+- `images/909a7b0e1e52c665.webp`
+- `images/939110935b4eff90.webp`
+- `images/97ab25e0e5ccc3a4.webp` — 2 использования
+- `images/990c0ee8e3e06743.webp`
+- `images/9c2f362ffae78500.webp`
+- `images/9e7420a93c091816.webp`
+- `images/a200a607c66c3b4b.webp`
+- `images/a5d3dc36f42dbdec.webp`
+- `images/a60e10daf56afb5d.webp`
+- `images/a96dc95b688cf638.webp`
+- `images/a9ac79a774ea0445.webp`
+- `images/ac3f64821ef4ac64.webp`
+- `images/b03451e67d00989e.webp` — 2 использования
+- `images/b1b0ecda9046bca9.webp`
+- `images/b71ba1556d83a0bf.webp`
+- `images/ba06c55a06e86b98.webp` — 2 использования
+- `images/bee0952310bcbb0d.webp`
+- `images/bf4933666a5eba12.webp`
+- `images/c041820302282593.webp`
+- `images/c42dd0e904295242.webp`
+- `images/c603455cc0c443e6.webp`
+- `images/c85529fe199b1376.webp`
+- `images/c9d9262aa34d8c12.webp`
+- `images/ccdf510077b91f05.webp`
+- `images/cd36e6f5a6f87b1b.webp` — 2 использования
+- `images/d022bc45f0555194.webp`
+- `images/d02c7799bb68da0b.webp`
+- `images/d302402f1872e735.webp`
+- `images/d6d28ba413d5913d.webp`
+- `images/db39ec42d8d78846.webp`
+- `images/dd9eac60359999ce.webp`
+- `images/e02022444ea4b544.webp`
+- `images/e05fd61ed4afb43e.webp`
+- `images/e109aa45fdb9a6f3.webp`
+- `images/e32c3235c73f51ab.webp`
+- `images/e5edea59b95c92e4.webp`
+- `images/e81e528971583afb.webp`
+- `images/e9ae8bcf676fa2d2.webp`
+- `images/eb3d173a2867933a.webp`
+- `images/ef2ce05a6ebc86c8.webp`
+- `images/f14f6fb4637b9b8e.webp`
+- `images/f1743601df5aa51b.webp`
+- `images/f3fd177c43f8dda7.webp`
+- `images/fb4883bbbbf6c6d6.webp`
+- `images/fded26cc7f1a8650.webp`
+- `images/ff60c4d0a0779c72.webp`
+
+## Ограничения
+
+- Извлечение выполнялось по статическому HTML; динамически подгружаемые ресурсы не учитываются.
+- Индекс не оценивает качество, соответствие разновидности, авторство и доступность изображения в браузере.
+- Повторное использование одного файла не считается ошибкой без визуальной проверки.
+
+
+---
+
+# Исходный отчёт: AUDIT-GALLERY-SSSR-1938-1940.md
+
+# Индекс галерей СССР: 1938–1940
+
+Дата проверки: 23.12.2026.
+
+## Методика и сводка
+
+Проверены все страницы карточек СССР за 1938–1940 годы по актуальному `data/catalog.json`. Из HTML извлекались локальные изображения WebP/JPG/JPEG/PNG из атрибутов `src` и `href`; одинаковые пути внутри одной страницы учитывались один раз.
+
+- Проверено страниц: 21.
+- Уникальных локальных изображений: 71.
+- Вхождений локальных изображений на страницах: 78.
+- Повторных использований сверх первого вхождения: 7.
+- Внешних URL изображений: 0 (в извлечённых атрибутах не обнаружены).
+
+Это технический индекс, а не визуальная атрибуция: наличие файла в галерее не подтверждает, что изображение показывает именно описанную разновидность. Основные фото и каталог не изменялись.
+
+## По карточкам
+
+### 1 копейка 1938 — `af156ec3ce`
+- `images/a02536845fc402c9.webp`
+- `images/51f82db0fe182b13.webp`
+- `images/17216e29717e3c3a.webp`
+- `images/0ca77b1f1b5d9c55.webp`
+
+### 10 копеек 1938 — `a0b57af123`
+- `images/3bc0eec02d9a3138.webp`
+- `images/419c754cbaefabac.webp`
+- `images/bf26885b762c2913.webp`
+
+### 15 копеек 1938 — `2e39ea2bc7`
+- `images/878911522970e04d.webp`
+- `images/1dc70c4df45dd941.webp`
+
+### 2 копейки 1938 — `3d96d6fc60`
+- `images/20f37dc02b2807b5.webp`
+- `images/e8849b06a3f76ed1.webp`
+- `images/3557b69c92dc4a98.webp`
+- `images/5a61a4a1f722018e.webp`
+
+### 20 копеек 1938 — `d623156ea0`
+- `images/c6a23feed155e445.webp`
+- `images/bba8304f33582025.webp`
+- `images/07b683956a39d6f2.webp`
+- `images/bf35d6b36b315032.webp`
+
+### 3 копейки 1938 — `6f9b24decb`
+- `images/64a0f7d4f8c97d59.webp`
+- `images/38b7093575c0b46e.webp`
+- `images/6fe2949dfff3fc95.webp`
+- `images/12c47d0a93e80ccc.webp`
+- `images/52f3441bf04c4f08.webp`
+- `images/d878c8c344d16178.webp`
+- `images/6024592c248a1ba4.webp`
+
+### 5 копеек 1938 — `176287375b`
+- `images/9f4f9feeae002ca6.webp`
+- `images/9a3c46093a01375c.webp`
+- `images/327373e8fbdf7a58.webp`
+- `images/38745867fa65cba9.webp`
+
+### 1 копейка 1939 — `84af02235f`
+- `images/8a179cb6707d11b8.webp`
+- `images/45f498fbaacf1acc.webp`
+- `images/17216e29717e3c3a.webp`
+- `images/f761c1077e23a149.webp`
+
+### 10 копеек 1939 — `b2d7da7828`
+- `images/5a3728b87f0a0e2f.webp`
+- `images/b5469cd2cf9d4768.webp`
+
+### 15 копеек 1939 — `6434e4c7da`
+- `images/90d42088b39ac022.webp`
+- `images/8fb480613c5f42a9.webp`
+
+### 2 копейки 1939 — `ae900314c4`
+- `images/6a7b7a3161d2c4b3.webp`
+- `images/91cea3fc02444240.webp`
+- `images/3557b69c92dc4a98.webp`
+- `images/c0de095577b2effb.webp`
+
+### 20 копеек 1939 — `80bee3950c`
+- `images/2c8a538dc53787ac.webp`
+- `images/da1d173b4e57c706.webp`
+
+### 3 копейки 1939 — `0d4caa1f7a`
+- `images/3b8d4edc7aa108e5.webp`
+- `images/c6a47f36ef498f2f.webp`
+- `images/7a29552bb51c1420.webp`
+- `images/b89d9b0dba1cabf0.webp`
+
+### 5 копеек 1939 — `9c0d5c10f8`
+- `images/104dff0f9c734648.webp`
+- `images/d51d3344ce0c90d3.webp`
+- `images/db194afc7a198674.webp`
+- `images/90543ef89e9b1f74.webp`
+
+### 1 копейка 1940 — `45abb23a3b`
+- `images/04362d4850ab266f.webp`
+- `images/c8d3c9d01f2b4ba1.webp`
+- `images/17216e29717e3c3a.webp`
+- `images/932f6169e5d748cc.webp`
+
+### 10 копеек 1940 — `890cc27a3a`
+- `images/0be43750c477abbb.webp`
+- `images/1677fc761a30f0c3.webp`
+- `images/98d5a4f86feff8ba.webp`
+
+### 15 копеек 1940 — `6d63837ad3`
+- `images/59b371d264e7d87f.webp`
+- `images/6364fd2c9cba6fa5.webp`
+
+### 2 копейки 1940 — `ae2e354c91`
+- `images/363b4d39328daedf.webp`
+- `images/6e69ee547ef56fdc.webp`
+- `images/3557b69c92dc4a98.webp`
+- `images/ccd560afc1aadf6c.webp`
+
+### 20 копеек 1940 — `cdd4672634`
+- `images/fdd2da0931811a43.webp`
+- `images/996faece8dbe98f2.webp`
+- `images/07b683956a39d6f2.webp`
+- `images/44a36c250f6e72bc.webp`
+
+### 3 копейки 1940 — `aad39e1d81`
+- `images/b22f64bf7711a6a3.webp`
+- `images/f496eb71df177a4c.webp`
+- `images/d878c8c344d16178.webp`
+- `images/153ea4cdb6dc687b.webp`
+
+### 5 копеек 1940 — `cf9127aa4e`
+- `images/2530575ccac9ec76.webp`
+- `images/e15ba12f448d65b3.webp`
+- `images/d4870f6d121cbb81.webp`
+- `images/db194afc7a198674.webp`
+- `images/dc5fcce2d873b46d.webp`
+- `images/4bd044c67c567893.webp`
+- `images/c4631cf50c82fe1a.webp`
+
+## Все уникальные локальные изображения
+
+- `images/04362d4850ab266f.webp`
+- `images/07b683956a39d6f2.webp` — 2 использования
+- `images/0be43750c477abbb.webp`
+- `images/0ca77b1f1b5d9c55.webp`
+- `images/104dff0f9c734648.webp`
+- `images/12c47d0a93e80ccc.webp`
+- `images/153ea4cdb6dc687b.webp`
+- `images/1677fc761a30f0c3.webp`
+- `images/17216e29717e3c3a.webp` — 3 использования
+- `images/1dc70c4df45dd941.webp`
+- `images/20f37dc02b2807b5.webp`
+- `images/2530575ccac9ec76.webp`
+- `images/2c8a538dc53787ac.webp`
+- `images/327373e8fbdf7a58.webp`
+- `images/3557b69c92dc4a98.webp` — 3 использования
+- `images/363b4d39328daedf.webp`
+- `images/38745867fa65cba9.webp`
+- `images/38b7093575c0b46e.webp`
+- `images/3b8d4edc7aa108e5.webp`
+- `images/3bc0eec02d9a3138.webp`
+- `images/419c754cbaefabac.webp`
+- `images/44a36c250f6e72bc.webp`
+- `images/45f498fbaacf1acc.webp`
+- `images/4bd044c67c567893.webp`
+- `images/51f82db0fe182b13.webp`
+- `images/52f3441bf04c4f08.webp`
+- `images/59b371d264e7d87f.webp`
+- `images/5a3728b87f0a0e2f.webp`
+- `images/5a61a4a1f722018e.webp`
+- `images/6024592c248a1ba4.webp`
+- `images/6364fd2c9cba6fa5.webp`
+- `images/64a0f7d4f8c97d59.webp`
+- `images/6a7b7a3161d2c4b3.webp`
+- `images/6e69ee547ef56fdc.webp`
+- `images/6fe2949dfff3fc95.webp`
+- `images/7a29552bb51c1420.webp`
+- `images/878911522970e04d.webp`
+- `images/8a179cb6707d11b8.webp`
+- `images/8fb480613c5f42a9.webp`
+- `images/90543ef89e9b1f74.webp`
+- `images/90d42088b39ac022.webp`
+- `images/91cea3fc02444240.webp`
+- `images/932f6169e5d748cc.webp`
+- `images/98d5a4f86feff8ba.webp`
+- `images/996faece8dbe98f2.webp`
+- `images/9a3c46093a01375c.webp`
+- `images/9f4f9feeae002ca6.webp`
+- `images/a02536845fc402c9.webp`
+- `images/b22f64bf7711a6a3.webp`
+- `images/b5469cd2cf9d4768.webp`
+- `images/b89d9b0dba1cabf0.webp`
+- `images/bba8304f33582025.webp`
+- `images/bf26885b762c2913.webp`
+- `images/bf35d6b36b315032.webp`
+- `images/c0de095577b2effb.webp`
+- `images/c4631cf50c82fe1a.webp`
+- `images/c6a23feed155e445.webp`
+- `images/c6a47f36ef498f2f.webp`
+- `images/c8d3c9d01f2b4ba1.webp`
+- `images/ccd560afc1aadf6c.webp`
+- `images/d4870f6d121cbb81.webp`
+- `images/d51d3344ce0c90d3.webp`
+- `images/d878c8c344d16178.webp` — 2 использования
+- `images/da1d173b4e57c706.webp`
+- `images/db194afc7a198674.webp` — 2 использования
+- `images/dc5fcce2d873b46d.webp`
+- `images/e15ba12f448d65b3.webp`
+- `images/e8849b06a3f76ed1.webp`
+- `images/f496eb71df177a4c.webp`
+- `images/f761c1077e23a149.webp`
+- `images/fdd2da0931811a43.webp`
+
+## Ограничения
+
+- Извлечение выполнялось по статическому HTML; динамически подгружаемые ресурсы не учитываются.
+- Индекс не оценивает качество, соответствие разновидности, авторство и доступность изображения в браузере.
+- Повторное использование одного файла не считается ошибкой без визуальной проверки.
+
+
+---
+
+# Исходный отчёт: AUDIT-GALLERY-SSSR-1941-1943.md
+
+# Индекс галерей СССР: 1941–1943
+
+Дата проверки: 23.12.2026.
+
+## Результат
+
+- Проверено страниц монет: 15.
+- Извлечено локальных ссылок на изображения (вхождения): 82.
+- Уникальных локальных файлов в этом диапазоне: 82.
+- Повторных вхождений одного пути: 0.
+- Внешних URL изображений в проверенных атрибутах: 0.
+- Все 15 страниц карточек существуют в репозитории.
+
+Это индекс ссылок из HTML, а не визуальная атрибуция. Наличие изображения в галерее не доказывает, что оно соответствует конкретной разновидности. Основные фотографии и каталог автоматически не изменялись.
+
+## Состав по карточкам
+
+### 1 копейка 1941
+- Изображений: 3
+- `images/7eef55941d84bf34.webp`
+- `images/8b3c97d47962cf5d.webp`
+- `images/758b11b40f8929b2.webp`
+
+### 10 копеек 1941
+- Изображений: 2
+- `images/0c916c2d7e51b36a.webp`
+- `images/79b74ab062d9babb.webp`
+
+### 15 копеек 1941
+- Изображений: 2
+- `images/d361a0623bedcdc3.webp`
+- `images/b5c379d9d98c4027.webp`
+
+### 2 копейки 1941
+- Изображений: 4
+- `images/d3468f4d9623804a.webp`
+- `images/baeebd69d76cab02.webp`
+- `images/3557b69c92dc4a98.webp`
+- `images/046939fb64be8d6c.webp`
+
+### 20 копеек 1941
+- Изображений: 5
+- `images/62186851728ab3dc.webp`
+- `images/183f61bca5f5543b.webp`
+- `images/e3811004e0cc79f1.webp`
+- `images/07b683956a39d6f2.webp`
+- `images/4053096400903b3e.webp`
+
+### 3 копейки 1941
+- Изображений: 6
+- `images/4e55bd908bf3b4da.webp`
+- `images/54d6abc87431427f.webp`
+- `images/30e0c2395a2f22a0.webp`
+- `images/96df9ce0ee249414.webp`
+- `images/7a29552bb51c1420.webp`
+- `images/8474d4eccfde2a7a.webp`
+
+### 5 копеек 1941
+- Изображений: 4
+- `images/5394cf67295956bf.webp`
+- `images/0889a84a665dccd7.webp`
+- `images/759bf3e1a9acd5fb.webp`
+- `images/fc7b6aa0739079db.webp`
+
+### 10 копеек 1942
+- Изображений: 2
+- `images/6c81973c719ce96a.webp`
+- `images/76a51e3fff7ef4ed.webp`
+
+### 15 копеек 1942
+- Изображений: 2
+- `images/04d6773e9dc0aed6.webp`
+- `images/2ff36f6dd52d5ca5.webp`
+
+### 20 копеек 1942
+- Изображений: 6
+- `images/55b87ce367d226b1.webp`
+- `images/69adb1c92dfb17c3.webp`
+- `images/4a89e91861de6df0.webp`
+- `images/4073dfb4b6d85124.webp`
+- `images/81c4efe708ed18be.webp`
+- `images/7983e413c11d6cc3.webp`
+
+### 10 копеек 1943
+- Изображений: 10
+- `images/c70581b6dcc5036d.webp`
+- `images/63bef11f037010df.webp`
+- `images/bb0d6eb6768d87a8.webp`
+- `images/0b061c17be7556b9.webp`
+- `images/19a4970408a578db.webp`
+- `images/389df39f82449969.webp`
+- `images/e470592cb7e67834.webp`
+- `images/ba2c045ad5f070df.webp`
+- `images/35d3b80a58563473.webp`
+- `images/163f162d8bc40ae8.webp`
+
+### 15 копеек 1943
+- Изображений: 15
+- `images/28eb032b97f634fe.webp`
+- `images/d7dba3165090646b.webp`
+- `images/063b8eea9b5c71ac.webp`
+- `images/1ded55bf83f3573e.webp`
+- `images/aa7a04670f95bb3b.webp`
+- `images/392c54240d8cdf6b.webp`
+- `images/58b22b47dbc67f97.webp`
+- `images/5b3694a853d94090.webp`
+- `images/a0195ec0d65f30a5.webp`
+- `images/5c7103df04a8813a.webp`
+- `images/13bfa29f56649435.webp`
+- `images/eaf9dbb024d49619.webp`
+- `images/0f1efa5e9126e589.webp`
+- `images/db901982c9ee0748.webp`
+- `images/2b3f43d958b2e38b.webp`
+
+### 20 копеек 1943
+- Изображений: 11
+- `images/4f1e71f1f9e4579a.webp`
+- `images/d3e3453a390095af.webp`
+- `images/b8843f4c8ab1a019.webp`
+- `images/d0bdce178ab17a43.webp`
+- `images/a336bda78a823d19.webp`
+- `images/7de8d299298b6d5c.webp`
+- `images/a3bdf2b6be75c816.webp`
+- `images/8d71ca9556dacd4a.webp`
+- `images/90d07a5eebc36880.webp`
+- `images/69d24d238598b467.webp`
+- `images/07397f8a41693bad.webp`
+
+### 3 копейки 1943
+- Изображений: 5
+- `images/3c5c295718c47b37.webp`
+- `images/a48afc983479eac5.webp`
+- `images/e6b725e7450b3e6b.webp`
+- `images/9fa9cff63b987900.webp`
+- `images/0dacd4e15b6fac1d.webp`
+
+### 5 копеек 1943
+- Изображений: 5
+- `images/53feb09463df0a0d.webp`
+- `images/078ce59077fffc02.webp`
+- `images/4109af885e6f2b25.webp`
+- `images/06e0117e0049808a.webp`
+- `images/dcd8dc2aa5b3da81.webp`
+
+## Полный перечень уникальных файлов
+
+- `images/7eef55941d84bf34.webp`
+- `images/8b3c97d47962cf5d.webp`
+- `images/758b11b40f8929b2.webp`
+- `images/0c916c2d7e51b36a.webp`
+- `images/79b74ab062d9babb.webp`
+- `images/d361a0623bedcdc3.webp`
+- `images/b5c379d9d98c4027.webp`
+- `images/d3468f4d9623804a.webp`
+- `images/baeebd69d76cab02.webp`
+- `images/3557b69c92dc4a98.webp`
+- `images/046939fb64be8d6c.webp`
+- `images/62186851728ab3dc.webp`
+- `images/183f61bca5f5543b.webp`
+- `images/e3811004e0cc79f1.webp`
+- `images/07b683956a39d6f2.webp`
+- `images/4053096400903b3e.webp`
+- `images/4e55bd908bf3b4da.webp`
+- `images/54d6abc87431427f.webp`
+- `images/30e0c2395a2f22a0.webp`
+- `images/96df9ce0ee249414.webp`
+- `images/7a29552bb51c1420.webp`
+- `images/8474d4eccfde2a7a.webp`
+- `images/5394cf67295956bf.webp`
+- `images/0889a84a665dccd7.webp`
+- `images/759bf3e1a9acd5fb.webp`
+- `images/fc7b6aa0739079db.webp`
+- `images/6c81973c719ce96a.webp`
+- `images/76a51e3fff7ef4ed.webp`
+- `images/04d6773e9dc0aed6.webp`
+- `images/2ff36f6dd52d5ca5.webp`
+- `images/55b87ce367d226b1.webp`
+- `images/69adb1c92dfb17c3.webp`
+- `images/4a89e91861de6df0.webp`
+- `images/4073dfb4b6d85124.webp`
+- `images/81c4efe708ed18be.webp`
+- `images/7983e413c11d6cc3.webp`
+- `images/c70581b6dcc5036d.webp`
+- `images/63bef11f037010df.webp`
+- `images/bb0d6eb6768d87a8.webp`
+- `images/0b061c17be7556b9.webp`
+- `images/19a4970408a578db.webp`
+- `images/389df39f82449969.webp`
+- `images/e470592cb7e67834.webp`
+- `images/ba2c045ad5f070df.webp`
+- `images/35d3b80a58563473.webp`
+- `images/163f162d8bc40ae8.webp`
+- `images/28eb032b97f634fe.webp`
+- `images/d7dba3165090646b.webp`
+- `images/063b8eea9b5c71ac.webp`
+- `images/1ded55bf83f3573e.webp`
+- `images/aa7a04670f95bb3b.webp`
+- `images/392c54240d8cdf6b.webp`
+- `images/58b22b47dbc67f97.webp`
+- `images/5b3694a853d94090.webp`
+- `images/a0195ec0d65f30a5.webp`
+- `images/5c7103df04a8813a.webp`
+- `images/13bfa29f56649435.webp`
+- `images/eaf9dbb024d49619.webp`
+- `images/0f1efa5e9126e589.webp`
+- `images/db901982c9ee0748.webp`
+- `images/2b3f43d958b2e38b.webp`
+- `images/4f1e71f1f9e4579a.webp`
+- `images/d3e3453a390095af.webp`
+- `images/b8843f4c8ab1a019.webp`
+- `images/d0bdce178ab17a43.webp`
+- `images/a336bda78a823d19.webp`
+- `images/7de8d299298b6d5c.webp`
+- `images/a3bdf2b6be75c816.webp`
+- `images/8d71ca9556dacd4a.webp`
+- `images/90d07a5eebc36880.webp`
+- `images/69d24d238598b467.webp`
+- `images/07397f8a41693bad.webp`
+- `images/3c5c295718c47b37.webp`
+- `images/a48afc983479eac5.webp`
+- `images/e6b725e7450b3e6b.webp`
+- `images/9fa9cff63b987900.webp`
+- `images/0dacd4e15b6fac1d.webp`
+- `images/53feb09463df0a0d.webp`
+- `images/078ce59077fffc02.webp`
+- `images/4109af885e6f2b25.webp`
+- `images/06e0117e0049808a.webp`
+- `images/dcd8dc2aa5b3da81.webp`
+
+## Методика и ограничения
+
+Для каждой карточки из актуального `data/catalog.json` извлечены локальные пути изображений из атрибутов `src`, `data-src` и `href` в HTML-странице. В список включены WebP/JPG/JPEG/PNG; локальные пути приведены к корню репозитория. Внешние URL учитывались отдельно. Повторные пути сохранены в перечне по карточкам, но в общем списке показаны один раз.
+
+Проверка не оценивает качество, подлинность, соответствие штемпельным разновидностям или работоспособность изображений в браузере. Файлы не удалялись и не заменялись.
+
+
+---
+
+# Исходный отчёт: AUDIT-GALLERY-SSSR-1944-1946.md
+
+# Индекс галерей СССР: 1944–1946
+
+Дата проверки: 23.12.2026.
+
+## Результат
+
+- Проверено страниц карточек: 21.
+- Извлечено вхождений локальных изображений: 90.
+- Уникальных локальных файлов в диапазоне: 88.
+- Повторных вхождений путей внутри диапазона: 2.
+- Внешних URL изображений в проверенных атрибутах: 0.
+- Все 21 страницы карточек существуют в репозитории.
+- Карточки Шпицбергена сохранены в индексе отдельно от обычной ходячки.
+
+Индекс отражает ссылки в HTML, а не визуальную атрибуцию. Основные фотографии и каталог автоматически не изменялись.
+
+## Состав по карточкам
+
+### 10 копеек 1944
+- Изображений: 2
+- `images/e015d45c747a0fe1.webp`
+- `images/0f6971fab2ec24b6.webp`
+
+### 15 копеек 1944
+- Изображений: 4
+- `images/aa669427fffd7a45.webp`
+- `images/d4fad485be79a01c.webp`
+- `images/db901982c9ee0748.webp`
+- `images/c506a3001c3d2734.webp`
+
+### 20 копеек 1944
+- Изображений: 2
+- `images/0e96bb0bee7ac8cc.webp`
+- `images/d8a42a75788af05b.webp`
+
+### 1 копейка 1945
+- Изображений: 5
+- `images/ca4ac83bcf21f286.webp`
+- `images/4b9482499e3e64b8.webp`
+- `images/c7fb2e08bfd1b138.webp`
+- `images/6ddb02e4590b2306.webp`
+- `images/c03a42dd65a0c9a0.webp`
+
+### 10 копеек 1945
+- Изображений: 6
+- `images/d7f3fdd2a75d4cba.webp`
+- `images/7f3df5766c638c23.webp`
+- `images/0046c9fd87ccc91c.webp`
+- `images/602cede6417de077.webp`
+- `images/01834e62c7570c18.webp`
+- `images/643ddb2faed1f9c6.webp`
+
+### 15 копеек 1945
+- Изображений: 11
+- `images/876ca0807e36add7.webp`
+- `images/c635c413ed519155.webp`
+- `images/3f839d110006da68.webp`
+- `images/551ce22de1edaf26.webp`
+- `images/b2fe1263e4e109c8.webp`
+- `images/db901982c9ee0748.webp`
+- `images/5c5ca7251685c9f2.webp`
+- `images/da61d7ba7c4d11ba.webp`
+- `images/9e31b43e54c55cab.webp`
+- `images/3d89686e433bc2b8.webp`
+- `images/5846b6ff9e545e1c.webp`
+
+### 2 копейки 1945
+- Изображений: 5
+- `images/a93062ce9971113a.webp`
+- `images/d5380d6dc338a85d.webp`
+- `images/3557b69c92dc4a98.webp`
+- `images/411b3374c32ea051.webp`
+- `images/05d0b265329258ee.webp`
+
+### 20 копеек 1945
+- Изображений: 5
+- `images/bc8c3e1152ec25d4.webp`
+- `images/be2f7c8f5cd60c68.webp`
+- `images/87283b80946fc69c.webp`
+- `images/3b0f1da6a8277ad8.webp`
+- `images/320d346960d09b9b.webp`
+
+### 3 копейки 1945
+- Изображений: 4
+- `images/6a9d1ee524abbf76.webp`
+- `images/27d9db5879320775.webp`
+- `images/d878c8c344d16178.webp`
+- `images/b2c3042d3a6b162d.webp`
+
+### 5 копеек 1945
+- Изображений: 3
+- `images/7fef996631be1f83.webp`
+- `images/be784e1202693ba0.webp`
+- `images/074fa7823b3ff8ff.webp`
+
+### 1 копейка 1946
+- Изображений: 5
+- `images/c6af5c4abd9ea57e.webp`
+- `images/3e9c094a2fabea16.webp`
+- `images/62e3d141b89acda0.webp`
+- `images/210886ec81f8bd2b.webp`
+- `images/daa5ae6dfffa6c85.webp`
+
+### 10 копеек 1946 Шпицберген
+- Изображений: 1
+- `images/6a6223e35fb6f259.webp`
+
+### 10 копеек 1946
+- Изображений: 7
+- `images/3704362b573edf22.webp`
+- `images/d8bbb695fb8ccf47.webp`
+- `images/2d0d3b8bdc704145.webp`
+- `images/59e2a9b52e12f216.webp`
+- `images/e43f8484a5574c80.webp`
+- `images/27d448c9211078a4.webp`
+- `images/6a165973ed676bb4.webp`
+
+### 15 копеек 1946 Шпицберген
+- Изображений: 1
+- `images/68ca097740845ba5.webp`
+
+### 15 копеек 1946
+- Изображений: 8
+- `images/bc42300ef93f3ba2.webp`
+- `images/b994dde84553a350.webp`
+- `images/bb23d4b69fe093da.webp`
+- `images/01f61839cff9ad5c.webp`
+- `images/6addb9d066416159.webp`
+- `images/5c5ca7251685c9f2.webp`
+- `images/9daf83b9113d43a3.webp`
+- `images/933f382066155e9f.webp`
+
+### 2 копейки 1946
+- Изображений: 3
+- `images/ca8a1527a1a52ef8.webp`
+- `images/1d973b1b7e427952.webp`
+- `images/4f9ca2b1727c3607.webp`
+
+### 20 копеек 1946 Шпицберген
+- Изображений: 1
+- `images/6346e13f34b633d5.webp`
+
+### 20 копеек 1946
+- Изображений: 6
+- `images/d0a86a4908ef2119.webp`
+- `images/1ce1f11dcfe0a1a0.webp`
+- `images/07b683956a39d6f2.webp`
+- `images/75c46740d971b2e4.webp`
+- `images/7edf28c1bd828dea.webp`
+- `images/cc1dda3a41893e63.webp`
+
+### 3 копейки 1946
+- Изображений: 7
+- `images/3fe7038e09a5f0d8.webp`
+- `images/9d89452acc312624.webp`
+- `images/35243fc84489d5c6.webp`
+- `images/f5e93ae9ab0c5932.webp`
+- `images/47468ea9c0a0cdab.webp`
+- `images/15109e66aa0ace45.webp`
+- `images/09544a3e94c6fce3.webp`
+
+### 5 копеек 1946
+- Изображений: 3
+- `images/a00be45610922c72.webp`
+- `images/75cc1eb97405a241.webp`
+- `images/9a5f1ff237559154.webp`
+
+### 50 копеек 1946 Шпицберген
+- Изображений: 1
+- `images/5035e72e9362846f.webp`
+
+## Полный перечень уникальных файлов
+
+- `images/e015d45c747a0fe1.webp`
+- `images/0f6971fab2ec24b6.webp`
+- `images/aa669427fffd7a45.webp`
+- `images/d4fad485be79a01c.webp`
+- `images/db901982c9ee0748.webp`
+- `images/c506a3001c3d2734.webp`
+- `images/0e96bb0bee7ac8cc.webp`
+- `images/d8a42a75788af05b.webp`
+- `images/ca4ac83bcf21f286.webp`
+- `images/4b9482499e3e64b8.webp`
+- `images/c7fb2e08bfd1b138.webp`
+- `images/6ddb02e4590b2306.webp`
+- `images/c03a42dd65a0c9a0.webp`
+- `images/d7f3fdd2a75d4cba.webp`
+- `images/7f3df5766c638c23.webp`
+- `images/0046c9fd87ccc91c.webp`
+- `images/602cede6417de077.webp`
+- `images/01834e62c7570c18.webp`
+- `images/643ddb2faed1f9c6.webp`
+- `images/876ca0807e36add7.webp`
+- `images/c635c413ed519155.webp`
+- `images/3f839d110006da68.webp`
+- `images/551ce22de1edaf26.webp`
+- `images/b2fe1263e4e109c8.webp`
+- `images/5c5ca7251685c9f2.webp`
+- `images/da61d7ba7c4d11ba.webp`
+- `images/9e31b43e54c55cab.webp`
+- `images/3d89686e433bc2b8.webp`
+- `images/5846b6ff9e545e1c.webp`
+- `images/a93062ce9971113a.webp`
+- `images/d5380d6dc338a85d.webp`
+- `images/3557b69c92dc4a98.webp`
+- `images/411b3374c32ea051.webp`
+- `images/05d0b265329258ee.webp`
+- `images/bc8c3e1152ec25d4.webp`
+- `images/be2f7c8f5cd60c68.webp`
+- `images/87283b80946fc69c.webp`
+- `images/3b0f1da6a8277ad8.webp`
+- `images/320d346960d09b9b.webp`
+- `images/6a9d1ee524abbf76.webp`
+- `images/27d9db5879320775.webp`
+- `images/d878c8c344d16178.webp`
+- `images/b2c3042d3a6b162d.webp`
+- `images/7fef996631be1f83.webp`
+- `images/be784e1202693ba0.webp`
+- `images/074fa7823b3ff8ff.webp`
+- `images/c6af5c4abd9ea57e.webp`
+- `images/3e9c094a2fabea16.webp`
+- `images/62e3d141b89acda0.webp`
+- `images/210886ec81f8bd2b.webp`
+- `images/daa5ae6dfffa6c85.webp`
+- `images/6a6223e35fb6f259.webp`
+- `images/3704362b573edf22.webp`
+- `images/d8bbb695fb8ccf47.webp`
+- `images/2d0d3b8bdc704145.webp`
+- `images/59e2a9b52e12f216.webp`
+- `images/e43f8484a5574c80.webp`
+- `images/27d448c9211078a4.webp`
+- `images/6a165973ed676bb4.webp`
+- `images/68ca097740845ba5.webp`
+- `images/bc42300ef93f3ba2.webp`
+- `images/b994dde84553a350.webp`
+- `images/bb23d4b69fe093da.webp`
+- `images/01f61839cff9ad5c.webp`
+- `images/6addb9d066416159.webp`
+- `images/9daf83b9113d43a3.webp`
+- `images/933f382066155e9f.webp`
+- `images/ca8a1527a1a52ef8.webp`
+- `images/1d973b1b7e427952.webp`
+- `images/4f9ca2b1727c3607.webp`
+- `images/6346e13f34b633d5.webp`
+- `images/d0a86a4908ef2119.webp`
+- `images/1ce1f11dcfe0a1a0.webp`
+- `images/07b683956a39d6f2.webp`
+- `images/75c46740d971b2e4.webp`
+- `images/7edf28c1bd828dea.webp`
+- `images/cc1dda3a41893e63.webp`
+- `images/3fe7038e09a5f0d8.webp`
+- `images/9d89452acc312624.webp`
+- `images/35243fc84489d5c6.webp`
+- `images/f5e93ae9ab0c5932.webp`
+- `images/47468ea9c0a0cdab.webp`
+- `images/15109e66aa0ace45.webp`
+- `images/09544a3e94c6fce3.webp`
+- `images/a00be45610922c72.webp`
+- `images/75cc1eb97405a241.webp`
+- `images/9a5f1ff237559154.webp`
+- `images/5035e72e9362846f.webp`
+
+## Методика и ограничения
+
+Для каждой карточки из актуального `data/catalog.json` извлечены локальные пути изображений из атрибутов `src`, `data-src` и `href` HTML-страницы. В перечень включены WebP/JPG/JPEG/PNG; относительные пути приведены к корню репозитория. Внешние URL учитывались отдельно. В списках по карточкам сохраняются все найденные уникальные пути, общий перечень дедуплицирован.
+
+Проверка не оценивает качество, подлинность, соответствие изображения конкретной разновидности или загрузку изображения в браузере. Файлы не удалялись и не заменялись.
+
+
+---
+
+# Исходный отчёт: AUDIT-GALLERY-SSSR-1947-1949.md
+
+# Индекс галерей СССР: 1947–1949
+
+Дата проверки: 23.12.2026.
+
+## Результат
+
+- Проверено страниц карточек: 21.
+- Извлечено вхождений локальных изображений: 120.
+- Уникальных локальных файлов в диапазоне: 117.
+- Повторных вхождений путей: 3.
+- Внешних URL изображений в проверенных атрибутах: 0.
+- Все 21 страницы карточек существуют.
+- При дополнительной сверке дерева файлов найден один путь галереи, для которого файл не обнаружен: `images/7da3f24230506fa0.webp` (карточка «5 копеек 1948»). Требуется отдельно проверить исходную ссылку и возможное другое расширение; файл не создавался и ссылка не исправлялась.
+
+Это индекс ссылок из HTML, не визуальная атрибуция. Записи каталога и основные фотографии не менялись.
+
+## Состав по карточкам
+
+### 1 копейка 1947
+- Изображений: 1
+- `images/3d771e7c4b780d83.webp`
+
+### 10 копеек 1947
+- Изображений: 1
+- `images/947323111f56a945.webp`
+
+### 15 копеек 1947
+- Изображений: 1
+- `images/d3fa168b3e35d5c5.webp`
+
+### 2 копейки 1947
+- Изображений: 1
+- `images/5b95a3905dc51dc5.webp`
+
+### 20 копеек 1947
+- Изображений: 1
+- `images/8252dce674833d23.webp`
+
+### 3 копейки 1947
+- Изображений: 1
+- `images/e6216cda5349365c.webp`
+
+### 5 копеек 1947
+- Изображений: 1
+- `images/9e40d5a9db0ff2ec.webp`
+
+### 1 копейка 1948
+- Изображений: 6
+- `images/f07e29dcef65635c.webp`
+- `images/c4fb0b4cc7e8e774.webp`
+- `images/64a509c3142b7b2b.webp`
+- `images/4b17d5597991f94d.webp`
+- `images/4efbca28099ae380.webp`
+- `images/9ad20efb73adcb73.webp`
+
+### 10 копеек 1948
+- Изображений: 10
+- `images/b26e568f3d43eebf.webp`
+- `images/6821bc9552fa2651.webp`
+- `images/4422e0c324638e5a.webp`
+- `images/4b4e3621bcfee071.webp`
+- `images/cffa1354ef22dca4.webp`
+- `images/1905d6aa2a917658.webp`
+- `images/72db79521e2f575e.webp`
+- `images/f149876921d9646c.webp`
+- `images/669f1a1f2801945b.webp`
+- `images/16cf65b1e6d5908f.webp`
+
+### 15 копеек 1948
+- Изображений: 14
+- `images/f5422a4b5e050105.webp`
+- `images/11453d6bdd413ae7.webp`
+- `images/6dc67b23434f9187.webp`
+- `images/acf501d7286ccf91.webp`
+- `images/5ddfccccc0922d99.webp`
+- `images/ea678fe90957ef86.webp`
+- `images/2d850c18301c01f2.webp`
+- `images/bf0539fad7d2290b.webp`
+- `images/4f7242584874a6ab.webp`
+- `images/fe70c2edeecc2642.webp`
+- `images/84b92983eafcd88e.webp`
+- `images/8d3f73a3adc8206f.webp`
+- `images/2d24113566f4b048.webp`
+- `images/a06f53396d44018f.webp`
+
+### 2 копейки 1948
+- Изображений: 8
+- `images/f0996438f8bff4de.webp`
+- `images/1cbf38cf8f2c71d1.webp`
+- `images/b10d2491b2dab5d7.webp`
+- `images/34b0c765108c05ca.webp`
+- `images/3916ec90ee509236.webp`
+- `images/0b4784940d4b93bb.webp`
+- `images/31cd2d77c04a8aab.webp`
+- `images/4a23ed75859457e9.webp`
+
+### 20 копеек 1948
+- Изображений: 11
+- `images/f4c4cc374209f23f.webp`
+- `images/13b96b2cb7e7f74c.webp`
+- `images/bc22c9ff90008b84.webp`
+- `images/8206e86a5b3f6df3.webp`
+- `images/9c83d0ade56f1004.webp`
+- `images/268eb3cd004f5d0d.webp`
+- `images/a4d0f6a3c8bc4362.webp`
+- `images/3e723bd90d9f04ec.webp`
+- `images/57570787a37536a5.webp`
+- `images/c5c5a1915391193f.webp`
+- `images/7f14f9d920cb4086.webp`
+
+### 3 копейки 1948
+- Изображений: 12
+- `images/abd41973d24e21c4.webp`
+- `images/fe352d031813bf88.webp`
+- `images/242398b946eefd44.webp`
+- `images/0a9d7ca26f2d961e.webp`
+- `images/13f1dc656bfc74ce.webp`
+- `images/2dc5d7fec72a12a6.webp`
+- `images/41c4b9e302a9b368.webp`
+- `images/90c811887abb7574.webp`
+- `images/6d43c1d4d79a25b1.webp`
+- `images/6ff33033b1984ff1.webp`
+- `images/e06acf1ceef3a481.webp`
+- `images/2a00de9fa4618478.webp`
+
+### 5 копеек 1948
+- Изображений: 7
+- `images/3e9c615134fca31e.webp`
+- `images/679df157a840f393.webp`
+- `images/a4cbf651557a9359.webp`
+- `images/1fda944ecd7132de.webp`
+- `images/63a36c1672dc7b5d.webp`
+- `images/5b880f5802009b38.webp`
+- `images/7da3f24230506fa0.webp`
+
+### 1 копейка 1949
+- Изображений: 6
+- `images/0a6604b547463363.webp`
+- `images/a59ad3fb9466245c.webp`
+- `images/3f7fe2cec80d8b7f.webp`
+- `images/4b17d5597991f94d.webp`
+- `images/4efbca28099ae380.webp`
+- `images/16ae9e03f4906360.webp`
+
+### 10 копеек 1949
+- Изображений: 6
+- `images/77ba6339975eef29.webp`
+- `images/124ca9367a986213.webp`
+- `images/4779210a5b1608ed.webp`
+- `images/51bf394858352b47.webp`
+- `images/669f1a1f2801945b.webp`
+- `images/51a0a04a71a67389.webp`
+
+### 15 копеек 1949
+- Изображений: 4
+- `images/5fce838252b4a838.webp`
+- `images/9c67fcfe19f9e224.webp`
+- `images/56451cea8e661248.webp`
+- `images/714376fea98d7562.webp`
+
+### 2 копейки 1949
+- Изображений: 4
+- `images/40883966462dd435.webp`
+- `images/60fb7621d6939ad0.webp`
+- `images/97feba465154167d.webp`
+- `images/be58ccbca3b210f9.webp`
+
+### 20 копеек 1949
+- Изображений: 9
+- `images/14b6983cda230578.webp`
+- `images/1b3e3997df5f15fd.webp`
+- `images/f6b353b73b558876.webp`
+- `images/e6bdd15e69522e2e.webp`
+- `images/7d5f601bec3c8869.webp`
+- `images/4bc797d706ba9dd7.webp`
+- `images/ec6f56385de1b2fd.webp`
+- `images/dbcc124cc74fe37f.webp`
+- `images/92e71831874e90c2.webp`
+
+### 3 копейки 1949
+- Изображений: 12
+- `images/1af32da3b9146708.webp`
+- `images/9c504e18eeedfe43.webp`
+- `images/2d595539642c3816.webp`
+- `images/eb0143a32ab02c56.webp`
+- `images/c696e2ed7894baad.webp`
+- `images/4c4bed43916cac61.webp`
+- `images/6eadc9da0050edbf.webp`
+- `images/f217f132c35d0b1d.webp`
+- `images/72dd17f7b0f2b8af.webp`
+- `images/be32798df58954af.webp`
+- `images/4f33628d6f7f9d7a.webp`
+- `images/d00a735858f1d872.webp`
+
+### 5 копеек 1949
+- Изображений: 4
+- `images/d91a0e5d703183d9.webp`
+- `images/5c13ab7a0d36305e.webp`
+- `images/546df326cfe28ab5.webp`
+- `images/ee2572821af2552c.webp`
+
+## Полный перечень уникальных файлов
+
+- `images/3d771e7c4b780d83.webp`
+- `images/947323111f56a945.webp`
+- `images/d3fa168b3e35d5c5.webp`
+- `images/5b95a3905dc51dc5.webp`
+- `images/8252dce674833d23.webp`
+- `images/e6216cda5349365c.webp`
+- `images/9e40d5a9db0ff2ec.webp`
+- `images/f07e29dcef65635c.webp`
+- `images/c4fb0b4cc7e8e774.webp`
+- `images/64a509c3142b7b2b.webp`
+- `images/4b17d5597991f94d.webp`
+- `images/4efbca28099ae380.webp`
+- `images/9ad20efb73adcb73.webp`
+- `images/b26e568f3d43eebf.webp`
+- `images/6821bc9552fa2651.webp`
+- `images/4422e0c324638e5a.webp`
+- `images/4b4e3621bcfee071.webp`
+- `images/cffa1354ef22dca4.webp`
+- `images/1905d6aa2a917658.webp`
+- `images/72db79521e2f575e.webp`
+- `images/f149876921d9646c.webp`
+- `images/669f1a1f2801945b.webp`
+- `images/16cf65b1e6d5908f.webp`
+- `images/f5422a4b5e050105.webp`
+- `images/11453d6bdd413ae7.webp`
+- `images/6dc67b23434f9187.webp`
+- `images/acf501d7286ccf91.webp`
+- `images/5ddfccccc0922d99.webp`
+- `images/ea678fe90957ef86.webp`
+- `images/2d850c18301c01f2.webp`
+- `images/bf0539fad7d2290b.webp`
+- `images/4f7242584874a6ab.webp`
+- `images/fe70c2edeecc2642.webp`
+- `images/84b92983eafcd88e.webp`
+- `images/8d3f73a3adc8206f.webp`
+- `images/2d24113566f4b048.webp`
+- `images/a06f53396d44018f.webp`
+- `images/f0996438f8bff4de.webp`
+- `images/1cbf38cf8f2c71d1.webp`
+- `images/b10d2491b2dab5d7.webp`
+- `images/34b0c765108c05ca.webp`
+- `images/3916ec90ee509236.webp`
+- `images/0b4784940d4b93bb.webp`
+- `images/31cd2d77c04a8aab.webp`
+- `images/4a23ed75859457e9.webp`
+- `images/f4c4cc374209f23f.webp`
+- `images/13b96b2cb7e7f74c.webp`
+- `images/bc22c9ff90008b84.webp`
+- `images/8206e86a5b3f6df3.webp`
+- `images/9c83d0ade56f1004.webp`
+- `images/268eb3cd004f5d0d.webp`
+- `images/a4d0f6a3c8bc4362.webp`
+- `images/3e723bd90d9f04ec.webp`
+- `images/57570787a37536a5.webp`
+- `images/c5c5a1915391193f.webp`
+- `images/7f14f9d920cb4086.webp`
+- `images/abd41973d24e21c4.webp`
+- `images/fe352d031813bf88.webp`
+- `images/242398b946eefd44.webp`
+- `images/0a9d7ca26f2d961e.webp`
+- `images/13f1dc656bfc74ce.webp`
+- `images/2dc5d7fec72a12a6.webp`
+- `images/41c4b9e302a9b368.webp`
+- `images/90c811887abb7574.webp`
+- `images/6d43c1d4d79a25b1.webp`
+- `images/6ff33033b1984ff1.webp`
+- `images/e06acf1ceef3a481.webp`
+- `images/2a00de9fa4618478.webp`
+- `images/3e9c615134fca31e.webp`
+- `images/679df157a840f393.webp`
+- `images/a4cbf651557a9359.webp`
+- `images/1fda944ecd7132de.webp`
+- `images/63a36c1672dc7b5d.webp`
+- `images/5b880f5802009b38.webp`
+- `images/7da3f24230506fa0.webp`
+- `images/0a6604b547463363.webp`
+- `images/a59ad3fb9466245c.webp`
+- `images/3f7fe2cec80d8b7f.webp`
+- `images/16ae9e03f4906360.webp`
+- `images/77ba6339975eef29.webp`
+- `images/124ca9367a986213.webp`
+- `images/4779210a5b1608ed.webp`
+- `images/51bf394858352b47.webp`
+- `images/51a0a04a71a67389.webp`
+- `images/5fce838252b4a838.webp`
+- `images/9c67fcfe19f9e224.webp`
+- `images/56451cea8e661248.webp`
+- `images/714376fea98d7562.webp`
+- `images/40883966462dd435.webp`
+- `images/60fb7621d6939ad0.webp`
+- `images/97feba465154167d.webp`
+- `images/be58ccbca3b210f9.webp`
+- `images/14b6983cda230578.webp`
+- `images/1b3e3997df5f15fd.webp`
+- `images/f6b353b73b558876.webp`
+- `images/e6bdd15e69522e2e.webp`
+- `images/7d5f601bec3c8869.webp`
+- `images/4bc797d706ba9dd7.webp`
+- `images/ec6f56385de1b2fd.webp`
+- `images/dbcc124cc74fe37f.webp`
+- `images/92e71831874e90c2.webp`
+- `images/1af32da3b9146708.webp`
+- `images/9c504e18eeedfe43.webp`
+- `images/2d595539642c3816.webp`
+- `images/eb0143a32ab02c56.webp`
+- `images/c696e2ed7894baad.webp`
+- `images/4c4bed43916cac61.webp`
+- `images/6eadc9da0050edbf.webp`
+- `images/f217f132c35d0b1d.webp`
+- `images/72dd17f7b0f2b8af.webp`
+- `images/be32798df58954af.webp`
+- `images/4f33628d6f7f9d7a.webp`
+- `images/d00a735858f1d872.webp`
+- `images/d91a0e5d703183d9.webp`
+- `images/5c13ab7a0d36305e.webp`
+- `images/546df326cfe28ab5.webp`
+- `images/ee2572821af2552c.webp`
+
+## Методика и ограничения
+
+Из актуального `data/catalog.json` выбраны карточки СССР за 1947–1949 годы. На их HTML-страницах извлечены ссылки на изображения из атрибутов `src`, `data-src` и `href` с расширениями WebP/JPG/JPEG/PNG. Относительные локальные пути нормализованы к корню репозитория. Внешние URL проверялись отдельно.
+
+Индекс не подтверждает соответствие снимка разновидности, качество, подлинность или загрузку в браузере. Файлы не удалялись и не заменялись.
+
+
+---
+
+# Исходный отчёт: AUDIT-GALLERY-SSSR-1950-1952.md
+
+# Индексация галерей СССР: 1950–1952
+
+Дата проверки: 23.12.2026.
+
+## Результат
+
+- Проверено 21 карточка: по 7 за каждый год.
+- Все 21 HTML-страницы существуют.
+- Извлечено 317 вхождений ссылок на изображения из атрибутов src, data-src и href.
+- Найдено 99 уникальных локальных путей изображений; все файлы присутствуют в дереве репозитория.
+- Внешних URL изображений среди проверенных ссылок не обнаружено.
+- Четыре файла используются более чем в одной карточке.
+
+## Повторно используемые файлы
+
+- images/becb4fc8588be4a7.webp
+- images/546df326cfe28ab5.webp
+- images/817334ca0bb68c87.webp
+- images/79a1c4b0199abff9.webp
+
+Повторное использование само по себе не доказывает ошибку. Без визуального сравнения изображения не переназначались.
+
+## Индекс по карточкам
+
+### 1 копейка 1950
+- Уникальных файлов на странице: 8.
+- Вхождений ссылок: 24.
+- Файлы: images/024f29b0911fc707.webp, images/0577d0f7bcaabbfc.webp, images/38e8f22558ce2ad5.webp, images/4ac69b837cc6c248.webp, images/574590c235013005.webp, images/784534f9db4fd525.webp, images/a3759ee68b4055e4.webp, images/a92d8c1a0f7eafa7.webp.
+
+### 10 копеек 1950
+- Уникальных файлов на странице: 4.
+- Вхождений ссылок: 12.
+- Файлы: images/9eddf8a718984e9b.webp, images/a8728e717541b100.webp, images/e1d26c73fe6c6dc0.webp, images/f03ebcb38dcf66f7.webp.
+
+### 15 копеек 1950
+- Уникальных файлов на странице: 2.
+- Вхождений ссылок: 6.
+- Файлы: images/5a467b70be571311.webp, images/a32e65a2fe64470d.webp.
+
+### 2 копейки 1950
+- Уникальных файлов на странице: 6.
+- Вхождений ссылок: 18.
+- Файлы: images/0c14d41d24dc622e.webp, images/1f433905368c8851.webp, images/94860db3e42c9ea5.webp, images/95c2d32df367d039.webp, images/9623f6ab62036e81.webp, images/f2be15505beb5448.webp.
+
+### 20 копеек 1950
+- Уникальных файлов на странице: 7.
+- Вхождений ссылок: 21.
+- Файлы: images/0593b6e236056d24.webp, images/05f557c59aef5fac.webp, images/1000fab180a18f06.webp, images/161ae018e57b3b1f.webp, images/3c5bc0823f896903.webp, images/910fe9725f52314c.webp, images/aec460410167e193.webp.
+
+### 3 копейки 1950
+- Уникальных файлов на странице: 5.
+- Вхождений ссылок: 15.
+- Файлы: images/0c02c1f717beb2b5.webp, images/49d170d01203ad38.webp, images/becb4fc8588be4a7.webp, images/c9fa15de84ef9e1c.webp, images/e6a867b35d61f747.webp.
+
+### 5 копеек 1950
+- Уникальных файлов на странице: 10.
+- Вхождений ссылок: 30.
+- Файлы: images/10f389be6be9ef8e.webp, images/2b4831191bce899d.webp, images/2d5d991690198d00.webp, images/546df326cfe28ab5.webp, images/5abc6e64831b2724.webp, images/6273c339210f9252.webp, images/72199480224523c4.webp, images/817334ca0bb68c87.webp, images/d35f6b27c8ec6574.webp, images/e3bff6b7a446041f.webp.
+
+### 1 копейка 1951
+- Уникальных файлов на странице: 2.
+- Вхождений ссылок: 6.
+- Файлы: images/8c5023dc86ea300d.webp, images/cd5d6d79afd26b63.webp.
+
+### 10 копеек 1951
+- Уникальных файлов на странице: 3.
+- Вхождений ссылок: 9.
+- Файлы: images/cef2a2f74f8541b8.webp, images/ecfa8ec2fb95ef93.webp, images/fb8a73fbe5637f09.webp.
+
+### 15 копеек 1951
+- Уникальных файлов на странице: 2.
+- Вхождений ссылок: 6.
+- Файлы: images/359f106469f94e50.webp, images/afd28d17e28ec533.webp.
+
+### 2 копейки 1951
+- Уникальных файлов на странице: 2.
+- Вхождений ссылок: 6.
+- Файлы: images/0bac176366003f5c.webp, images/c472280750da8fb7.webp.
+
+### 20 копеек 1951
+- Уникальных файлов на странице: 2.
+- Вхождений ссылок: 6.
+- Файлы: images/272abcaf7158d34f.webp, images/85d4f1418d3aa07e.webp.
+
+### 3 копейки 1951
+- Уникальных файлов на странице: 7.
+- Вхождений ссылок: 21.
+- Файлы: images/31cd152def342378.webp, images/4d82f8374f771046.webp, images/79a1c4b0199abff9.webp, images/7f70a19c6288674e.webp, images/be481dcffa17b4e2.webp, images/becb4fc8588be4a7.webp, images/e84b62a34b48cb40.webp.
+
+### 5 копеек 1951
+- Уникальных файлов на странице: 9.
+- Вхождений ссылок: 27.
+- Файлы: images/06368dec03048f7e.webp, images/07011b29572a5868.webp, images/3ad374c7f2d1bcb8.webp, images/546df326cfe28ab5.webp, images/5d5dc17944d99af1.webp, images/817334ca0bb68c87.webp, images/8779ffffb27e111b.webp, images/cdf793969d83432b.webp, images/fae8fc8b543d798f.webp.
+
+### 1 копейка 1952
+- Уникальных файлов на странице: 2.
+- Вхождений ссылок: 6.
+- Файлы: images/5bcc083427adbb5c.webp, images/aeedd407d201d083.webp.
+
+### 10 копеек 1952
+- Уникальных файлов на странице: 4.
+- Вхождений ссылок: 12.
+- Файлы: images/4f0318d7e933e7b9.webp, images/680d4ff473ba0755.webp, images/9b1d2a87d17cb354.webp, images/e634bcd09a823a9f.webp.
+
+### 15 копеек 1952
+- Уникальных файлов на странице: 8.
+- Вхождений ссылок: 24.
+- Файлы: images/0ef968ac7de0f0b6.webp, images/3086b5d0baabf61c.webp, images/42e5ba23173d41fc.webp, images/4cbce749eef4c69a.webp, images/73fb3e6235a6a486.webp, images/8611ff31e72a0912.webp, images/e6204cbb235134d7.webp, images/ee6d9b2677a956b8.webp.
+
+### 2 копейки 1952
+- Уникальных файлов на странице: 2.
+- Вхождений ссылок: 5.
+- Файлы: images/90de80d7328c34df.webp, images/eec1dffd65feb5f4.webp.
+
+### 20 копеек 1952
+- Уникальных файлов на странице: 3.
+- Вхождений ссылок: 9.
+- Файлы: images/1e6bdb2a5ba789c5.webp, images/4f33b3e2ed8e3216.webp, images/77ce10e58a373ba8.webp.
+
+### 3 копейки 1952
+- Уникальных файлов на странице: 8.
+- Вхождений ссылок: 24.
+- Файлы: images/1a4ea10ddcd27cdf.webp, images/6fea1a41b2200c80.webp, images/79a1c4b0199abff9.webp, images/8c0beed3b5b6323d.webp, images/92eae19213f346b7.webp, images/becb4fc8588be4a7.webp, images/d34f92d16b95f816.webp, images/e4993c39c9098349.webp.
+
+### 5 копеек 1952
+- Уникальных файлов на странице: 10.
+- Вхождений ссылок: 30.
+- Файлы: images/3249acd80bbed546.webp, images/34d02929dd8bd2be.webp, images/42dc08e937e569fa.webp, images/546df326cfe28ab5.webp, images/592d1bf1b69e59e6.webp, images/726cd66a00ceff50.webp, images/817334ca0bb68c87.webp, images/b7ac2a4e64e04ca3.webp, images/c710c91bef53e8bd.webp, images/d67ae9915cfedcbf.webp.
+
+## Методика и ограничения
+
+1. Список карточек получен из актуального data/catalog.json, фильтр p === sssr и годы 1950–1952.
+2. Проверены страницы coin/<id>/index.html.
+3. Извлекались ссылки с расширениями WebP, JPG, JPEG и PNG из src, data-src и href; относительные пути нормализованы к images/.
+4. Подсчёт вхождений включает повторяющиеся ссылки внутри HTML; уникальные файлы подсчитаны отдельно.
+5. Наличие ссылки не доказывает правильность подписи или атрибуции разновидности. Это технический индекс, не визуальная проверка.
+6. Каталог и основные изображения не менялись.
+
+## Следующий участок
+
+1953–1955 годы.
+
+
+---
+
+# Исходный отчёт: AUDIT-GALLERY-SSSR-1953-1955.md
+
+# Индексация галерей СССР: 1953–1955
+
+Дата проверки: 23.12.2026.
+
+## Результат
+
+- Проверена 21 карточка: по 7 за каждый год; все HTML-страницы существуют.
+- Извлечено 178 вхождений ссылок на изображения из атрибутов src, data-src и href.
+- Найдено 74 уникальных локальных путей изображений.
+- Файлов, отсутствующих в дереве репозитория: 0.
+- Внешних URL изображений среди проверенных ссылок не обнаружено.
+- Файлы, используемые более чем в одной карточке: images/7e0a2e5c6e95c1ea.webp, images/56a9da2fd212d5f8.webp.
+
+## Индекс по карточкам
+
+### 1 копейка 1953
+- Уникальных файлов на странице: 7. Вхождений ссылок: 15.
+- Файлы: images/08c5eed337b66b89.webp, images/38f01e293462f9f7.webp, images/5826e99f54b47a24.webp, images/65e7e61e5e9b150f.webp, images/d0ea720d3a371144.webp, images/e0c913819b6f1ee6.webp, images/e6f754dd7267e018.webp.
+
+### 10 копеек 1953
+- Уникальных файлов на странице: 2. Вхождений ссылок: 5.
+- Файлы: images/a74d73989cc19f2c.webp, images/f1662a39acf1b309.webp.
+
+### 15 копеек 1953
+- Уникальных файлов на странице: 4. Вхождений ссылок: 9.
+- Файлы: images/a72479ce45e49d6d.webp, images/b23aa44e9dfa84cb.webp, images/d5732e5af188732d.webp, images/dc34139046149616.webp.
+
+### 2 копейки 1953
+- Уникальных файлов на странице: 2. Вхождений ссылок: 5.
+- Файлы: images/aba83856eb6ed499.webp, images/ca655925b4c5d674.webp.
+
+### 20 копеек 1953
+- Уникальных файлов на странице: 5. Вхождений ссылок: 11.
+- Файлы: images/1a649d20de6cdf94.webp, images/500e1f8337125d7f.webp, images/7e0a2e5c6e95c1ea.webp, images/81a1822c4127d085.webp, images/ec94e4afa8abf347.webp.
+
+### 3 копейки 1953
+- Уникальных файлов на странице: 5. Вхождений ссылок: 11.
+- Файлы: images/80303c1390390343.webp, images/8be115f0b4d7d4f1.webp, images/b41a13552bd5a631.webp, images/dda01d0310136874.webp, images/f4e23e422aedf457.webp.
+
+### 5 копеек 1953
+- Уникальных файлов на странице: 9. Вхождений ссылок: 19.
+- Файлы: images/28b4e5c63ac7543f.webp, images/3a6421e8d32ca986.webp, images/77ba2a46f533496a.webp, images/87477993aa3fd029.webp, images/88fe41a770b12870.webp, images/a0b4280da6d23a6d.webp, images/cdb224ac81a96921.webp, images/ddd1a5f22b3c9034.webp, images/dfef361e56112f37.webp.
+
+### 1 копейка 1954
+- Уникальных файлов на странице: 2. Вхождений ссылок: 5.
+- Файлы: images/32ea9783440d73d3.webp, images/63fd12135741aa15.webp.
+
+### 10 копеек 1954
+- Уникальных файлов на странице: 2. Вхождений ссылок: 5.
+- Файлы: images/8ee646293664e42e.webp, images/b211928810e0bed0.webp.
+
+### 15 копеек 1954
+- Уникальных файлов на странице: 2. Вхождений ссылок: 5.
+- Файлы: images/1930566e452d492e.webp, images/6290952d4ee08f8d.webp.
+
+### 2 копейки 1954
+- Уникальных файлов на странице: 2. Вхождений ссылок: 5.
+- Файлы: images/1854b2449948f089.webp, images/e46b8343b3ca617d.webp.
+
+### 20 копеек 1954
+- Уникальных файлов на странице: 7. Вхождений ссылок: 15.
+- Файлы: images/19648ebb28c9a582.webp, images/699dd508eca976ac.webp, images/7e0a2e5c6e95c1ea.webp, images/84bbdcb9008992e0.webp, images/a23818a6cede4550.webp, images/edea8ee18e4807d8.webp, images/f5116155c03780c9.webp.
+
+### 3 копейки 1954
+- Уникальных файлов на странице: 6. Вхождений ссылок: 13.
+- Файлы: images/55fe51209e0f700f.webp, images/56a9da2fd212d5f8.webp, images/6f1d4654768614aa.webp, images/becb4fc8588be4a7.webp, images/cdd43a864c507e26.webp, images/f6f6d155443391bf.webp.
+
+### 5 копеек 1954
+- Уникальных файлов на странице: 3. Вхождений ссылок: 7.
+- Файлы: images/9868336513e55f1b.webp, images/a3d8e1976b5704d0.webp, images/c46fe5038643ae8a.webp.
+
+### 1 копейка 1955
+- Уникальных файлов на странице: 3. Вхождений ссылок: 9.
+- Файлы: images/654c3bf5daba03eb.webp, images/736d7a52f4becfbb.webp, images/96170868a6199c1f.webp.
+
+### 10 копеек 1955
+- Уникальных файлов на странице: 2. Вхождений ссылок: 6.
+- Файлы: images/428118e3266fcb62.webp, images/b209633f069bd092.webp.
+
+### 15 копеек 1955
+- Уникальных файлов на странице: 2. Вхождений ссылок: 5.
+- Файлы: images/0ae1419bcd9c7e43.webp, images/76f99bf7f3f1c945.webp.
+
+### 2 копейки 1955
+- Уникальных файлов на странице: 2. Вхождений ссылок: 12.
+- Файлы: images/9ea2d5e70a7dadb9.webp, images/f870a81b6c9ab275.webp.
+
+### 20 копеек 1955
+- Уникальных файлов на странице: 4. Вхождений ссылок: 10.
+- Файлы: images/06958a02b54c9915.webp, images/1e6f9697e0dfd31c.webp, images/275b9f244a3b47bc.webp, images/43262c6667aa1faa.webp.
+
+### 3 копейки 1955
+- Уникальных файлов на странице: 3. Вхождений ссылок: 6.
+- Файлы: images/03e41d7745384134.webp, images/56a9da2fd212d5f8.webp, images/a5c6052319af3d8b.webp.
+
+### 5 копеек 1955
+- Уникальных файлов на странице: 2. Вхождений ссылок: undefined.
+- Файлы: images/4ad7442429043bdc.webp, images/6aedf295fbe4c07c.webp.
+
+## Методика и ограничения
+
+1. Список карточек взят из data/catalog.json, фильтр p === sssr и годы 1953–1955.
+2. Проверены coin/<id>/index.html; извлечены локальные и внешние ссылки на WebP/JPG/JPEG/PNG из src, data-src и href.
+3. Относительные пути нормализованы к images/; существование файлов проверено по recursive tree GitHub.
+4. Подсчёт вхождений включает повторные ссылки в HTML; уникальные пути посчитаны отдельно.
+5. Это техническая индексация ссылок, не визуальная атрибуция разновидностей. Наличие файла в галерее не доказывает правильность подписи.
+6. Каталог и основные фото не менялись.
+
+## Следующий участок
+
+1956–1958 годы.
+
+
+---
+
+# Исходный отчёт: AUDIT-GALLERY-SSSR-1956-1958.md
+
+# Индексация галерей СССР: 1956–1958
+
+Дата проверки: 23.12.2026.
+
+## Результат
+
+- Проверено 27 карточек: 7 за 1956 год, 8 за 1957 год (включая отдельную карточку набора) и 12 за 1958 год.
+- Все 27 страниц coin/<id>/index.html существуют.
+- Извлечено 211 вхождений ссылок на изображения из атрибутов src, data-src и href.
+- Найдено 80 уникальных локальных путей изображений; все 80 файлов присутствуют в дереве репозитория.
+- Внешних URL изображений среди проверенных ссылок не обнаружено.
+- Один и тот же локальный файл не используется в нескольких карточках этого участка.
+
+## Индекс по карточкам
+
+### 1 копейка 1956
+- Уникальных файлов: 3. Вхождений ссылок: 9.
+- Файлы: images/012a758c53bf643f.webp, images/a5e486af651c9354.webp, images/eebe96d9b1209663.webp.
+
+### 10 копеек 1956
+- Уникальных файлов: 3. Вхождений ссылок: 9.
+- Файлы: images/43bd38f289a94c65.webp, images/b5e35344b4e0018f.webp, images/e45880abedd3e966.webp.
+
+### 15 копеек 1956
+- Уникальных файлов: 4. Вхождений ссылок: 12.
+- Файлы: images/0a8d022d9e578e5a.webp, images/2ed1b618ffad56f4.webp, images/43c0632082638da5.webp, images/73a72a2f259aff89.webp.
+
+### 2 копейки 1956
+- Уникальных файлов: 3. Вхождений ссылок: 9.
+- Файлы: images/3231e756a3d03ddc.webp, images/45a945a40d5d41d5.webp, images/a681825c263421ed.webp.
+
+### 20 копеек 1956
+- Уникальных файлов: 2. Вхождений ссылок: 5.
+- Файлы: images/2fe0d23d3a68e5b1.webp, images/a255af8ff5bb9458.webp.
+
+### 3 копейки 1956
+- Уникальных файлов: 2. Вхождений ссылок: 5.
+- Файлы: images/5d2204af6124ccdf.webp, images/7d334e95fd7bc306.webp.
+
+### 5 копеек 1956
+- Уникальных файлов: 2. Вхождений ссылок: 6.
+- Файлы: images/72ae427f0d80f656.webp, images/72f5605b287d6022.webp.
+
+### 1 копейка 1957
+- Уникальных файлов: 8. Вхождений ссылок: 24.
+- Файлы: images/3da56be03d70fcbc.webp, images/5ce5e833ec4ff561.webp, images/8b39408737534e6f.webp, images/9bbd926a58447e29.webp, images/a23424aad7bf5bbd.webp, images/c23fc3688c4adad8.webp, images/db01e78eac3819ae.webp, images/e0635e7b1239b3ed.webp.
+
+### 10 копеек 1957
+- Уникальных файлов: 6. Вхождений ссылок: 18.
+- Файлы: images/0566d3b2589096ab.webp, images/1e8127195ea16503.webp, images/3561e80a02e5d5d8.webp, images/73ff920850eb900d.webp, images/7d4ee6dc7825bfd4.webp, images/f76ee2d5ddc1a368.webp.
+
+### 15 копеек 1957
+- Уникальных файлов: 5. Вхождений ссылок: 15.
+- Файлы: images/2c34673b12580fdb.webp, images/34741afb69a5d7de.webp, images/367dfe0772109754.webp, images/4f5a5692b8b32e75.webp, images/5fb70bbc3e1075cc.webp.
+
+### 2 копейки 1957
+- Уникальных файлов: 4. Вхождений ссылок: 12.
+- Файлы: images/19c3981ca4717fed.webp, images/787eb632b2f924b6.webp, images/9c6f969e0e25594d.webp, images/b9a379e0fc182c87.webp.
+
+### 20 копеек 1957
+- Уникальных файлов: 11. Вхождений ссылок: 33.
+- Файлы: images/26e1cbe2d0bb2034.webp, images/475c92696d1ed35a.webp, images/68e23ec64d0e477f.webp, images/846bfccc387d3c6d.webp, images/a5efde9dab6034b5.webp, images/a6eecde940271c07.webp, images/a7c8eb0af36fb6f8.webp, images/a827a330a366c8f6.webp, images/ac6f624f21396f09.webp, images/d1b11f8a96f71b8b.webp, images/ed9f46060316c30f.webp.
+
+### 3 копейки 1957
+- Уникальных файлов: 4. Вхождений ссылок: 9.
+- Файлы: images/a7329be7137929f2.webp, images/ab9f4a3cc8132c7f.webp, images/ad1d632dd803f3fe.webp, images/d6eda0615bae52c2.webp.
+
+### 5 копеек 1957
+- Уникальных файлов: 6. Вхождений ссылок: 18.
+- Файлы: images/043f6a6a07d5638e.webp, images/3ee932e8fb4d7008.webp, images/4922ca89966907fd.webp, images/5cc5cb27169b778d.webp, images/6b06c6e2cb51496d.webp, images/b7950f65defd909d.webp.
+
+### Набор монет СССР 1957
+- Уникальных файлов: 5. Вхождений ссылок: 15.
+- Файлы: images/155beaa1d917701e.webp, images/7ba0c589c8c4a042.webp, images/920c2532d6f5d47c.webp, images/b0c79349d909a3b0.webp, images/d37fbb56680c5bf9.webp.
+
+### 1 копейка 1958
+- Уникальных файлов: 1. Вхождений ссылок: 1.
+- Файлы: images/5f306fa263703ae5.webp.
+
+### 1 рубль 1958
+- Уникальных файлов: 1. Вхождений ссылок: 1.
+- Файлы: images/2b899f5bafd669be.webp.
+
+### 10 копеек 1958
+- Уникальных файлов: 1. Вхождений ссылок: 1.
+- Файлы: images/bd51441ff89fabd5.webp.
+
+### 15 копеек 1958
+- Уникальных файлов: 1. Вхождений ссылок: 1.
+- Файлы: images/4873988e6d19dd23.webp.
+
+### 2 копейки 1958
+- Уникальных файлов: 1. Вхождений ссылок: 1.
+- Файлы: images/6982ea37f2cc4a6e.webp.
+
+### 2 рубля 1958
+- Уникальных файлов: 1. Вхождений ссылок: 1.
+- Файлы: images/234a64654561c13e.webp.
+
+### 20 копеек 1958
+- Уникальных файлов: 1. Вхождений ссылок: 1.
+- Файлы: images/ddad54c6a4043b3f.webp.
+
+### 3 копейки 1958
+- Уникальных файлов: 1. Вхождений ссылок: 1.
+- Файлы: images/c82816676d94d7c0.webp.
+
+### 3 рубля 1958
+- Уникальных файлов: 1. Вхождений ссылок: 1.
+- Файлы: images/f24f6d9fb119b30d.webp.
+
+### 5 копеек 1958
+- Уникальных файлов: 1. Вхождений ссылок: 1.
+- Файлы: images/07e201b3b253720e.webp.
+
+### 5 рублей 1958
+- Уникальных файлов: 1. Вхождений ссылок: 1.
+- Файлы: images/670d35b62a5781b7.webp.
+
+### 50 копеек 1958
+- Уникальных файлов: 1. Вхождений ссылок: 1.
+- Файлы: images/671254fefd6b729a.webp.
+
+## Методика и ограничения
+
+1. Список карточек взят из актуального data/catalog.json, фильтр p === sssr и годы 1956–1958.
+2. Включены все карточки с годом 1956, 1957 и 1958, в том числе отдельная запись «Набор монет СССР 1957 года» и памятно-наборные номиналы 1958 года, присутствующие в каталоге. Они не смешиваются с обычной ходячкой в этом отчёте.
+3. Проверены страницы coin/<id>/index.html; извлечены локальные и внешние ссылки на WebP/JPG/JPEG/PNG из src, data-src и href.
+4. Относительные пути нормализованы к images/; существование файлов проверено по recursive tree GitHub.
+5. Подсчёт вхождений включает повторные ссылки внутри HTML; уникальные пути посчитаны отдельно.
+6. Это техническая индексация ссылок, не визуальная атрибуция разновидностей. Наличие файла в галерее не доказывает правильность подписи.
+7. Каталог и основные изображения не менялись.
+
+## Следующий участок
+
+1959–1961 годы.
+
+
+---
+
+# Исходный отчёт: AUDIT-GALLERY-SSSR-1961.md
+
+# Индексация галерей СССР: 1961
+
+Дата проверки: 23.12.2026.
+
+## Результат
+
+- Проверено 10 карточек за 1961 год; все 10 страниц coin/<id>/index.html существуют.
+- Извлечено 348 вхождений ссылок на изображения из атрибутов src, data-src и href.
+- Найдено 110 уникальных локальных путей изображений; все 110 файлов присутствуют в дереве репозитория.
+- Внешних URL изображений среди проверенных ссылок не обнаружено.
+- Повторного использования одного локального файла между разными карточками не выявлено.
+- Включена отдельная карточка набора 1961 года; она не приравнивается к обычной ходячке.
+
+## Индекс по карточкам
+
+### 1 копейка 1961
+- Уникальных файлов: 14. Вхождений ссылок: 48.
+- Файлы: images/0b9e98f4d5cc2321.webp, images/22841dec54d1b8db.webp, images/371b4b021808c922.webp, images/3efa24274f78d63a.webp, images/418ddf0fc17f99ff.webp, images/474befa73fd40352.webp, images/4bd193cdd3dab078.webp, images/6e910bd2340afcf6.webp, images/8182c4fadc4b6790.webp, images/82ce9d5e0a854c41.webp, images/9e10854914d4462c.webp, images/aba58f7b61421ecd.webp, images/cc7f324c13efe92d.webp, images/ece60fd13ae5ac8d.webp.
+
+### 1 рубль 1961
+- Уникальных файлов: 7. Вхождений ссылок: 22.
+- Файлы: images/01196d5d17464fbb.webp, images/0b9c8b6c559cf6a9.webp, images/5c09b9597e57c132.webp, images/800069d749f2c64d.webp, images/d9b6f55fc4ce8b68.webp, images/df48f97de027ef40.webp, images/f831580c045b91f9.webp.
+
+### 10 копеек 1961
+- Уникальных файлов: 10. Вхождений ссылок: 31.
+- Файлы: images/2b47b899dad31ae9.webp, images/2cf0d1eef359d1ed.webp, images/56b70d7344a8a04b.webp, images/5da4f70cccc65eab.webp, images/60c5f1723562c331.webp, images/62e77e18d9fed079.webp, images/7a0fa8be1ae931c1.webp, images/b3c52a258a54bfdc.webp, images/c013b3f4d0286d03.webp, images/dceab8cb46389981.webp.
+
+### 15 копеек 1961
+- Уникальных файлов: 8. Вхождений ссылок: 24.
+- Файлы: images/298591446240ffc8.webp, images/29901efef1897ecc.webp, images/2a694b9db8626d64.webp, images/56dbaa921d9ed817.webp, images/69ab1b5faa65089d.webp, images/9a5240f8639e551c.webp, images/a18b79bc7bcca62a.webp, images/ef25072f0ac74aeb.webp.
+
+### 2 копейки 1961
+- Уникальных файлов: 10. Вхождений ссылок: 32.
+- Файлы: images/0b672cec99b2e0db.webp, images/46b10acc100a8a70.webp, images/7adf8bb8b348c100.webp, images/7d6d52cde6f015b7.webp, images/952e255f89f11a6c.webp, images/9f33dc65da4d6946.webp, images/b279094136f4823a.webp, images/b47684c9b3548026.webp, images/c52eab561e0abbc0.webp, images/cef5f9257893cd87.webp.
+
+### 20 копеек 1961
+- Уникальных файлов: 12. Вхождений ссылок: 38.
+- Файлы: images/148dffe908e642d6.webp, images/26d08e83299d2b8d.webp, images/292722980e1252dc.webp, images/54765744cf6537b4.webp, images/6dac3b76b097961c.webp, images/812b1b6f228cb24c.webp, images/8973b5110ca5ca28.webp, images/8def07744ad3e955.webp, images/8f4485449da7c0c2.webp, images/a30f2ba86362b0bc.webp, images/dbb46d48a2765f94.webp, images/e6f3e8368893a5b5.webp.
+
+### 3 копейки 1961
+- Уникальных файлов: 13. Вхождений ссылок: 41.
+- Файлы: images/033e04a103e1eb0b.webp, images/16b29f9b95334e4e.webp, images/4cfde0a5504c9580.webp, images/63e6e3bcc31a33c7.webp, images/7a68b3fbb66c19e0.webp, images/8e3593703b9b7461.webp, images/9a7beea83ec668b7.webp, images/a08ddf7a5cfdf91c.webp, images/b2c3c375e25e6e28.webp, images/cda4e5b886344032.webp, images/ec6a81c7c3e6c345.webp, images/fa6a6736fa9ee5dd.webp, images/ff03494b4b3401d5.webp.
+
+### 5 копеек 1961
+- Уникальных файлов: 13. Вхождений ссылок: 41.
+- Файлы: images/0658a71d9d59d067.webp, images/189af1d28d2f724e.webp, images/1be22d64d6fbd8af.webp, images/35b16e760de0147a.webp, images/5d61c0fe4350638c.webp, images/66da397cec29d070.webp, images/6da67917ce373622.webp, images/6f16ff2c18ca36c0.webp, images/765b69986b85d88d.webp, images/8cf92e02765eac80.webp, images/967822edfa5cc430.webp, images/9aa8ba3eec283a54.webp, images/9fa18c4fd3f5d921.webp.
+
+### 50 копеек 1961
+- Уникальных файлов: 12. Вхождений ссылок: 38.
+- Файлы: images/0676f3dea0ffdb5b.webp, images/0eb37e7f3e4f0b4f.webp, images/28327adf8e985107.webp, images/28b9f0c1530333d9.webp, images/69bb4840e37a70f7.webp, images/77404d259c850f91.webp, images/81dcc0a8e7b8f315.webp, images/b09ba0ddb4ea9f52.webp, images/cb3bd6cbcb7fb28b.webp, images/ee26e0ce9813ad4a.webp, images/f0e12b46c56fbedb.webp, images/fc195793eb49952c.webp.
+
+### Набор монет СССР 1961
+- Уникальных файлов: 11. Вхождений ссылок: 33.
+- Файлы: images/0050e81a6c1ab7e8.webp, images/22c0ac458ebeec22.webp, images/3e5189ef24117f32.webp, images/5a04170c8fc77291.webp, images/5e24b0614eca5d21.webp, images/65d9d55448429dfb.webp, images/76b598655523db8a.webp, images/af3258008fc97db7.webp, images/b792d943ab7b3005.webp, images/d6f98f42a414ff0f.webp, images/e2c757f9f3604bc4.webp.
+
+## Методика и ограничения
+
+1. Список карточек взят из data/catalog.json, фильтр p === sssr и год 1961. За 1959 и 1960 в текущем каталоге карточек нет.
+2. Включена отдельная запись «Набор монет СССР 1961 года», не смешиваемая с регулярными монетами.
+3. Проверены coin/<id>/index.html; извлечены локальные и внешние ссылки на WebP/JPG/JPEG/PNG из src, data-src и href.
+4. Относительные пути нормализованы к images/; существование файлов проверено по recursive tree GitHub.
+5. Подсчёт вхождений включает повторные ссылки внутри HTML; уникальные пути посчитаны отдельно.
+6. Это техническая индексация ссылок, не визуальная атрибуция разновидностей. Наличие файла в галерее не доказывает правильность подписи.
+7. Каталог и основные изображения не менялись.
+
+## Следующий участок
+
+1962–1964 годы.
+
+
+---
+
+# Исходный отчёт: AUDIT-GALLERY-SSSR-1962-1964.md
+
+# Индексация галерей СССР: 1962–1964
+
+Дата проверки: 23.12.2026.
+
+## Результат
+
+- Проверено 16 карточек: 8 за 1962 год, 3 за 1963 год и 5 за 1964 год. Все 16 страниц coin/<id>/index.html существуют.
+- Извлечено 219 вхождений ссылок на изображения из атрибутов src, data-src и href.
+- Найдено 75 уникальных локальных путей изображений; все 75 файлов присутствуют в дереве репозитория.
+- Внешних URL изображений среди проверенных ссылок не обнаружено.
+- Четыре файла используются в нескольких карточках: images/9e10854914d4462c.webp, images/cef5f9257893cd87.webp, images/ba26c089169261ff.webp, images/8731306ec542eb7f.webp.
+
+## Индекс по карточкам
+
+### 1 копейка 1962
+- Уникальных файлов: 5. Вхождений ссылок: 16.
+- Файлы: images/418ddf0fc17f99ff.webp, images/8182c4fadc4b6790.webp, images/8ab9304bdab8fc30.webp, images/9e10854914d4462c.webp, images/a03090d93cf0b311.webp.
+
+### 10 копеек 1962
+- Уникальных файлов: 3. Вхождений ссылок: 9.
+- Файлы: images/4ae325a3351b8347.webp, images/79b695df512990b2.webp, images/dceab8cb46389981.webp.
+
+### 15 копеек 1962
+- Уникальных файлов: 3. Вхождений ссылок: 9.
+- Файлы: images/29901efef1897ecc.webp, images/3485582feb3a6ffe.webp, images/5bdb87b70bd42c2c.webp.
+
+### 2 копейки 1962
+- Уникальных файлов: 3. Вхождений ссылок: 7.
+- Файлы: images/4edea682eb6dac8d.webp, images/6c18acf2666a30b3.webp, images/cef5f9257893cd87.webp.
+
+### 20 копеек 1962
+- Уникальных файлов: 4. Вхождений ссылок: 12.
+- Файлы: images/1db3550515365ecf.webp, images/6fc116aa226b54da.webp, images/8f4485449da7c0c2.webp, images/e727e399bdaae72e.webp.
+
+### 3 копейки 1962
+- Уникальных файлов: 7. Вхождений ссылок: 23.
+- Файлы: images/284acfcaea686f8d.webp, images/5d6e75a122b4856a.webp, images/7a68b3fbb66c19e0.webp, images/a08ddf7a5cfdf91c.webp, images/b2c3c375e25e6e28.webp, images/bd8890427bf2a68c.webp, images/d64d78f73e411ddc.webp.
+
+### 5 копеек 1962
+- Уникальных файлов: 5. Вхождений ссылок: 16.
+- Файлы: images/1be22d64d6fbd8af.webp, images/45391b8166810839.webp, images/66da397cec29d070.webp, images/9fa18c4fd3f5d921.webp, images/f6834ab566abcfde.webp.
+
+### Набор монет СССР 1962
+- Уникальных файлов: 9. Вхождений ссылок: 27.
+- Файлы: images/11e2512780f8c3e5.webp, images/1687e94e5eb9cf9b.webp, images/3e413a3fb578157c.webp, images/4f0dce0d646c4a50.webp, images/7d15209fc72d34cb.webp, images/8ca023b0bb2124bd.webp, images/bac695a9dfab060a.webp, images/be911866b442b540.webp, images/ce4375ae2b9a1c0d.webp.
+
+### 1 копейка 1963
+- Уникальных файлов: 7. Вхождений ссылок: 21.
+- Файлы: images/4627aa8a817ca30d.webp, images/4c52ce3582b13c0d.webp, images/7be66093d983d391.webp, images/9e10854914d4462c.webp, images/ba26c089169261ff.webp, images/d8587f47c7fd92aa.webp, images/e546216c5ea4542c.webp.
+
+### 2 копейки 1963
+- Уникальных файлов: 7. Вхождений ссылок: 21.
+- Файлы: images/68f92969abbd2cb3.webp, images/8731306ec542eb7f.webp, images/8bd1508dd98b4d85.webp, images/b162dd27e17ebb19.webp, images/cef5f9257893cd87.webp, images/e84db41a94dffa42.webp, images/fb776f3874032726.webp.
+
+### Неофициальный комплект монет СССР 1963
+- Уникальных файлов: 3. Вхождений ссылок: 7.
+- Файлы: images/7734af61be3bf897.webp, images/ec0078fc3f317993.webp, images/f2a2a330ee1a39f7.webp.
+
+### 1 копейка 1964
+- Уникальных файлов: 3. Вхождений ссылок: 7.
+- Файлы: images/4b9e596db470fc14.webp, images/ba26c089169261ff.webp, images/efd52335adcb2b88.webp.
+
+### 1 рубль 1964
+- Уникальных файлов: 7. Вхождений ссылок: 15.
+- Файлы: images/01196d5d17464fbb.webp, images/1eeb90ad018587ac.webp, images/618e4ba919f47dfc.webp, images/666c6873eeeb9829.webp, images/6fe2b2351e87c5b3.webp, images/c4353e4c05b72f28.webp, images/fd243d8a975b09e0.webp.
+
+### 2 копейки 1964
+- Уникальных файлов: 3. Вхождений ссылок: 7.
+- Файлы: images/140e502089697af6.webp, images/8731306ec542eb7f.webp, images/d09297e2dfe6be78.webp.
+
+### 50 копеек 1964
+- Уникальных файлов: 4. Вхождений ссылок: 9.
+- Файлы: images/1d9b0936af82d4bc.webp, images/355b74c5d5470673.webp, images/bdc29d8284e99af5.webp, images/e49f2b0468a1a530.webp.
+
+### Набор монет СССР 1964
+- Уникальных файлов: 6. Вхождений ссылок: 13.
+- Файлы: images/136ec17cea8f1206.webp, images/6773bea43729aa4e.webp, images/ae4a738a1bc14aa0.webp, images/aeb9c33bcbd84b8e.webp, images/c0957fd21ff06030.webp, images/c701a1ae4c39f2b7.webp.
+
+## Методика и ограничения
+
+1. Список карточек взят из data/catalog.json, фильтр p === sssr и годы 1962–1964.
+2. Включены отдельные карточки наборов 1962 и 1964 годов и неофициального комплекта 1963 года. Эти записи не приравниваются к регулярной ходячке.
+3. Проверены страницы coin/<id>/index.html; извлечены ссылки на WebP/JPG/JPEG/PNG из src, data-src и href. Относительные пути нормализованы к images/.
+4. Существование всех локальных файлов проверено по recursive tree GitHub.
+5. Подсчёт вхождений включает повторные ссылки внутри HTML; уникальные пути посчитаны отдельно.
+6. Повторное использование файла не доказывает ошибку атрибуции. Требуется визуальная проверка.
+7. Это техническая индексация ссылок, не визуальная атрибуция разновидностей. Каталог и основные изображения не менялись.
+
+## Следующий участок
+
+1965–1967 годы.
