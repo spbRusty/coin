@@ -19071,6 +19071,92 @@
           "note": "Образец для утверждения/представления выпуска; не самостоятельная разновидность тиражной монеты."
         }
       ]
+    },
+    {
+      "id": "rf-2013-10r-mmd-unapproved-obverse",
+      "year": 2013,
+      "denomination": "10 рублей",
+      "title": "10 рублей 2013 года ММД — неутверждённый дизайн аверса",
+      "status": "documented",
+      "note": "Галерея Escande «Неутверждённые в тираж монеты» отдельно показывает 10 рублей 2013 ММД с неутверждённым дизайном аверса. Это отдельная позиция, не тождественная обычной монете с необычной формой цифры «3» в дате. Галерея не раскрывает состав металла, индивидуальную массу, диаметр, гурт или историю утверждения проекта.",
+      "prototypes": [
+        {
+          "id": "rf-2013-10r-mmd-unapproved-obverse-prototype",
+          "catalogue": {
+            "name": "Escande — галерея «Неутверждённые в тираж монеты»",
+            "number": "образец",
+            "rarity": "неутверждённый дизайн"
+          },
+          "design": "10 рублей 2013 года ММД с неутверждённым вариантом аверса. Подробное описание отличий дизайна в подписи галереи отсутствует.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "rf-2013-10r-mmd-unapproved-obverse-gallery",
+              "marks": [
+                "ММД"
+              ],
+              "metal": null,
+              "appearance": null,
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Escande — «Неутверждённые в тираж монеты. Рублёвые номиналы»",
+                "url": "https://www.escande.ru/component/content/article/39-monety-ne-utverzhdjonnye-v-tirazh2?catid=16"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "published_gallery",
+              "note": "Подтверждено наличие образца в галерее; индивидуальные параметры и точная история проекта не опубликованы."
+            }
+          ],
+          "note": "Неутверждённый вариант дизайна аверса."
+        }
+      ]
+    },
+    {
+      "id": "rf-2014-1r-mmd-trial-cancelled",
+      "year": 2014,
+      "denomination": "1 рубль",
+      "title": "Пробный 1 рубль 2014 года ММД с гашением",
+      "status": "documented",
+      "note": "Галерея Escande «Неутверждённые в тираж монеты» прямо обозначает позицию как пробный 1 рубль 2014 ММД с гашением. Не следует путать с регулярным рублём 2014 года. Галерея не приводит индивидуальные массу, диаметр, металл и описание способа гашения.",
+      "prototypes": [
+        {
+          "id": "rf-2014-1r-mmd-trial-cancelled-prototype",
+          "catalogue": {
+            "name": "Escande — галерея «Неутверждённые в тираж монеты»",
+            "number": "образец",
+            "rarity": "пробный экземпляр с гашением"
+          },
+          "design": "Пробный 1 рубль 2014 года ММД; экземпляр с гашением.",
+          "status": "documented",
+          "specimens": [
+            {
+              "id": "rf-2014-1r-mmd-trial-cancelled-gallery",
+              "marks": [
+                "ММД"
+              ],
+              "metal": null,
+              "appearance": "Экземпляр с гашением; конкретный способ гашения не описан",
+              "weight_g": null,
+              "diameter_mm": null,
+              "magnetic": null,
+              "edge": null,
+              "source": {
+                "title": "Escande — «Неутверждённые в тираж монеты. Рублёвые номиналы»",
+                "url": "https://www.escande.ru/component/content/article/39-monety-ne-utverzhdjonnye-v-tirazh2?catid=16"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "published_gallery",
+              "note": "Позиция прямо обозначена автором галереи как пробная; индивидуальные параметры не опубликованы."
+            }
+          ],
+          "note": "Пробный экземпляр с гашением."
+        }
+      ]
     }
   ]
 }
