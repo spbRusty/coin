@@ -55,3 +55,17 @@
 - Blognumizmata: https://www.blognumizmata.ru/monety-reguljarnogo-chekana/
 - ANUMIS: https://www.anumis.ru/pl_russia_reg/
 - uCoin: https://ru.ucoin.net/catalog/?country=russia
+
+
+## Уточнение редких разновидностей и цен — 23.12.2026
+
+- **1 рубль ММД, шт.1.2Б (широкий кант):** SovMint описывает верхний лист, заходящий за кант, и приводит ориентир 1 200/2 500 руб. Raritetus показывает 263 завершённые продажи, последняя — 17.07.2025; в выборке есть продажи MS65 за 14 000 руб. (17.07.2025) и MS62 за 20 400 руб. (06.03.2025). Это цены конкретных слабированных монет и историческая статистика, не цена обычного экземпляра.
+- **50 копеек ММД с аверсом от 5 копеек:** SovMint выделяет как уникальную перепутку; ru-moneta приводит ориентир около 100 000 руб., но завершённый аукционный проход с подтверждённой атрибуцией не найден. В карточке сохранено предупреждение, что это редкая перепутка, а не массовая разновидность.
+- **2 рубля ММД, шт.1.3А2:** специализированный каталог StoimostMonet отдельно выделяет это сочетание как редкое. В строку шт.1.3 добавлено уточнение по аверсу А2; отдельный вариант не дублировался без фото-сверки.
+
+Источники:
+- https://sovmint.ru/katalog/1-rubl/1-rubl-1997/shirokij-kant/
+- https://www.raritetus.ru/stoimost-monet/monety-rossii/hodyachka/posle-devalvacii/1-rubl-1997-mmd-shirokij-kant-10317/
+- https://sovmint.ru/katalog/50-kopeek-poltinnik/50-kopeek-1997/
+- https://ru-moneta.ru/catalog/50kop-1997/50-kopeek-1997-goda-tsena/
+- https://stoimostmonet.com/monety-rossii/2-rublya-1997/
