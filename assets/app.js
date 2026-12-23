@@ -357,6 +357,24 @@
               else data.coins.push(coin);
             });
           }
+          // Устаревшие ID без страниц: эти монеты уже объединены в актуальные карточки.
+          // Не показываем в поиске ссылки, ведущие на отсутствующие coin/<id>/index.html.
+          var retiredSearchIds = {
+            '69c981c96b': true,
+            'e483af45f8': true,
+            '4a704edccb': true,
+            '1fd96fd82f': true,
+            'b7a7867f58': true,
+            '558fd81a15': true,
+            '268d68e4e1': true,
+            '8b071f28ac': true,
+            'd90f282794': true,
+            '9609c9455c': true,
+            'cd70137030': true
+          };
+          data.coins = data.coins.filter(function (coin) {
+            return !retiredSearchIds[coin.id];
+          });
           loading = false;
           render();
         })
