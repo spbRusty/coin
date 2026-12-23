@@ -14187,6 +14187,24 @@
               "imageRights": "not_cleared",
               "recordType": "catalogue_reference",
               "note": "Справочные параметры каталога. "
+            },
+            {
+              "id": "auction-mm86-lot560-uf541",
+              "marks": [],
+              "metal": "железо, плакированное медно-цинковым сплавом",
+              "appearance": null,
+              "weight_g": 2.03,
+              "diameter_mm": null,
+              "magnetic": true,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №86, лот 560 — пробные 2 копейки 1987 года, У-Ф №541",
+                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=45&nominal=0&num=12&orderdirection=DESC&ordername=3&p=0&page=543&per=270"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Итог торгов — 47 000 руб. В описании указан предыдущий проход №50/469; №73/543 (2,00 г) оставлен дополнительным кандидатом на фото-сверку."
             }
           ]
         }
@@ -14246,7 +14264,8 @@
               "recordType": "auction",
               "note": "Конкретный аукционный экземпляр Ушаков—Федорин №542 (Р-4); масса 3,00 г. Справочная масса другого каталога — 3,03 г."
             }
-          ]
+          ],
+          "note": " Дополнительный проход: «Монеты и Медали» №71/417, 3,00 г; возможный повтор №73/542, оставлен кандидатом на фото-сверку, без отдельного specimen."
         }
       ]
     },
@@ -14285,6 +14304,24 @@
               "imageRights": "not_cleared",
               "recordType": "catalogue_reference",
               "note": "Справочные параметры каталога. "
+            },
+            {
+              "id": "auction-mm73-lot541-uf543",
+              "marks": [],
+              "metal": "железо, плакированное медно-цинковым сплавом",
+              "appearance": null,
+              "weight_g": 5.06,
+              "diameter_mm": null,
+              "magnetic": true,
+              "edge": null,
+              "source": {
+                "title": "«Монеты и Медали», аукцион №73, лот 541 — пробные 5 копеек 1987 года, У-Ф №543",
+                "url": "https://numismat.ru/au.shtml?au=73&b=0&descr=&f=0&lottype=0&material=0&nominal=0&num=10&orderdirection=ASC&ordername=5&p=0&page=14&per=270"
+              },
+              "image": null,
+              "imageRights": "not_cleared",
+              "recordType": "auction",
+              "note": "Масса 5,06 г; старт 85 000 руб., итог 120 000 руб. №71/416 (также 5,06 г) — кандидат на фото-сверку, отдельный specimen не создавался."
             }
           ]
         }
@@ -14573,24 +14610,25 @@
               "note": "Справочные параметры: 1,36 г, 15 мм; магнитная."
             },
             {
-              "id": "auction-imperia-lot430-1k-1991-m",
+              "id": "auction-mm85-lot658-1k-1991-m",
               "marks": [],
               "metal": "железо, плакированное медно-цинковым сплавом",
               "appearance": null,
-              "weight_g": 1.36,
+              "weight_g": 1.33,
               "diameter_mm": null,
               "magnetic": true,
               "edge": "гладкий",
               "source": {
-                "title": "Аукцион «Монеты и Медали», лот 658 — пробная 1 копейка 1991 года М, УФ №546",
-                "url": "https://numismat.ru/au.shtml?au=-1&b=0&descr=&f=0&lottype=30&material=0&nominal=0&num=50&orderdirection=DESC&ordername=2&p=0&page=57&per=0"
+                "title": "«Монеты и Медали», аукцион №85, лот 658 — пробная 1 копейка 1991 года М, У-Ф №546",
+                "url": "https://numismat.ru/au.shtml?au=85&b=0&descr=&f=0&lottype=0&material=0&nominal=0&num=12&orderdirection=ASC&ordername=5&p=0&page=2&per=0"
               },
               "image": null,
               "imageRights": "not_cleared",
               "recordType": "auction",
-              "note": "Конкретный аукционный экземпляр; Ушаков—Федорин №546 (Р-1), масса 1,33 г. Аукцион прямо указывает железо с медно-цинковой плакировкой."
+              "note": "Конкретный аукционный экземпляр; Ушаков—Федорин №546 (Р-1), масса 1,33 г, итог 62 500 руб. Не путать с другими проходами того же типа."
             }
-          ]
+          ],
+          "note": " Другие аукционные проходы №68/342 (1,37 г), №97/692 (1,36 г), №106/751 (1,36 г), №110/778 (1,36 г), №9/209 (1,32 г) и №И-29/504 (1,33 г) оставлены кандидатами на фото-сверку; повторные продажи не превращены автоматически в новые specimens."
         }
       ]
     },
