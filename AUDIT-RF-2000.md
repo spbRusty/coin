@@ -92,3 +92,8 @@ SovMint подтверждает параметры. ru-moneta и Moneta-Russia 
 - Monetnik, пробный 1 рубль 2000 СПМД: https://www.monetnik.ru/obuchenie/numizmatika/redkie-monety-1-rubl-rossii-rf/
 - Monetnik, пробные 2 рубля 2000 СПМД: https://www.monetnik.ru/obuchenie/numizmatika/dorogie-monety-rossii-2-rublya/
 - Numizmatix/ANUMIS, регулярные монеты: https://www.numizmatix.ru/collector/russia/regular/
+
+
+## Итоговая классификация 2000 года — 23.12.2026
+
+Карточки 1 рубль, 2 рубля и 5 рублей 2000 года СПМД переклассифицированы из `regular` в `other`: это пробные/образцовые экземпляры, не выпущенные в массовое обращение. В названиях карточек явно указано их назначение. В регулярной матрице 2000 года остаются 1, 5 и 10 копеек; по ним продолжается проверка разновидностей и монетных дворов.
