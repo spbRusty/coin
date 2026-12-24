@@ -224,6 +224,44 @@
         delete state.items[oldId1991TenRuble];
         try { window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
       }
+
+      // Объединение семи старых карточек 10 рублей 2005 года с подробными карточками.
+      // Сохраняем комментарии и отметки разновидностей перед удалением старого ID.
+      [
+        ['f39a2964a6', '8a7cc69552'],
+        ['4bbdac3671', '2cce0074bd'],
+        ['dda92378a2', '4b08c466f8'],
+        ['d9fa894575', '8fbafcafa6'],
+        ['05b475878d', 'f14af6e7ea'],
+        ['bba4517028', '19e5f5b482'],
+        ['ef5ca9fd68', '457e21def4']
+      ].forEach(function (pair) {
+        var oldId2005 = pair[0];
+        var newId2005 = pair[1];
+        if (!state.items || !state.items[oldId2005]) return;
+        var oldEntry2005 = state.items[oldId2005];
+        var currentEntry2005 = state.items[newId2005];
+        if (!currentEntry2005) {
+          state.items[newId2005] = oldEntry2005;
+        } else {
+          if (oldEntry2005.comment) {
+            if (!currentEntry2005.comment) currentEntry2005.comment = oldEntry2005.comment;
+            else if (currentEntry2005.comment !== oldEntry2005.comment) {
+              currentEntry2005.comment += '\\n\\n' + oldEntry2005.comment;
+            }
+          }
+          currentEntry2005.variants = currentEntry2005.variants || {};
+          Object.keys(oldEntry2005.variants || {}).forEach(function (key) {
+            if (!currentEntry2005.variants[key]) currentEntry2005.variants[key] = oldEntry2005.variants[key];
+            else if (oldEntry2005.variants[key] && oldEntry2005.variants[key].note &&
+              !currentEntry2005.variants[key].note) {
+              currentEntry2005.variants[key].note = oldEntry2005.variants[key].note;
+            }
+          });
+        }
+        delete state.items[oldId2005];
+        try { window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+      });
       return state;
     } catch (e) {
       return emptyState();
