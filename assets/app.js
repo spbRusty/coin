@@ -377,7 +377,11 @@
             '8b071f28ac': true,
             'd90f282794': true,
             '9609c9455c': true,
-            'cd70137030': true
+            'cd70137030': true,
+            '60b0834fa1': true,
+            'e5a74c18df': true,
+            '6a3036e5eb': true,
+            '0fe4379c3d': true
           };
           data.coins = data.coins.filter(function (coin) {
             return !retiredSearchIds[coin.id];
