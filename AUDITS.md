@@ -23684,3 +23684,5 @@ Escande показывает пять аверсов ММД 2010 года: А, �
 ### Цены по аукционным проходам: 50 копеек 2010, шт. Б1 и Б4
 
 Raritetus публикует средние цены завершённых торгов, включая комиссию продавца. Для 4.3Б1 (А.С.) на 24.08.2026: XF 256 ₽, AU 1 205 ₽, UNC 1 430 ₽. Для 4.3Б4 (А.С.) на 29.09.2026: VF 250 ₽, XF 282 ₽, AU 1 100 ₽. В карточке цены указаны по сохранности; переносить их на другие подварианты Б2/Б3/Б5/Б6 нельзя. Источники: https://www.raritetus.ru/stoimost-monet/monety-rossii/hodyachka/posle-devalvacii/50-kopeek-2010-m-shtempel-4-3b1-14969/ ; https://www.raritetus.ru/stoimost-monet/monety-rossii/hodyachka/posle-devalvacii/50-kopeek-2010-m-shtempel-4-3b4-14970/ .
+
+Raritetus также показывает отдельные завершённые проходы по другим подвариантам 50 копеек 2010: Б2 — 55 ₽ (XF, 31.05.2022); Б3 — 85 ₽ (XF, 31.05.2022) и 357 ₽ (XF–VF, 07.09.2021); В — 204 ₽ (XF, 29.11.2022). Это отдельные исторические лоты, не средние и не текущие котировки. Источник: https://www.raritetus.ru/stoimost-monet/monety-rossii/hodyachka/posle-devalvacii/50-kopeek-2010-m-10492/ .
