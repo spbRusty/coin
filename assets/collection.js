@@ -247,7 +247,7 @@
           if (oldEntry2005.comment) {
             if (!currentEntry2005.comment) currentEntry2005.comment = oldEntry2005.comment;
             else if (currentEntry2005.comment !== oldEntry2005.comment) {
-              currentEntry2005.comment += '\\n\\n' + oldEntry2005.comment;
+              currentEntry2005.comment += '\n\n' + oldEntry2005.comment;
             }
           }
           currentEntry2005.variants = currentEntry2005.variants || {};
