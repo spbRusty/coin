@@ -25148,3 +25148,41 @@ Raritetus показывает по 10 копеек 2000 СПМД 113 прода
 - Монета 3 рубля № 5111-0145: https://cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5111-0145
 - Монета 3 рубля № 5111-0143: https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5111-0143
 - Серия «1000-летие основания Казани»: https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/?UniDbQuery.Posted=True&UniDbQuery.SearchPhrase=&UniDbQuery.metal_id=0&UniDbQuery.nominal=-1&UniDbQuery.page=1&UniDbQuery.serie_id=24&UniDbQuery.sort=99&UniDbQuery.sort_direction=down&UniDbQuery.tab=1&UniDbQuery.year=0
+
+
+## Сводная сверка всего памятного выпуска РФ за 2005 год с ЦБР
+
+Дата проверки: 24.12.2026. Сверка выполнена по официальной базе памятных монет Банка России и опубликованным пресс-релизам. В каталоге — 70 памятных карточек; после учёта семи повторных карточек 10-рублёвых выпусков получается 63 уникальных монеты. Состав по номиналам:
+
+| Номинал | Карточек в каталоге | Уникальных выпусков ЦБР | Официальный состав |
+|---|---:|---:|---|
+| 1 рубль | 6 | 6 | 3 «Морская пехота» № 5109-0070—0072; 3 «Красная книга» № 5109-0073—0075 |
+| 2 рубля | 14 | 14 | 12 знаков зодиака № 5110-0058—0071 (в последовательности есть номера 0062 и 0064, занятые другими выпусками); Шолохов № 5110-0062; Клодт № 5110-0064 |
+| 3 рубля | 11 | 11 | Непрерывная последовательность № 5111-0137—0147 |
+| 10 рублей | 18 | 11 | 4 «Древних города России»; 6 монет серии «Российская Федерация»; 1 монета 60-летия Победы № 5514-0023. Семь повторных карточек — пары, перечисленные выше |
+| 25 рублей | 13 | 13 | 12 золотых знаков зодиака № 5215-0024—0035 и серебряная монета Куликовской битвы № 5115-0037 |
+| 50 рублей | 3 | 3 | 60-летие Победы № 5216-0055; чемпионат мира по лёгкой атлетике № 5216-0056; 1000-летие Казани № 5216-0057 |
+| 100 рублей | 3 | 3 | 60-летие Победы № 5117-0027; 1000-летие Казани № 5117-0028; Куликовская битва № 5117-0029 |
+| 10 000 рублей | 2 | 2 | 60-летие Победы № 5221-0008; 1000-летие Казани № 5221-0009 |
+| **Итого** | **70** | **63** | **7 повторных карточек в блоке 10 рублей; остальные группы совпадают по количеству** |
+
+### Выводы и ограничения
+
+1. По количеству выпусков остальные семь номинальных групп соответствуют официальной базе ЦБР. Сверка 3 рублей уже зафиксирована отдельным разделом; здесь включена в общий баланс.
+2. У 2 рублей важно не считать непрерывный диапазон 5110-0058—0071 четырнадцатью зодиакальными монетами: номера 0062 и 0064 — отдельные выпуски Шолохова и Клодта. Итого ровно 12 зодиакальных и 2 тематические монеты.
+3. У 25 рублей 12 золотых зодиакальных монет и одна отдельная серебряная монета Куликовской битвы. Не смешивать их в одну серию.
+4. У 10 рублей семь пар карточек — вероятные дубли одного выпуска, но объединение пока не выполнено. Перед объединением проверить, не содержат ли карточки независимые пользовательские данные, историю коллекции или уникальные изображения. Также требуется исправить изображения, если две карточки разных городов ссылаются на один и тот же файл.
+5. Количество 63 подтверждает полноту перечня выпусков по номиналам, но не завершает проверку описаний, металлов, проб, тиражей, дат, изображений и цен каждой карточки. Эти поля проверяются отдельно.
+
+### Ключевые подтверждения ЦБР
+
+- 1 рубль, три выпуска «Морская пехота»: № 5109-0070, 0071, 0072; пресс-релиз от 30.06.2005: https://www.cbr.ru/press/PR/?file=050630_134741monet.htm
+- 1 рубль, «Красная книга»: № 5109-0073—0075; карточки ЦБР: https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/showcoins/?cat_num=5109-0073 ; https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5109-0074 ; https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/showcoins/?cat_num=5109-0075
+- 2 рубля, зодиакальная серия и тематические выпуски: https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/?UniDbQuery.Posted=True&UniDbQuery.SearchPhrase=&UniDbQuery.metal_id=0&UniDbQuery.nominal=-1&UniDbQuery.page=1&UniDbQuery.serie_id=92&UniDbQuery.sort=99&UniDbQuery.sort_direction=down&UniDbQuery.tab=1&UniDbQuery.year=0 ; Шолохов № 5110-0062: https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5110-0062 ; Клодт № 5110-0064: https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/showcoins/?cat_num=5110-0064
+- 25 рублей, зодиакальная серия: карточки ЦБР № 5215-0024—0035; например, Овен № 5215-0024: https://www.cbr.ru/press/pr/?file=050126_132_monet2.htm
+- Куликовская битва, 25 и 100 рублей: https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5115-0037 ; https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/showcoins/?cat_num=5117-0029
+- 50 рублей, спорт № 5216-0056: https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5216-0056
+- Казань, 50, 100 и 10 000 рублей: https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/?UniDbQuery.Posted=True&UniDbQuery.SearchPhrase=&UniDbQuery.metal_id=0&UniDbQuery.nominal=-1&UniDbQuery.page=1&UniDbQuery.serie_id=24&UniDbQuery.sort=99&UniDbQuery.sort_direction=down&UniDbQuery.tab=1&UniDbQuery.year=0
+- 60-летие Победы, 10, 50, 100 и 10 000 рублей: https://www.cbr.ru/press/pr/?file=050302_15543911111.htm ; карточка 10 рублей № 5514-0023: https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5514-0023 ; карточка 10 000 рублей № 5221-0008: https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5221-0008
+
+Статус: количественная сверка состава 2005 года по номиналам завершена — 63 уникальных выпуска в 70 карточках. Содержательная проверка полей и устранение семи пар дублей остаются открытыми.
