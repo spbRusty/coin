@@ -386,6 +386,7 @@
           data.coins = data.coins.filter(function (coin) {
             return !retiredSearchIds[coin.id];
           });
+          data.total = data.coins.length;
           loading = false;
           render();
         })
