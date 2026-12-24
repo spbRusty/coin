@@ -23680,3 +23680,7 @@ Escande показывает пять аверсов ММД 2010 года: А, �
 Добавлены пять фотографий Escande. Цены для В1–В3 не назначались отдельно: общая оценка группы В не переносится на каждый подвариант без подтверждённых торгов. JSON, HTML, счётчик и виджет синхронизированы.
 
 Источник: https://www.escande.ru/catalogue/1997/2rur ; фотографии: https://www.escande.ru/images/dop/2rur/mm2010/2010-1.webp–2010-5.webp ; базовая матрица: https://ru-moneta.ru/catalog/2rub-1997/2-rublya-2010-goda-tsena/ .
+
+### Цены по аукционным проходам: 50 копеек 2010, шт. Б1 и Б4
+
+Raritetus публикует средние цены завершённых торгов, включая комиссию продавца. Для 4.3Б1 (А.С.) на 24.08.2026: XF 256 ₽, AU 1 205 ₽, UNC 1 430 ₽. Для 4.3Б4 (А.С.) на 29.09.2026: VF 250 ₽, XF 282 ₽, AU 1 100 ₽. В карточке цены указаны по сохранности; переносить их на другие подварианты Б2/Б3/Б5/Б6 нельзя. Источники: https://www.raritetus.ru/stoimost-monet/monety-rossii/hodyachka/posle-devalvacii/50-kopeek-2010-m-shtempel-4-3b1-14969/ ; https://www.raritetus.ru/stoimost-monet/monety-rossii/hodyachka/posle-devalvacii/50-kopeek-2010-m-shtempel-4-3b4-14970/ .
