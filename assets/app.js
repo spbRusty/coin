@@ -389,7 +389,7 @@
             '60b0834fa1': true,
             'e5a74c18df': true,
             '6a3036e5eb': true,
-            '0fe4379c3d': true, 'edabb0f4d9': true, '87978cfd6a': true, '8042d31ac1': true, '62373509af': true, 'c26a5ae490': true
+            '0fe4379c3d': true, 'edabb0f4d9': true, '87978cfd6a': true, '8042d31ac1': true, '62373509af': true, 'c26a5ae490': true, 'c25824bfb4': true, '1a4a37565f': true, '7ca23cb1ba': true, 'e087334aaa': true
           };
           data.coins = data.coins.filter(function (coin) {
             return !retiredSearchIds[coin.id];
