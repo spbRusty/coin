@@ -587,3 +587,47 @@ button { cursor: pointer; }
     grid-template-columns: 1fr;
   }
 }
+
+/* Multi-source coin photo comparison */
+.comparison-gallery .comparison-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 1rem;
+  margin: 1.25rem 0;
+}
+.comparison-gallery figure {
+  margin: 0;
+  padding: .75rem;
+  border: 1px solid var(--line, #ddd);
+  border-radius: 12px;
+  min-width: 0;
+}
+.comparison-gallery figure a {
+  display: block;
+}
+.comparison-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 260px;
+  object-fit: contain;
+  border-radius: 8px;
+  background: var(--surface-soft, #f4f4f4);
+}
+.comparison-gallery figcaption {
+  margin-top: .65rem;
+  font-size: .9rem;
+  line-height: 1.45;
+}
+.comparison-gallery .muted {
+  font-size: .85rem;
+  opacity: .78;
+}
+@media (max-width: 600px) {
+  .comparison-gallery .comparison-grid {
+    grid-template-columns: 1fr;
+  }
+  .comparison-gallery img {
+    max-height: 220px;
+  }
+}
