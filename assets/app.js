@@ -278,7 +278,7 @@
         var fix = corrections[coin.id];
         if (fix) { coin.v = fix.v; if (fix.ty) coin.ty = fix.ty; coin.s = fix.s; coin.h = fix.h ? fix.h.toLowerCase() : (coin.t + ' СССР регулярные ' + (fix.h || '')).toLowerCase(); }
       });
-      var retiredIds = { '16137e2b5a': true, '173b5a2ad7': true, '1830b13f1e': true, '1d8d2a0fed': true, '1fd96fd82f': true, '1febee01f6': true, '20f74a2e4c': true, '23cdcc0c04': true, '268d68e4e1': true, '2db9d8bab1': true, '324dc7701a': true, '343b241381': true, '42663058a4': true, '45d567d3b9': true, '4a704edccb': true, '4d5aa2f774': true, '5127d0e5da': true, '53241f8656': true, '558fd81a15': true, '69c981c96b': true, '6fa49cc6eb': true, '70a1062570': true, '7ef07c5b46': true, '8638d8990e': true, '8b071f28ac': true, '8b8a5a7ff4': true, '9609c9455c': true, '991f8e440b': true, 'a133ce6781': true, 'a3e46041fc': true, 'adfe7880fa': true, 'b22d594b12': true, 'b7a7867f58': true, 'b8f80f2587': true, 'ba7ec97a1f': true, 'befd205a76': true, 'c3f4d62d3b': true, 'cbaefca3c6': true, 'cd70137030': true, 'd90f282794': true, 'daeffa84dc': true, 'dc5b11d7eb': true, 'e483af45f8': true, 'e8802307e3': true, 'f7c2c0be29': true, 'fc359307eb': true };
+      var retiredIds = { '16137e2b5a': true, '173b5a2ad7': true, '1830b13f1e': true, '1d8d2a0fed': true, '1fd96fd82f': true, '1febee01f6': true, '20f74a2e4c': true, '23cdcc0c04': true, '268d68e4e1': true, '2db9d8bab1': true, '324dc7701a': true, '343b241381': true, '42663058a4': true, '45d567d3b9': true, '4a704edccb': true, '4d5aa2f774': true, '5127d0e5da': true, '53241f8656': true, '558fd81a15': true, '69c981c96b': true, '6fa49cc6eb': true, '70a1062570': true, '7ef07c5b46': true, '8638d8990e': true, '8b071f28ac': true, '8b8a5a7ff4': true, '9609c9455c': true, '991f8e440b': true, 'a133ce6781': true, 'a3e46041fc': true, 'adfe7880fa': true, 'b22d594b12': true, 'b7a7867f58': true, 'b8f80f2587': true, 'ba7ec97a1f': true, 'befd205a76': true, 'c3f4d62d3b': true, 'cbaefca3c6': true, 'cd70137030': true, 'd90f282794': true, 'daeffa84dc': true, 'dc5b11d7eb': true, 'e483af45f8': true, 'e8802307e3': true, 'f7c2c0be29': true, 'fc359307eb': true, 'edabb0f4d9': true, '87978cfd6a': true, '8042d31ac1': true, '62373509af': true, 'c26a5ae490': true };
       var list = data.coins.filter(function (c) { return c.ty !== 'redirect' && !retiredIds[c.id]; });
       if (period) list = list.filter(function (c) { return c.p === period; });
       if (type) list = list.filter(function (c) { return c.ty === type; });
@@ -381,7 +381,7 @@
             '60b0834fa1': true,
             'e5a74c18df': true,
             '6a3036e5eb': true,
-            '0fe4379c3d': true
+            '0fe4379c3d': true, 'edabb0f4d9': true, '87978cfd6a': true, '8042d31ac1': true, '62373509af': true, 'c26a5ae490': true
           };
           data.coins = data.coins.filter(function (coin) {
             return !retiredSearchIds[coin.id];
