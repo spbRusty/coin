@@ -566,28 +566,28 @@
       "p": "rf",
       "ty": "regular",
       "d": "50 копеек",
-      "n": 24
+      "n": 23
     },
     {
       "id": "rf|regular|1 рубль",
       "p": "rf",
       "ty": "regular",
       "d": "1 рубль",
-      "n": 34
+      "n": 33
     },
     {
       "id": "rf|regular|2 рубля",
       "p": "rf",
       "ty": "regular",
       "d": "2 рубля",
-      "n": 32
+      "n": 31
     },
     {
       "id": "rf|regular|5 рублей",
       "p": "rf",
       "ty": "regular",
       "d": "5 рублей",
-      "n": 32
+      "n": 31
     },
     {
       "id": "rf|regular|10 рублей",
@@ -608,7 +608,7 @@
       "p": "rf",
       "ty": "regular",
       "d": "50 рублей",
-      "n": 5
+      "n": 4
     },
     {
       "id": "rf|regular|100 рублей",
@@ -650,7 +650,7 @@
       "p": "rf",
       "ty": "commemorative",
       "d": "10 рублей",
-      "n": 344
+      "n": 326
     },
     {
       "id": "rf|commemorative|20 рублей",
@@ -790,7 +790,7 @@
       "p": "rf",
       "ty": "other",
       "d": "50 рублей",
-      "n": 1
+      "n": 2
     },
     {
       "id": "rf|other|100 рублей",
@@ -32994,16 +32994,6 @@
       "i": "images/c7d98f2eaf9ab1a3.webp"
     },
     {
-      "id": "d32e0c2c82",
-      "t": "3 рубля 2009 Бык",
-      "y": 2009,
-      "d": "3 рубля",
-      "p": "rf",
-      "ty": "commemorative",
-      "v": [],
-      "i": "images/7551820fdadba897.webp"
-    },
-    {
       "id": "1bb1bc3217",
       "t": "3 рубля 2009 Великий Новгород",
       "y": 2009,
@@ -46432,6 +46422,6 @@
       "i": "https://www.cbr.ru/legacy/PhotoStore/img/5219-0016.jpg"
     }
   ],
-  "total": 4156,
+  "total": 4155,
   "variantsTotal": 2980
 }
